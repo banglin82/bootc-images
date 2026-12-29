@@ -1,0 +1,40 @@
+# bootc-image-builder blueprint for the workstation (desktop/engineering) flavor.
+# Usage: make disk-workstation   (see scripts/build-disk.sh)
+#
+# bootc-image-builder supports /, /boot, and non-symlink subdirectories under
+# /var (it rejects /var itself and /var/home). For separate /var, /var/home,
+# mount options, and LUKS2 encryption, install via Anaconda Kickstart
+# (ostreecontainer) or `bootc install` with custom block/repart setup.
+
+[customizations.kernel]
+append = "audit=1 audit_backlog_limit=8192"
+
+[[customizations.filesystem]]
+mountpoint = "/"
+minsize = "80 GiB"
+
+[[customizations.filesystem]]
+mountpoint = "/boot"
+minsize = "2 GiB"
+
+[[customizations.filesystem]]
+mountpoint = "/var/log"
+minsize = "10 GiB"
+
+[[customizations.filesystem]]
+mountpoint = "/var/log/audit"
+minsize = "5 GiB"
+
+[[customizations.filesystem]]
+mountpoint = "/var/tmp"
+minsize = "5 GiB"
+
+# Required follow-up (post-install, e.g. via systemd mount drop-ins, fstab,
+# or your fleet tool):
+#   - mount options nodev,nosuid,noexec on /var/log, /var/log/audit, /var/tmp
+#     and nodev,nosuid on /boot
+#   - separate /var, /var/home (keep exec on engineering) and LUKS2 encryption
+#     require the Anaconda Kickstart installer ISOs (`make iso-*`: LUKS2 + pbkdf2 + TPM2 auto-unlock)
+# /tmp is already a nosuid,nodev,noexec tmpfs through tmp.mount.d in the image.
+# Add a [[customizations.user]] block locally (never commit keys) if you need
+# a break-glass account; the image already ships the bootstrap 'aiadmin' user (default password Pa$$word123456; rotate after first boot).

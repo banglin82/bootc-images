@@ -1,0 +1,59 @@
+# syntax=docker/dockerfile:1
+# rocky10-bootc-desktop: GNOME/GDM workstation with smartcard login and
+# STIG (GUI profile) lockdowns on top of the hardened base.
+ARG BASE_IMAGE=localhost/rocky10-bootc-base:latest
+
+# Throwaway stage: verifies and repackages Podman Desktop as a bootc-native RPM
+FROM ${BASE_IMAGE} AS desktop-pkg-builder
+RUN dnf -y install rpm-build && dnf clean all
+ARG PODMAN_DESKTOP_VERSION=1.31.0
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/build-podman-desktop-rpm.sh
+ARG SMALLSTEP_VERSION=0.73.1
+ARG SMALLSTEP_CHANNEL=edge
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/fetch-smallstep-rpm.sh step-desktop
+
+FROM ${BASE_IMAGE}
+
+LABEL org.opencontainers.image.title="rocky10-bootc-desktop" \
+      org.opencontainers.image.description="Hardened GNOME workstation Rocky Linux 10 bootc image" \
+      org.opencontainers.image.base.name="localhost/rocky10-bootc-base:latest" \
+      containers.bootc="1"
+
+RUN dnf -y install --exclude=PackageKit --exclude=gnome-software --exclude=gnome-initial-setup \
+        gdm gnome-shell gnome-shell-extension-classification-banner rocky-backgrounds gnome-session-wayland-session ptyxis nautilus gnome-control-center \
+        gnome-keyring gnome-text-editor xdg-desktop-portal-gnome xdg-user-dirs-gtk firefox \
+        NetworkManager-wifi pipewire pipewire-pulseaudio wireplumber \
+        google-noto-sans-fonts google-noto-sans-mono-fonts dejavu-sans-fonts \
+        bash-completion vim-enhanced \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history*
+
+# Podman Desktop (RPM-owned under /usr/libexec) with its minimal runtime libraries, plus jq, yq and gh (EPEL only for this step)
+RUN --mount=type=bind,from=desktop-pkg-builder,source=/out,target=/run/desktop-pkg-out,ro \
+    dnf -y install epel-release \
+    && dnf -y install --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=0 \
+        /run/desktop-pkg-out/podman-desktop.rpm /run/desktop-pkg-out/step-desktop.rpm webkit2gtk4.1 \
+        gtk3 mesa-libgbm alsa-lib cups-libs libXcomposite libXdamage libXrandr at-spi2-atk libXtst nss \
+        jq yq gh \
+    && dnf -y remove epel-release \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history*
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=images/desktop/config,target=/run/build-config,ro \
+    /run/build-scripts/install-config.sh /run/build-config \
+    && dconf update \
+    && systemctl enable gdm.service \
+    && systemctl set-default graphical.target
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/apply-stig.sh bootc-host-desktop \
+    && dconf update \
+    && fagenrules \
+    && fagenrules --check
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/finalize-image.sh desktop
+RUN bootc container lint --fatal-warnings

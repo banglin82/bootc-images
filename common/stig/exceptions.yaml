@@ -1,0 +1,1804 @@
+schema_version: 1
+
+# Approved exceptions for the Rocky Linux 10 bootc profiles.
+# Profiles scoped bootc-base / bootc-desktop / bootc-kiosk / container-ci describe the offline scan of a built image;
+# bootc-host-* describe booted hosts, where kernel, partition, service and SELinux checks run for real.
+
+exceptions:
+  V-280931:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Rocky Linux 10 uses the RESF/Rocky release keys and has no Red Hat Subscription Manager or Red Hat product registration.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - bootc-host-server
+      - bootc-host-desktop
+      - bootc-host-kiosk
+      - container-ci
+    status: not_applicable
+  V-280935:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280936:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280937:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280938:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280939:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280940:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280941:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280950:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: GDM and the graphical target are required for the approved GUI workstation and kiosk roles.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-desktop
+      - bootc-kiosk
+      - bootc-host-desktop
+      - bootc-host-kiosk
+    status: not_applicable
+  V-280952:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Rocky Linux 10 uses the RESF/Rocky release keys and has no Red Hat Subscription Manager or Red Hat product registration.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - bootc-host-server
+      - bootc-host-desktop
+      - bootc-host-kiosk
+      - container-ci
+    status: not_applicable
+  V-280956:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280957:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280959:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280963:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+      ticket: BOOTC-STIG-0001
+    compensating_controls:
+    - The usbguard package is installed so the service can be enabled after generating a policy (usbguard generate-policy).
+    - Physical access to USB ports is controlled by the deployment site.
+    - fapolicyd and SELinux restrict execution from removable media.
+    justification:
+      impact: usbguard.service is not enabled in the image.
+      reason: USBGuard is installed, but enabling usbguard.service without a policy generated on the deployed hardware blocks USB keyboards and mice on first boot.
+      risk: Unauthorized USB devices are not blocked until the site policy is deployed.
+    lifecycle:
+      created: '2026-12-28'
+      expires: '2027-12-28'
+      review_interval_days: 180
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - bootc-host-server
+      - bootc-host-desktop
+      - bootc-host-kiosk
+      - container-ci
+    status: exception
+  V-280964:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280970:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280973:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280977:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The AIDE package is installed and configured, but its database is host specific and is initialised after deployment because bootc images keep /var empty.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280984:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280985:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280987:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280988:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280989:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280994:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-280998:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281002:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281009:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281035:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: /var/log/messages is created by rsyslog at runtime because bootc images keep /var/log empty.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281036:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: /var/log/messages is created by rsyslog at runtime because bootc images keep /var/log empty.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281050:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281052:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281053:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281062:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: /var/log/messages is created by rsyslog at runtime because bootc images keep /var/log empty.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281086:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281087:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281088:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281089:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281090:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281091:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281092:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281093:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281096:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a running systemd; service state is verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281097:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281102:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281166:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281167:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281178:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: /var/home/aiadmin is created at first boot by tmpfiles.d because bootc images keep /var empty.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281232:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281233:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281234:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281235:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281236:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281237:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281238:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281239:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281240:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281241:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281242:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281243:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281244:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281245:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281246:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281247:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281248:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The partition layout and mount options are created at deployment (see disk-configs/ and the installer ISO kickstart) and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281249:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: SELinux state and mappings are enforced by the host kernel; verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281250:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281251:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: SELinux state and mappings are enforced by the host kernel; verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281252:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: SELinux state and mappings are enforced by the host kernel; verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281297:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The approved GUI workstation and kiosk roles require graphical.target as the default target.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-desktop
+      - bootc-kiosk
+      - bootc-host-desktop
+      - bootc-host-kiosk
+    status: not_applicable
+  V-281301:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281302:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281303:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281304:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: The image scan runs in a container without a boot loader; boot loader settings are managed by bootupd and bootc kargs and verified on booted hosts.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281305:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281306:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281307:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281308:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281309:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281310:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281311:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281315:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281316:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281324:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281325:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281329:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281330:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281335:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281337:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281338:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Requires site-specific infrastructure (log server, mail recipient, smartcard PKI, DNS, SELinux role mapping) that is configured at deployment.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281340:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281341:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281342:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281343:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281344:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281345:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281346:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281347:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281348:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281349:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281350:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281351:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281352:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281353:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281354:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281355:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281356:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281357:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281358:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281359:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-281360:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Kernel state is only exercised on booted hosts; the image scan runs in a container that shares the build host kernel.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - container-ci
+    status: not_applicable
+  V-282965:
+    approval:
+      approved_by: ISSO
+      approved_date: '2026-12-28'
+      owner: platform-security
+    justification:
+      reason: Rocky Linux 10 uses the RESF/Rocky release keys and has no Red Hat Subscription Manager or Red Hat product registration.
+    lifecycle:
+      created: '2026-12-28'
+    scope:
+      profiles:
+      - bootc-base
+      - bootc-desktop
+      - bootc-kiosk
+      - bootc-host-server
+      - bootc-host-desktop
+      - bootc-host-kiosk
+      - container-ci
+    status: not_applicable

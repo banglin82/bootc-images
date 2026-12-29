@@ -1,0 +1,134 @@
+# syntax=docker/dockerfile:1
+# rocky10-bootc-base: hardened Rocky Linux 10 bootc image (FIPS, SELinux,
+# fapolicyd, DISA STIG, SSSD/Kerberos/smartcard). Build from the repo root:
+#   podman build -f images/base/Containerfile .
+ARG BASE_IMAGE=git.resf.org/sig_containers/rocky-bootc:10
+
+# Throwaway stage: verifies and repackages upstream tarballs as bootc-native RPMs (each RUN caches independently)
+FROM ${BASE_IMAGE} AS pkg-builder
+RUN dnf -y install rpm-build && dnf clean all
+ARG ELASTIC_AGENT_VERSION=9.6.0
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/build-elastic-agent-rpm.sh
+ARG STIGCTL_VERSION=0.2.0
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/build-stigctl-rpm.sh
+ARG SMALLSTEP_VERSION=0.73.1
+ARG SMALLSTEP_CHANNEL=edge
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/fetch-smallstep-rpm.sh step-agent
+ARG OPENBAO_VERSION=2.7.4
+ARG OPENTOFU_VERSION=1.13.12
+ARG FLUX_VERSION=2.10.2
+ARG KREW_VERSION=0.5.0
+ARG KUBELOGIN_VERSION=1.36.5
+ARG TALOSCTL_VERSION=1.14.8
+ARG OMNICTL_VERSION=1.15.1
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/build-base-cli-tools-rpm.sh
+
+FROM ${BASE_IMAGE}
+
+LABEL org.opencontainers.image.title="rocky10-bootc-base" \
+      org.opencontainers.image.description="Hardened Rocky Linux 10 bootc base image (FIPS, SELinux, fapolicyd, STIG)" \
+      org.opencontainers.image.vendor="Organisation" \
+      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.base.name="git.resf.org/sig_containers/rocky-bootc:10" \
+      containers.bootc="1" \
+      ostree.bootable="1"
+
+# 0. Upgrade base OS to the latest Rocky Linux 10 point release (keeps /etc/os-release
+#    and kernel in sync with current Rocky repos for bootc-image-builder and kmods)
+RUN dnf -y upgrade \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history* /boot/*
+
+# 1. Organisation CAs, RPM GPG keys and repositories (zero-edit drop-ins)
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/certs,target=/run/build-certs,ro \
+    --mount=type=bind,source=common/gpg-keys,target=/run/build-gpg-keys,ro \
+    --mount=type=bind,source=common/repos,target=/run/build-repos,ro \
+    /run/build-scripts/install-custom-trust.sh
+
+# 2. Security, STIG, identity and smartcard packages
+RUN dnf -y install \
+        crypto-policies-scripts fapolicyd audit aide firewalld chrony rsyslog rsyslog-gnutls \
+        policycoreutils-python-utils s-nail audispd-plugins libreswan postfix cronie pkcs11-provider \
+        sssd sssd-tools sssd-ad sssd-ipa sssd-krb5 sssd-ldap krb5-workstation authselect \
+        realmd adcli oddjob-mkhomedir pcsc-lite pcsc-lite-ccid opensc gnutls-utils nss-tools \
+        tmux usbguard \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history*
+
+# 2b. Elastic Agent FIPS and static CLI tools (RPM-owned binaries under /usr) plus the rootless Podman stack
+RUN --mount=type=bind,from=pkg-builder,source=/out,target=/run/pkg-out,ro \
+    dnf -y install --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=0 \
+        /run/pkg-out/elastic-agent-fips.rpm /run/pkg-out/step-agent.rpm /run/pkg-out/stigctl.rpm /run/pkg-out/base-cli-tools.rpm \
+        git podman skopeo buildah passt shadow-utils-subid containers-common crun conmon netavark aardvark-dns \
+        bash-completion \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history*
+
+# 2c. kubectl from the official Kubernetes repository (fingerprint-pinned key, gpgcheck=1)
+ARG KUBECTL_MINOR=v1.38
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/install-kubectl.sh
+
+# 2d. Lmod environment modules (EPEL used only for this install)
+RUN dnf -y install epel-release \
+    && dnf -y install --enablerepo=crb Lmod \
+    && dnf -y remove epel-release \
+    && install -d -m 0755 /etc/modulefiles /usr/share/modulefiles \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history*
+
+# 3. Kernel arguments and configuration overlay
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/kargs,target=/run/build-kargs,ro \
+    --mount=type=bind,source=common/config,target=/run/build-config,ro \
+    /run/build-scripts/install-config.sh /run/build-config /run/build-kargs \
+    && sed -ri 's/^SELINUX=.*/SELINUX=enforcing/; s/^SELINUXTYPE=.*/SELINUXTYPE=targeted/' /etc/selinux/config
+
+# 3b. Tetragon as a Podman Quadlet (image reference overridable for an internal signed mirror)
+ARG TETRAGON_IMAGE=quay.io/cilium/tetragon:v1.8.0
+RUN sed -i "s#@TETRAGON_IMAGE@#${TETRAGON_IMAGE}#" /usr/share/containers/systemd/tetragon.container \
+    && out=$(/usr/libexec/podman/quadlet -dryrun -no-kmsg-log 2>&1) && echo "$out" | grep -q "^---tetragon.service---" \
+    && ! echo "$out" | grep -qi "error"
+
+# 4. FIPS crypto policy and initramfs
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/setup-fips.sh
+
+# 5. Admin user and identity stack (credentials only via build secrets)
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/admin,target=/run/build-admin,ro \
+    --mount=type=secret,id=admin_ssh_key,required=false \
+    --mount=type=secret,id=admin_password_hash,required=false \
+    /run/build-scripts/setup-admin-user.sh \
+    && /run/build-scripts/setup-identity.sh
+
+# 6. DISA STIG remediation with stigctl (repo-tracked profiles and exceptions are shared with booted hosts)
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/stig,target=/run/build-stig,ro \
+    install -d -m 0755 /usr/share/stigctl/profiles \
+    && install -m 0644 /run/build-stig/profiles/*.yaml /usr/share/stigctl/profiles/ \
+    && install -m 0644 /run/build-stig/exceptions.yaml /usr/share/stigctl/stig/rhel10/v1r3/exceptions.yaml \
+    && /run/build-scripts/apply-stig.sh bootc-host-server
+
+# 7. Re-assert critical settings and enable services
+RUN chmod 0440 /etc/sudoers.d/10-admin-wheel \
+    && visudo -c \
+    && fagenrules \
+    && fagenrules --check \
+    && fapolicyd-cli --check-config \
+    && ssh-keygen -q -t ecdsa -N '' -f /run/hostkey-check && sshd -t -h /run/hostkey-check && rm -f /run/hostkey-check* \
+    && systemctl enable fapolicyd.service firewalld.service auditd.service chronyd.service \
+        rsyslog.service sshd.service pcscd.socket sssd.service oddjobd.service elastic-agent.service step-agent.service step-agent-pkcs11.socket \
+    && systemctl --global enable podman.socket \
+    && (systemctl list-unit-files kdump.service >/dev/null 2>&1 && systemctl disable kdump.service || true) \
+    && authselect current
+
+# 8. Cleanup and lint
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/finalize-image.sh base
+RUN bootc container lint --fatal-warnings

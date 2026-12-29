@@ -1,0 +1,41 @@
+# syntax=docker/dockerfile:1
+# rocky10-bootc-desktop-nvidia: GNOME workstation with NVIDIA GPU drivers (prebuilt kmod, FIPS initramfs)
+# Two-stage build: DKMS, kernel-devel and compilers stay in the throwaway kmod-builder stage;
+# the final image receives only a prebuilt kernel-module RPM and the NVIDIA userspace.
+ARG BASE_IMAGE=localhost/rocky10-bootc-desktop:latest
+
+FROM ${BASE_IMAGE} AS kmod-builder
+ARG NVIDIA_FLAVOR=open
+ARG NVIDIA_VERSION=
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/nvidia,target=/run/build-nvidia,ro \
+    /run/build-scripts/sync-kernel.sh \
+    && /run/build-scripts/install-nvidia-repo.sh
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=secret,id=mok_key,required=false \
+    --mount=type=secret,id=mok_cert,required=false \
+    /run/build-scripts/build-nvidia-kmod-rpm.sh
+
+FROM ${BASE_IMAGE}
+
+LABEL org.opencontainers.image.title="rocky10-bootc-desktop-nvidia" \
+      org.opencontainers.image.description="GNOME workstation with NVIDIA GPU drivers (prebuilt kmod, FIPS initramfs)" \
+      org.opencontainers.image.base.name="localhost/rocky10-bootc-desktop:latest" \
+      containers.bootc="1"
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/nvidia,target=/run/build-nvidia,ro \
+    --mount=type=bind,from=kmod-builder,source=/out,target=/run/nvidia-out,ro \
+    /run/build-scripts/install-nvidia-driver.sh
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=common/nvidia/config,target=/run/build-config,ro \
+    --mount=type=bind,source=common/nvidia/kargs,target=/run/build-kargs,ro \
+    /run/build-scripts/install-config.sh /run/build-config /run/build-kargs \
+    && dconf update \
+    && fagenrules \
+    && fagenrules --check
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/finalize-image.sh desktop-nvidia
+RUN bootc container lint --fatal-warnings

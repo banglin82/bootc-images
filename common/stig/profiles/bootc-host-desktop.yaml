@@ -1,0 +1,4 @@
+schema_version: 1
+profile:
+  id: bootc-host-desktop
+  name: "Rocky Linux 10 bootc GNOME workstation host (booted system)"

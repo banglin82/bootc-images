@@ -1,0 +1,41 @@
+# syntax=docker/dockerfile:1
+# rocky10-bootc-kiosk: single-application GNOME Kiosk thin client for web VDI,
+# branching directly from the hardened base (no desktop applications).
+ARG BASE_IMAGE=localhost/rocky10-bootc-base:latest
+FROM ${BASE_IMAGE}
+
+ARG KIOSK_VDI_URL=https://vdi.example.com
+ARG KIOSK_ALLOWED_DOMAINS=
+
+LABEL org.opencontainers.image.title="rocky10-bootc-kiosk" \
+      org.opencontainers.image.description="Rocky Linux 10 bootc thin-client kiosk (GNOME Kiosk + Firefox) for web VDI" \
+      org.opencontainers.image.base.name="localhost/rocky10-bootc-base:latest" \
+      containers.bootc="1"
+
+RUN dnf -y install --setopt=install_weak_deps=False \
+        --exclude=PackageKit --exclude=gnome-software --exclude=gnome-initial-setup --exclude=gnome-remote-desktop \
+        gdm gnome-kiosk firefox pipewire pipewire-pulseaudio wireplumber NetworkManager-wifi \
+        google-noto-sans-fonts google-noto-sans-mono-fonts dejavu-sans-fonts xdg-desktop-portal-gtk \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history* \
+    && rm -f /usr/share/wayland-sessions/*.desktop /usr/share/xsessions/*.desktop
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=images/kiosk/config,target=/run/build-config,ro \
+    --mount=type=bind,source=images/kiosk/scripts,target=/run/build-kiosk,ro \
+    /run/build-scripts/install-config.sh /run/build-config \
+    && /run/build-kiosk/render-kiosk-config.py \
+    && python3 -m json.tool /etc/firefox/policies/policies.json >/dev/null \
+    && out=$(dconf update 2>&1) && [ -z "$out" ] \
+    && systemctl enable gdm.service \
+    && systemctl set-default graphical.target
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/apply-stig.sh bootc-host-kiosk \
+    && dconf update \
+    && fagenrules \
+    && fagenrules --check
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/finalize-image.sh kiosk
+RUN bootc container lint --fatal-warnings

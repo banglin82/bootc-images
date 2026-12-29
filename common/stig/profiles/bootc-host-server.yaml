@@ -1,0 +1,4 @@
+schema_version: 1
+profile:
+  id: bootc-host-server
+  name: "Rocky Linux 10 bootc headless host (booted system)"

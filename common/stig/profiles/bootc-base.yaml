@@ -1,0 +1,4 @@
+schema_version: 1
+profile:
+  id: bootc-base
+  name: "Rocky Linux 10 bootc image (headless): image build and offline container scan"

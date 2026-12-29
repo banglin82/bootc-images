@@ -1,0 +1,9 @@
+# Members of wheel may run any command after re-authenticating.
+# Never add NOPASSWD or !authenticate here (STIG sudo_remove_nopasswd /
+# sudo_remove_no_authenticate).
+Defaults use_pty
+Defaults logfile="/var/log/sudo.log"
+# STIG sudo_require_reauthentication: always prompt.
+Defaults timestamp_timeout=0
+# STIG selinux_context_elevation_for_sudo: elevate into the sysadm SELinux role.
+%wheel ALL=(ALL) TYPE=sysadm_t ROLE=sysadm_r ALL

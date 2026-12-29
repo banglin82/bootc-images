@@ -1,0 +1,2 @@
+# Copy to common/admin/authorized_keys (gitignored) and replace with real public keys.
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEXAMPLEEXAMPLEEXAMPLEEXAMPLEEXAMPLEEXAMPLEEXA admin@example.com

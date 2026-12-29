@@ -1,0 +1,11 @@
+[Unit]
+Description=VDI Kiosk Web Browser
+BindsTo=gnome-session.target
+After=gnome-session.target
+StartLimitIntervalSec=0
+
+[Service]
+EnvironmentFile=/etc/vdi-kiosk.conf
+ExecStart=/usr/bin/firefox --kiosk --new-instance $VDI_EXTRA_ARGS $VDI_URL
+Restart=always
+RestartSec=1

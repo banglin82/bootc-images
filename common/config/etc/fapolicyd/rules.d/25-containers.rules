@@ -1,0 +1,6 @@
+# Allow the OCI runtimes used by Podman to execute container payloads.
+# Evaluated before 30-patterns.rules so container start-up is not denied.
+allow perm=any pattern=ld_so exe=/usr/bin/crun : all
+allow perm=any pattern=ld_so exe=/usr/bin/runc : all
+allow perm=any uid=0 pattern=ld_so exe=/runc : trust=1
+allow perm=any uid=0 pattern=ld_so exe=/crun : trust=1

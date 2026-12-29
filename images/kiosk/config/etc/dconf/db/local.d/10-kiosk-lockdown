@@ -1,0 +1,28 @@
+# Per-user session lockdowns enforced for every desktop session.
+[org/gnome/desktop/session]
+idle-delay=uint32 600
+
+[org/gnome/desktop/screensaver]
+lock-enabled=true
+lock-delay=uint32 5
+
+[org/gnome/settings-daemon/peripherals/smartcard]
+removal-action='lock-screen'
+
+[org/gnome/settings-daemon/plugins/media-keys]
+logout=['']
+
+[org/gnome/desktop/media-handling]
+automount=false
+automount-open=false
+autorun-never=true
+
+[org/gnome/desktop/wm/keybindings]
+close=@as []
+minimize=@as []
+unmaximize=@as []
+toggle-fullscreen=@as []
+switch-applications=@as []
+switch-windows=@as []
+panel-main-menu=@as []
+panel-run-dialog=@as []

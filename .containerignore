@@ -1,0 +1,10 @@
+.git
+.gitignore
+docs
+ci
+disk-configs
+output
+reports
+Makefile
+scripts
+README.md

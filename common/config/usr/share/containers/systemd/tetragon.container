@@ -1,0 +1,27 @@
+[Unit]
+Description=Tetragon eBPF Runtime Security Agent (Podman Quadlet)
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=@TETRAGON_IMAGE@
+ContainerName=tetragon
+AutoUpdate=registry
+# eBPF, BTF and tracefs access are not possible inside a confined container
+SecurityLabelDisable=true
+PodmanArgs=--privileged --pid=host --cgroupns=host
+Volume=/sys/kernel/btf/vmlinux:/var/lib/tetragon/btf:ro
+Volume=/sys/kernel/debug:/sys/kernel/debug
+Volume=/sys/fs/bpf:/sys/fs/bpf
+Volume=/etc/tetragon:/etc/tetragon:ro
+Volume=/var/log/tetragon:/var/log/tetragon
+Volume=/run/tetragon:/var/run/tetragon
+Exec=--export-filename /var/log/tetragon/tetragon.log --config-dir /etc/tetragon/tetragon.conf.d --tracing-policy-dir /etc/tetragon/tetragon.tp.d
+
+[Service]
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=300
+
+[Install]
+WantedBy=multi-user.target

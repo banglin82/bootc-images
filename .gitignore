@@ -1,0 +1,15 @@
+output/
+reports/
+*.qcow2
+*.raw
+*.iso
+*.key
+*.pem
+!*.pem.example
+!*.example
+common/admin/authorized_keys
+*.local.env
+disk-configs/*.local.toml
+.DS_Store
+common/stig/source/*
+!common/stig/source/README.md

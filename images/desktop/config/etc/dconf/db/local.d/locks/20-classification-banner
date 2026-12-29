@@ -1,0 +1,8 @@
+/org/gnome/shell/enabled-extensions
+/org/gnome/shell/disable-user-extensions
+/org/gnome/shell/extensions/classification-banner/top-banner
+/org/gnome/shell/extensions/classification-banner/bottom-banner
+/org/gnome/shell/extensions/classification-banner/message
+/org/gnome/shell/extensions/classification-banner/color
+/org/gnome/shell/extensions/classification-banner/background-color
+/org/gnome/shell/extensions/classification-banner/system-info

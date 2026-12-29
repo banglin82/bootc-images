@@ -1,0 +1,5 @@
+# Sigstore signature lookup. Signatures created by `cosign sign` are stored in
+# the registry itself; use-sigstore-attachments lets containers/image find them.
+# See docs/signing-and-cicd.md for the production switch.
+default-docker:
+  use-sigstore-attachments: true

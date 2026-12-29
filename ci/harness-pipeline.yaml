@@ -1,0 +1,438 @@
+# Harness template: build -> lint -> stigctl scan + RPM manifests -> STIG/package baseline comparison -> (conditional approval) -> sign and promote.
+# Target: a self-hosted Kubernetes cluster (infrastructure type KubernetesDirect) reached through an in-cluster Harness Delegate.
+# Cluster requirements: a namespace (K8S_NAMESPACE) whose Pod Security Admission allows privileged pods for stage 1 (Podman builds and
+# stigctl scans run in containers); stage 3 runs unprivileged. Builder nodes need roughly 4+ vCPU, 8+ GiB RAM and 40-50 GiB of
+# ephemeral or scratch storage for /var/lib/containers. Every Run step sets resource limits because Harness defaults (400m CPU,
+# 500Mi memory) would OOMKill Podman and stigctl.
+# Import it in Harness (Pipelines > Create > Import from YAML) and adjust identifiers, connectors, project and organisation.
+# Secrets referenced below must exist in the Harness secret manager; the user group account.security_approvers must exist.
+#
+# Flow
+#   1. build_and_scan        builds and lints all images, scans them, compares the scan with the accepted baseline,
+#                            exports every report to object storage and pushes UNSIGNED candidate images.
+#   2. compliance_approval_gate  runs only when the comparison found NEW STIG findings or RPM package changes; a security approver must accept them
+#                            (a JiraCreate step is included commented out).
+#   3. sign_and_promote_baseline  signs the pushed digests and promotes the approved summaries to the baseline location.
+# Hosts that enforce sigstoreSigned reject unsigned images, so nothing deploys before stage 3 has signed it.
+# Stages share nothing on local disk: stage 3 works from the registry and object storage only.
+pipeline:
+  name: rocky10-bootc-images
+  identifier: rocky10_bootc_images
+  projectIdentifier: default_project
+  orgIdentifier: default
+  tags: {}
+  properties:
+    ci:
+      codebase:
+        connectorRef: git_connector        # connector for this repository
+        repoName: bootc-images
+        build: <+input>
+  variables:
+    - name: REGISTRY
+      type: String
+      value: registry.example.com/platform
+    - name: IMAGE_PREFIX
+      type: String
+      value: rocky10-bootc
+    - name: TAG
+      type: String
+      value: <+pipeline.sequenceId>-<+codebase.commitSha>
+    - name: STIG_MAX_FAILS
+      type: String
+      description: Fail the scan step when more rules fail than this (empty = never fail; offline scans have known artifacts).
+      value: ""
+    - name: K8S_NAMESPACE
+      type: String
+      description: Kubernetes namespace for CI build pods (Stage 1 requires Pod Security Admission 'privileged' for Podman).
+      value: harness-ci
+    - name: COMPLIANCE_BUCKET
+      type: String
+      value: compliance-artifacts
+  stages:
+    # ------------------------------------------------------------------ stage 1
+    - stage:
+        name: build_and_scan
+        identifier: build_and_scan
+        description: Build the image DAG with Podman, lint, scan with stigctl and compare against the STIG baseline
+        type: CI
+        spec:
+          cloneCodebase: true
+          caching:
+            enabled: false
+          # Harness mounts an EmptyDir at this path, shared by all steps of the pod; it backs Podman's overlay storage.
+          # If the node root disks are small, remove it from sharedPaths and instead mount a PVC / scratch volume at
+          # /var/lib/containers under infrastructure.spec.volumes (do not declare the path in both places).
+          sharedPaths:
+            - /var/lib/containers
+          infrastructure:
+            type: KubernetesDirect
+            spec:
+              connectorRef: k8s_cluster_connector   # Harness Kubernetes Cluster connector (via in-cluster Delegate)
+              namespace: <+pipeline.variables.K8S_NAMESPACE>
+              serviceAccountName: harness-ci-builder # optional: SA for IRSA/Workload Identity or imagePullSecrets
+              automountServiceAccountToken: true
+              nodeSelector:
+                kubernetes.io/arch: amd64           # add e.g. workload: bootc-builder for a dedicated builder node pool
+              # tolerations:
+              #   - key: workload
+              #     operator: Equal
+              #     value: bootc-builder
+              #     effect: NoSchedule
+              os: Linux
+          execution:
+            steps:
+              - step:
+                  type: Run
+                  name: build images
+                  identifier: build_images
+                  spec:
+                    # Any image providing podman, make, jq and skopeo; privileged because it builds with Podman.
+                    connectorRef: container_registry_connector   # Docker Registry connector for quay.io or your internal mirror (adjust the image path if the connector URL already includes quay.io)
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "4"
+                        memory: 8Gi
+                    privileged: true
+                    shell: Bash
+                    envVariables:
+                      REGISTRY: <+pipeline.variables.REGISTRY>
+                      IMAGE_PREFIX: <+pipeline.variables.IMAGE_PREFIX>
+                      TAG: <+pipeline.variables.TAG>
+                      ADMIN_PASSWORD_HASH: <+secrets.getValue("admin_password_hash")>
+                      # CI_BUILD=1: no intermediate layers, squashed base and flavor layers, pruned builder stages. The seven
+                      # images then occupy about 12 GB (7 unique layers); peak scratch use while building is roughly 25-35 GB.
+                      CI_BUILD: "1"
+                    command: |-
+                      dnf -y install make jq skopeo python3 awscli >/dev/null
+                      make all
+              - step:
+                  type: Run
+                  name: lint images
+                  identifier: lint_images
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "2"
+                        memory: 2Gi
+                    privileged: true
+                    shell: Bash
+                    envVariables:
+                      REGISTRY: <+pipeline.variables.REGISTRY>
+                      IMAGE_PREFIX: <+pipeline.variables.IMAGE_PREFIX>
+                      TAG: <+pipeline.variables.TAG>
+                    command: |-
+                      dnf -y install make jq >/dev/null
+                      make lint
+              - step:
+                  type: Run
+                  name: stigctl STIG scan
+                  identifier: openscap_scan
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "2"
+                        memory: 4Gi
+                    privileged: true
+                    shell: Bash
+                    envVariables:
+                      REGISTRY: <+pipeline.variables.REGISTRY>
+                      IMAGE_PREFIX: <+pipeline.variables.IMAGE_PREFIX>
+                      TAG: <+pipeline.variables.TAG>
+                      STIG_MAX_FAILS: <+pipeline.variables.STIG_MAX_FAILS>
+                      REPORTS_DIR: reports
+                    # -k scans every flavor even if one trips the STIG_MAX_FAILS gate; reports are written before the gate runs.
+                    command: |-
+                      dnf -y install make python3 >/dev/null
+                      make -k scan
+                    # Native Harness test reporting: shows per-rule results on the Tests tab.
+                    reports:
+                      type: JUnit
+                      spec:
+                        paths:
+                          - reports/*-junit.xml
+              - step:
+                  type: Run
+                  name: compare STIG findings and RPM packages with baselines
+                  identifier: compare_changes
+                  when:
+                    stageStatus: All          # compare even if the scan gate failed
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "1"
+                        memory: 1Gi
+                    shell: Bash
+                    envVariables:
+                      AWS_DEFAULT_REGION: us-east-1
+                      COMPLIANCE_BUCKET: <+pipeline.variables.COMPLIANCE_BUCKET>
+                      # On-prem / non-AWS clusters with MinIO, Ceph or other S3-compatible storage: set AWS_ENDPOINT_URL,
+                      # AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY from Harness secrets. On EKS, authenticate with IRSA via
+                      # the serviceAccountName above (S3Upload also supports endpointUrl for S3-compatible stores).
+                    command: |-
+                      dnf -y install python3 awscli >/dev/null
+                      # Prefer the previous approved run's files in object storage; fall back to the git-tracked baselines.
+                      stig_baseline=common/stig/baselines
+                      pkg_baseline=common/packages/baselines
+                      mkdir -p reports/previous-baseline
+                      aws s3 sync "s3://${COMPLIANCE_BUCKET}/openscap/baselines/latest/" reports/previous-baseline/ \
+                          --exclude "*" --include "*-summary.json" --include "*-packages.json" || true
+                      ls reports/previous-baseline/*-summary.json >/dev/null 2>&1 && stig_baseline=reports/previous-baseline
+                      ls reports/previous-baseline/*-packages.json >/dev/null 2>&1 && pkg_baseline=reports/previous-baseline
+                      echo "STIG baseline: ${stig_baseline}; package baseline: ${pkg_baseline}"
+                      python3 scripts/compare-stig.py --baseline-dir "$stig_baseline" --current-dir reports \
+                          --json-out reports/stig-diff.json --md-out reports/stig-diff.md \
+                          --env-out reports/stig-diff.env --no-fail
+                      python3 scripts/compare-packages.py --baseline-dir "$pkg_baseline" --current-dir reports \
+                          --json-out reports/pkg-diff.json --md-out reports/pkg-diff.md \
+                          --env-out reports/pkg-diff.env --no-fail
+                      cat reports/stig-diff.md reports/pkg-diff.md
+                      set -a; . reports/stig-diff.env; . reports/pkg-diff.env; set +a
+                      reasons=()
+                      [[ $STIG_APPROVAL_REQUIRED == true ]] && reasons+=("new STIG findings (${STIG_NEW_FINDINGS_COUNT})")
+                      [[ $PKG_APPROVAL_REQUIRED == true ]] && reasons+=("package changes (${PKG_CHANGES_COUNT}: +${PKG_ADDED_COUNT}/-${PKG_REMOVED_COUNT}/~${PKG_CHANGED_COUNT})")
+                      if (( ${#reasons[@]} )); then
+                        APPROVAL_REQUIRED=true
+                        APPROVAL_REASONS=$(IFS=';'; echo "${reasons[*]}")
+                      else
+                        APPROVAL_REQUIRED=false
+                        APPROVAL_REASONS=none
+                      fi
+                      export APPROVAL_REQUIRED APPROVAL_REASONS STIG_APPROVAL_REQUIRED STIG_NEW_FINDINGS_COUNT STIG_NEW_FINDINGS_LIST \
+                             PKG_APPROVAL_REQUIRED PKG_CHANGES_COUNT PKG_CHANGES_SUMMARY
+                    outputVariables:
+                      - name: APPROVAL_REQUIRED
+                      - name: APPROVAL_REASONS
+                      - name: STIG_APPROVAL_REQUIRED
+                      - name: STIG_NEW_FINDINGS_COUNT
+                      - name: STIG_NEW_FINDINGS_LIST
+                      - name: PKG_APPROVAL_REQUIRED
+                      - name: PKG_CHANGES_COUNT
+                      - name: PKG_CHANGES_SUMMARY
+              - step:
+                  type: Run
+                  name: bundle reports
+                  identifier: bundle_reports
+                  when:
+                    stageStatus: All          # also run after a failed scan gate
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "1"
+                        memory: 1Gi
+                    shell: Bash
+                    command: |-
+                      shopt -s nullglob
+                      cd reports
+                      files=(*-stigctl.json *-junit.xml *-summary.json *-packages.json *.cklb stig-diff.json stig-diff.md pkg-diff.json pkg-diff.md)
+                      (( ${#files[@]} > 0 )) && tar -czf openscap-reports.tar.gz "${files[@]}"
+              - step:
+                  type: S3Upload
+                  name: export reports to S3
+                  identifier: export_reports_s3
+                  when:
+                    stageStatus: All
+                  spec:
+                    connectorRef: aws_connector          # AWS connector with write access to the bucket
+                    region: us-east-1
+                    bucket: <+pipeline.variables.COMPLIANCE_BUCKET>
+                    sourcePath: reports
+                    target: openscap/<+pipeline.sequenceId>
+              # Alternatives (replace the S3Upload step above; adapt stage 1/3 baseline commands accordingly):
+              # - step:
+              #     type: ArtifactoryUpload
+              #     name: export reports to Artifactory
+              #     identifier: export_reports_artifactory
+              #     when:
+              #       stageStatus: All
+              #     spec:
+              #       connectorRef: artifactory_connector
+              #       target: compliance-local/openscap/<+pipeline.sequenceId>
+              #       sourcePath: reports/*
+              # - step:
+              #     type: GCSUpload
+              #     name: export reports to GCS
+              #     identifier: export_reports_gcs
+              #     when:
+              #       stageStatus: All
+              #     spec:
+              #       connectorRef: gcp_connector
+              #       bucket: compliance-artifacts
+              #       sourcePath: reports
+              #       target: openscap/<+pipeline.sequenceId>
+              - step:
+                  type: Run
+                  name: push unsigned candidate images
+                  identifier: push_unsigned_candidates
+                  when:
+                    stageStatus: Success
+                    condition: <+codebase.branch> == "main" || <+codebase.tag> != null
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "2"
+                        memory: 2Gi
+                    privileged: true
+                    shell: Bash
+                    envVariables:
+                      REGISTRY: <+pipeline.variables.REGISTRY>
+                      IMAGE_PREFIX: <+pipeline.variables.IMAGE_PREFIX>
+                      TAG: <+pipeline.variables.TAG>
+                    # Unsigned on purpose: hosts enforcing sigstoreSigned reject these until stage 3 signs them.
+                    command: |-
+                      podman login -u "<+secrets.getValue("registry_user")>" -p "<+secrets.getValue("registry_password")>" "${REGISTRY%%/*}"
+                      for f in base server kiosk desktop desktop-nvidia engineering engineering-nvidia; do
+                        podman push "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"
+                      done
+    # ------------------------------------------------------------------ stage 2
+    - stage:
+        name: compliance_approval_gate
+        identifier: compliance_approval_gate
+        description: Security approval, required only when the scan shows new STIG findings or the RPM package set changed against the accepted baselines
+        type: Approval
+        when:
+          pipelineStatus: Success
+          condition: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.APPROVAL_REQUIRED> == "true"
+        spec:
+          execution:
+            steps:
+              # Optional Jira change ticket. Enable it by uncommenting and adjusting the connector, project and issue type;
+              # then pass <+execution.steps.create_jira_change.issue.key> to the approvers via the approvalMessage below.
+              # - step:
+              #     type: JiraCreate
+              #     name: create Jira change ticket
+              #     identifier: create_jira_change
+              #     timeout: 5m
+              #     spec:
+              #       connectorRef: jira_connector
+              #       projectKey: SEC
+              #       issueType: Change
+              #       fields:
+              #         - name: Summary
+              #           value: "BootC image approval required: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.APPROVAL_REASONS>"
+              #         - name: Description
+              #           value: |-
+              #             New STIG findings: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.STIG_NEW_FINDINGS_COUNT>
+              #             <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.STIG_NEW_FINDINGS_LIST>
+              #             Package changes: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.PKG_CHANGES_COUNT>
+              #             <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.PKG_CHANGES_SUMMARY>
+              #             Reports: s3://<+pipeline.variables.COMPLIANCE_BUCKET>/openscap/<+pipeline.sequenceId>/stig-diff.md
+              #                      s3://<+pipeline.variables.COMPLIANCE_BUCKET>/openscap/<+pipeline.sequenceId>/pkg-diff.md
+              - step:
+                  name: approve compliance changes
+                  identifier: approve_compliance_changes
+                  type: HarnessApproval
+                  timeout: 24h
+                  spec:
+                    approvalMessage: |-
+                      Approval required: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.APPROVAL_REASONS>
+
+                      STIG: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.STIG_NEW_FINDINGS_COUNT> new finding(s) compared with the accepted baseline:
+                      <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.STIG_NEW_FINDINGS_LIST>
+
+                      RPM packages: <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.PKG_CHANGES_COUNT> change(s):
+                      <+pipeline.stages.build_and_scan.spec.execution.steps.compare_changes.output.outputVariables.PKG_CHANGES_SUMMARY>
+
+                      Review the per-rule results on the Harness Tests tab and the diff reports in the compliance bucket:
+                      openscap/<+pipeline.sequenceId>/stig-diff.md
+                      openscap/<+pipeline.sequenceId>/pkg-diff.md
+                      Approving signs the images and promotes this run's scan and package manifests as the new baselines; record the reason below.
+                    includePipelineExecutionHistory: true
+                    isAutoRejectEnabled: false
+                    approvers:
+                      userGroups:
+                        - account.security_approvers
+                      minimumCount: 1
+                      disallowPipelineExecutor: true
+                    approverInputs:
+                      - name: justification
+                        defaultValue: ""
+                      - name: jira_ticket
+                        defaultValue: ""        # optional change ticket id until the JiraCreate step above is enabled
+    # ------------------------------------------------------------------ stage 3
+    - stage:
+        name: sign_and_promote_baseline
+        identifier: sign_and_promote_baseline
+        description: Sign the pushed image digests and promote the approved scan summaries to the baseline location
+        type: CI
+        when:
+          pipelineStatus: Success
+          condition: <+codebase.branch> == "main" || <+codebase.tag> != null
+        spec:
+          cloneCodebase: true                # for ci/sign-image.sh; nothing is taken from stage 1's disk
+          # Stage 3 uses neither Podman nor privileged containers, so an unprivileged namespace works if you prefer.
+          infrastructure:
+            type: KubernetesDirect
+            spec:
+              connectorRef: k8s_cluster_connector
+              namespace: <+pipeline.variables.K8S_NAMESPACE>
+              serviceAccountName: harness-ci-builder
+              automountServiceAccountToken: true
+              nodeSelector:
+                kubernetes.io/arch: amd64
+              os: Linux
+          execution:
+            steps:
+              - step:
+                  type: Run
+                  name: sign images
+                  identifier: sign_images
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "1"
+                        memory: 1Gi
+                    shell: Bash
+                    envVariables:
+                      REGISTRY: <+pipeline.variables.REGISTRY>
+                      IMAGE_PREFIX: <+pipeline.variables.IMAGE_PREFIX>
+                      TAG: <+pipeline.variables.TAG>
+                      COSIGN_KEY: <+secrets.getValue("cosign_key")>              # key or KMS URI; remove for keyless OIDC
+                      COSIGN_PUBLIC_KEY: <+secrets.getValue("cosign_public_key")>
+                      COSIGN_PASSWORD: <+secrets.getValue("cosign_password")>
+                    command: |-
+                      dnf -y install skopeo >/dev/null
+                      curl -fsSL -o /usr/local/bin/cosign https://github.com/sigstore/cosign/releases/latest/download/cosign-linux-amd64
+                      chmod +x /usr/local/bin/cosign
+                      mkdir -p ~/.docker
+                      skopeo login --authfile ~/.docker/config.json -u "<+secrets.getValue("registry_user")>" -p "<+secrets.getValue("registry_password")>" "${REGISTRY%%/*}"
+                      export REGISTRY_AUTH_FILE=~/.docker/config.json
+                      for f in base server kiosk desktop desktop-nvidia engineering engineering-nvidia; do
+                        ci/sign-image.sh "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"
+                      done
+              - step:
+                  type: Run
+                  name: promote compliance baselines
+                  identifier: promote_compliance_baselines
+                  spec:
+                    connectorRef: container_registry_connector
+                    image: quay.io/podman/stable:latest
+                    resources:
+                      limits:
+                        cpu: "1"
+                        memory: 1Gi
+                    shell: Bash
+                    envVariables:
+                      AWS_DEFAULT_REGION: us-east-1
+                      COMPLIANCE_BUCKET: <+pipeline.variables.COMPLIANCE_BUCKET>
+                      RUN_ID: <+pipeline.sequenceId>
+                      # S3-compatible stores (MinIO/Ceph): add AWS_ENDPOINT_URL, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY from Harness
+                      # secrets; on EKS use IRSA through serviceAccountName instead.
+                    # Promotes this (approved or unchanged) run's STIG summaries and package manifests; works purely from object storage.
+                    # With Artifactory/GCS use the matching CLI (jf rt cp / gcloud storage cp) instead.
+                    command: |-
+                      dnf -y install awscli >/dev/null
+                      aws s3 cp "s3://${COMPLIANCE_BUCKET}/openscap/${RUN_ID}/" "s3://${COMPLIANCE_BUCKET}/openscap/baselines/latest/" \
+                          --recursive --exclude "*" --include "*-summary.json" --include "*-packages.json"

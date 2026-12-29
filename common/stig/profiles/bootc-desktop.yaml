@@ -1,0 +1,4 @@
+schema_version: 1
+profile:
+  id: bootc-desktop
+  name: "Rocky Linux 10 bootc GNOME workstation image: image build and offline container scan"

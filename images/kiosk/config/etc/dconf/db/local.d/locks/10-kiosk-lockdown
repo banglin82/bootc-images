@@ -1,0 +1,16 @@
+/org/gnome/desktop/session/idle-delay
+/org/gnome/desktop/screensaver/lock-enabled
+/org/gnome/desktop/screensaver/lock-delay
+/org/gnome/settings-daemon/peripherals/smartcard/removal-action
+/org/gnome/settings-daemon/plugins/media-keys/logout
+/org/gnome/desktop/media-handling/automount
+/org/gnome/desktop/media-handling/automount-open
+/org/gnome/desktop/media-handling/autorun-never
+/org/gnome/desktop/wm/keybindings/close
+/org/gnome/desktop/wm/keybindings/minimize
+/org/gnome/desktop/wm/keybindings/unmaximize
+/org/gnome/desktop/wm/keybindings/toggle-fullscreen
+/org/gnome/desktop/wm/keybindings/switch-applications
+/org/gnome/desktop/wm/keybindings/switch-windows
+/org/gnome/desktop/wm/keybindings/panel-main-menu
+/org/gnome/desktop/wm/keybindings/panel-run-dialog

@@ -1,0 +1,66 @@
+# Copy to .github/workflows/build-sign.yml
+name: build-sign
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  schedule:
+    - cron: "0 5 * * 1"   # weekly rebuild picks up upstream base/security updates
+
+env:
+  REGISTRY: ghcr.io/${{ github.repository_owner }}
+  IMAGE_PREFIX: rocky10-bootc
+  TAG: ${{ github.sha }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: write
+      id-token: write          # keyless cosign signing via GitHub OIDC
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install cosign
+        uses: sigstore/cosign-installer@v3
+      - name: Log in to registry
+        if: github.event_name != 'pull_request'
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | podman login ghcr.io -u "${{ github.actor }}" --password-stdin
+      - name: Build images (DAG order)
+        env:
+          ADMIN_PASSWORD_HASH: ${{ secrets.ADMIN_PASSWORD_HASH }}
+        run: make all
+      - name: Lint and compliance checks
+        run: make lint
+      - name: STIG scan reports (stigctl)
+        run: |
+          make scan
+      - name: Compare STIG findings and RPM packages vs baselines
+        id: compare
+        run: |
+          python3 scripts/compare-stig.py --baseline-dir common/stig/baselines --current-dir reports \
+              --json-out reports/stig-diff.json --md-out reports/stig-diff.md --env-out reports/stig-diff.env --no-fail
+          python3 scripts/compare-packages.py --baseline-dir common/packages/baselines --current-dir reports \
+              --json-out reports/pkg-diff.json --md-out reports/pkg-diff.md --env-out reports/pkg-diff.env --no-fail
+          cat reports/stig-diff.md reports/pkg-diff.md >> "$GITHUB_STEP_SUMMARY"
+          . reports/stig-diff.env; . reports/pkg-diff.env
+          if [ "$STIG_APPROVAL_REQUIRED" = true ] || [ "$PKG_APPROVAL_REQUIRED" = true ]; then approval=true; else approval=false; fi
+          echo "approval_required=${approval}" >> "$GITHUB_OUTPUT"
+          # To force a review when approval_required == 'true', move "Push and sign" into a separate job that
+          # `needs` this one, runs `if: needs.<job>.outputs.approval_required == 'true'` under a GitHub Environment
+          # with required reviewers (and a twin job for 'false' without the environment).
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openscap-reports
+          path: reports/
+      - name: Push and sign
+        if: github.event_name != 'pull_request'
+        env:
+          COSIGN_CERT_OIDC_ISSUER: https://token.actions.githubusercontent.com
+          COSIGN_CERT_IDENTITY_REGEXP: ^https://github.com/${{ github.repository }}/
+        run: |
+          for f in base server kiosk desktop desktop-nvidia engineering engineering-nvidia; do
+            podman push "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"
+            ci/sign-image.sh "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"
+          done

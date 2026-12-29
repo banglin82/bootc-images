@@ -1,0 +1,10 @@
+# Default desktop wallpaper (user-changeable; rocky-backgrounds is also installed).
+# To swap in a PNG/JPG/SVG, place it in images/desktop/config/usr/share/backgrounds/custom/
+# and update the URI here and in usr/share/gnome-background-properties/custom-wallpaper.xml.
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/custom/default.svg'
+picture-uri-dark='file:///usr/share/backgrounds/custom/default.svg'
+picture-options='zoom'
+primary-color='#0b1220'
+secondary-color='#16243d'
+color-shading-type='solid'

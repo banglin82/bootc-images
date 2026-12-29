@@ -1,0 +1,28 @@
+# syntax=docker/dockerfile:1
+# rocky10-bootc-server: headless server on top of the hardened base.
+ARG BASE_IMAGE=localhost/rocky10-bootc-base:latest
+FROM ${BASE_IMAGE}
+
+LABEL org.opencontainers.image.title="rocky10-bootc-server" \
+      org.opencontainers.image.description="Hardened headless Rocky Linux 10 bootc server image" \
+      org.opencontainers.image.base.name="localhost/rocky10-bootc-base:latest" \
+      containers.bootc="1"
+
+RUN dnf -y install jq vim-enhanced bind-utils sysstat bash-completion \
+    && dnf clean all \
+    && rm -rf /var/cache/dnf /var/log/dnf* /var/log/hawkey.log /var/lib/dnf/history*
+
+RUN systemctl set-default multi-user.target \
+    && firewall-offline-cmd --zone=public --remove-service-from-zone=cockpit \
+    && firewall-offline-cmd --zone=public --remove-service-from-zone=dhcpv6-client \
+    && { firewall-offline-cmd --zone=public --list-services | grep -qw ssh \
+         || firewall-offline-cmd --zone=public --add-service-to-zone=ssh; } \
+    && rm -f /etc/firewalld/zones/*.old \
+    && [ "$(firewall-offline-cmd --zone=public --list-services)" = "ssh" ] \
+    && systemctl enable sysstat.service \
+    && fagenrules \
+    && fagenrules --check
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/finalize-image.sh server
+RUN bootc container lint --fatal-warnings

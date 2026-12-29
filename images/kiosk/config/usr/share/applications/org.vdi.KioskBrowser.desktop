@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=VDI Kiosk Browser
+Comment=Fullscreen VDI Web Client
+Exec=/usr/bin/firefox --kiosk --new-instance
+Categories=Core;System;
+NoDisplay=true
+X-GNOME-HiddenUnderSystemd=true

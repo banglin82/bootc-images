@@ -1,0 +1,23 @@
+# Copy to 10-smartcard.conf (mode 0600, root:root) once the host is enrolled
+# with `realm join` or `ipa-client-install`. sssd only reads files ending in
+# .conf, so this template is inert as shipped.
+#
+# [sssd]
+# services = nss, pam
+#
+# [pam]
+# pam_cert_auth = True
+# offline_credentials_expiration = 1
+# pam_cert_db_path = /etc/sssd/pki/sssd_auth_ca_db.pem
+# certificate_verification = ocsp_dgst=sha512
+#
+# [domain/EXAMPLE.COM]
+# # Map certificates to accounts; adapt the rule to your PKI.
+# [certmap/EXAMPLE.COM/smartcard_users]
+# matchrule = <SUBJECT>.*CN=.*,OU=PEOPLE,O=EXAMPLE.*
+# maprule = (userCertificate;binary={cert!bin})
+# domains = EXAMPLE.COM
+# priority = 10
+#
+# Once enrolled, enforce smartcard-only login:
+#   authselect enable-feature with-smartcard-required

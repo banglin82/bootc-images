@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16243d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#base)"/>
+  <rect width="3840" height="2160" fill="url(#glow)"/>
+  <g stroke="#1e3a5f" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="0" y1="0" x2="0" y2="2160"/>
+    <line x1="240" y1="0" x2="240" y2="2160"/>
+    <line x1="480" y1="0" x2="480" y2="2160"/>
+    <line x1="720" y1="0" x2="720" y2="2160"/>
+    <line x1="960" y1="0" x2="960" y2="2160"/>
+    <line x1="1200" y1="0" x2="1200" y2="2160"/>
+    <line x1="1440" y1="0" x2="1440" y2="2160"/>
+    <line x1="1680" y1="0" x2="1680" y2="2160"/>
+    <line x1="1920" y1="0" x2="1920" y2="2160"/>
+    <line x1="2160" y1="0" x2="2160" y2="2160"/>
+    <line x1="2400" y1="0" x2="2400" y2="2160"/>
+    <line x1="2640" y1="0" x2="2640" y2="2160"/>
+    <line x1="2880" y1="0" x2="2880" y2="2160"/>
+    <line x1="3120" y1="0" x2="3120" y2="2160"/>
+    <line x1="3360" y1="0" x2="3360" y2="2160"/>
+    <line x1="3600" y1="0" x2="3600" y2="2160"/>
+    <line x1="3840" y1="0" x2="3840" y2="2160"/>
+    <line x1="0" y1="0" x2="3840" y2="0"/>
+    <line x1="0" y1="240" x2="3840" y2="240"/>
+    <line x1="0" y1="480" x2="3840" y2="480"/>
+    <line x1="0" y1="720" x2="3840" y2="720"/>
+    <line x1="0" y1="960" x2="3840" y2="960"/>
+    <line x1="0" y1="1200" x2="3840" y2="1200"/>
+    <line x1="0" y1="1440" x2="3840" y2="1440"/>
+    <line x1="0" y1="1680" x2="3840" y2="1680"/>
+    <line x1="0" y1="1920" x2="3840" y2="1920"/>
+    <line x1="0" y1="2160" x2="3840" y2="2160"/>
+  </g>
+  <polygon points="1698,703 1065,896 1215,252" fill="#1e3a5f" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2823,289 2335,673 1951,185 2439,-199" fill="#16243d" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="508,1027 361,1198 139,1156 64,943 211,772 433,814" fill="#1e3a5f" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="3052,327 2754,696 2285,623 2114,179 2412,-190 2881,-117" fill="#38bdf8" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2575,689 2303,872 2008,729 1985,401 2257,218 2552,361" fill="#1e3a5f" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2385,954 2080,831 2203,526 2508,649" fill="#1e3a5f" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2203,1123 2127,695 2459,416 2867,563 2943,991 2611,1270" fill="#16243d" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="1301,1476 1232,1047 1661,978 1730,1407" fill="#38bdf8" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="1938,1400 1997,956 2411,785 2766,1058 2707,1502 2293,1673" fill="#16243d" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2702,418 2495,539 2287,420 2286,180 2493,59 2701,178" fill="#1e3a5f" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="3430,2049 3977,1639 4059,2318" fill="#1e3a5f" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="1273,1903 927,1564 1047,1095 1513,965 1859,1304 1739,1773" fill="#16243d" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="3255,642 3123,353 3308,94 3625,124 3757,413 3572,672" fill="#1e3a5f" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="3314,1666 2809,1744 2489,1346 2674,870 3179,792 3499,1190" fill="#16243d" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="-31,2230 -247,1768 215,1552 431,2014" fill="#16243d" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="971,1410 660,1255 815,944 1126,1099" fill="#16243d" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="322,1977 439,1540 891,1516 1053,1939 701,2223" fill="#16243d" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2533,1749 2671,1413 3031,1365 3253,1653 3115,1989 2755,2037" fill="#38bdf8" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="1019,630 710,917 423,608 732,321" fill="#38bdf8" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="1126,269 922,118 949,-134 1182,-237 1386,-86 1359,166" fill="#1e3a5f" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2895,2602 2369,1924 3220,1807" fill="#16243d" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="1539,1827 1402,1638 1498,1425 1729,1401 1866,1590 1770,1803" fill="#1e3a5f" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="656,992 138,1236 -106,718 412,474" fill="#1e3a5f" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="-448,692 161,195 287,971" fill="#1e3a5f" fill-opacity="0.05" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="4022,1073 3609,1344 3168,1122 3140,629 3553,358 3994,580" fill="#1e3a5f" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+  <polygon points="2861,1641 2139,1758 2398,1074" fill="#16243d" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+</svg>

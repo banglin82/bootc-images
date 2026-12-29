@@ -1,0 +1,4 @@
+schema_version: 1
+profile:
+  id: workstation
+  name: "Rocky Linux 10 workstation"

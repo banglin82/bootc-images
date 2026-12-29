@@ -1,0 +1,6790 @@
+{
+  "flavor": "kiosk",
+  "package_count": 848,
+  "packages": [
+    {
+      "name": "Lmod",
+      "epoch": "0",
+      "version": "9.4.2",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "9.4.2-1.el10_3"
+    },
+    {
+      "name": "ModemManager-glib",
+      "epoch": "0",
+      "version": "1.22.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.22.0-7.el10"
+    },
+    {
+      "name": "NetworkManager",
+      "epoch": "1",
+      "version": "1.58.0",
+      "release": "4.el10_3",
+      "arch": "x86_64",
+      "evr": "1:1.58.0-4.el10_3"
+    },
+    {
+      "name": "NetworkManager-cloud-setup",
+      "epoch": "1",
+      "version": "1.58.0",
+      "release": "4.el10_3",
+      "arch": "x86_64",
+      "evr": "1:1.58.0-4.el10_3"
+    },
+    {
+      "name": "NetworkManager-libnm",
+      "epoch": "1",
+      "version": "1.58.0",
+      "release": "4.el10_3",
+      "arch": "x86_64",
+      "evr": "1:1.58.0-4.el10_3"
+    },
+    {
+      "name": "NetworkManager-tui",
+      "epoch": "1",
+      "version": "1.58.0",
+      "release": "4.el10_3",
+      "arch": "x86_64",
+      "evr": "1:1.58.0-4.el10_3"
+    },
+    {
+      "name": "NetworkManager-wifi",
+      "epoch": "1",
+      "version": "1.58.0",
+      "release": "4.el10_3",
+      "arch": "x86_64",
+      "evr": "1:1.58.0-4.el10_3"
+    },
+    {
+      "name": "WALinuxAgent-udev",
+      "epoch": "0",
+      "version": "2.14.0.1",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "2.14.0.1-3.el10"
+    },
+    {
+      "name": "aardvark-dns",
+      "epoch": "4",
+      "version": "2.1.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "4:2.1.0-1.el10"
+    },
+    {
+      "name": "accountsservice",
+      "epoch": "0",
+      "version": "23.13.9",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "23.13.9-8.el10"
+    },
+    {
+      "name": "accountsservice-libs",
+      "epoch": "0",
+      "version": "23.13.9",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "23.13.9-8.el10"
+    },
+    {
+      "name": "acl",
+      "epoch": "0",
+      "version": "2.4.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.4.0-2.el10"
+    },
+    {
+      "name": "adcli",
+      "epoch": "0",
+      "version": "0.9.3.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.9.3.1-3.el10"
+    },
+    {
+      "name": "adcli-selinux",
+      "epoch": "0",
+      "version": "0.9.3.1",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "0.9.3.1-3.el10"
+    },
+    {
+      "name": "adwaita-cursor-theme",
+      "epoch": "0",
+      "version": "46.0",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "46.0-3.el10"
+    },
+    {
+      "name": "adwaita-icon-theme",
+      "epoch": "0",
+      "version": "46.0",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "46.0-3.el10"
+    },
+    {
+      "name": "aide",
+      "epoch": "0",
+      "version": "0.19.2",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "0.19.2-7.el10"
+    },
+    {
+      "name": "alsa-lib",
+      "epoch": "0",
+      "version": "1.2.16.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.2.16.1-1.el10"
+    },
+    {
+      "name": "alternatives",
+      "epoch": "0",
+      "version": "1.30",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.30-2.el10"
+    },
+    {
+      "name": "amd-gpu-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "amd-ucode-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "appstream",
+      "epoch": "0",
+      "version": "1.0.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.0.2-5.el10"
+    },
+    {
+      "name": "appstream-data",
+      "epoch": "1",
+      "version": "10",
+      "release": "20250213.1.el10",
+      "arch": "noarch",
+      "evr": "1:10-20250213.1.el10"
+    },
+    {
+      "name": "at-spi2-atk",
+      "epoch": "0",
+      "version": "2.56.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.56.1-1.el10"
+    },
+    {
+      "name": "at-spi2-core",
+      "epoch": "0",
+      "version": "2.56.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.56.1-1.el10"
+    },
+    {
+      "name": "atheros-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "atk",
+      "epoch": "0",
+      "version": "2.56.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.56.1-1.el10"
+    },
+    {
+      "name": "attr",
+      "epoch": "0",
+      "version": "2.6.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.6.0-2.el10"
+    },
+    {
+      "name": "audispd-plugins",
+      "epoch": "0",
+      "version": "4.2.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "4.2.1-3.el10"
+    },
+    {
+      "name": "audit",
+      "epoch": "0",
+      "version": "4.2.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "4.2.1-3.el10"
+    },
+    {
+      "name": "audit-libs",
+      "epoch": "0",
+      "version": "4.2.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "4.2.1-3.el10"
+    },
+    {
+      "name": "audit-rules",
+      "epoch": "0",
+      "version": "4.2.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "4.2.1-3.el10"
+    },
+    {
+      "name": "authselect",
+      "epoch": "0",
+      "version": "1.5.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.5.3-1.el10"
+    },
+    {
+      "name": "authselect-libs",
+      "epoch": "0",
+      "version": "1.5.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.5.3-1.el10"
+    },
+    {
+      "name": "avahi-glib",
+      "epoch": "0",
+      "version": "0.9~rc2",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.9~rc2-3.el10"
+    },
+    {
+      "name": "avahi-libs",
+      "epoch": "0",
+      "version": "0.9~rc2",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.9~rc2-3.el10"
+    },
+    {
+      "name": "base-cli-tools",
+      "epoch": "0",
+      "version": "1.0",
+      "release": "1.bootc",
+      "arch": "x86_64",
+      "evr": "1.0-1.bootc"
+    },
+    {
+      "name": "basesystem",
+      "epoch": "0",
+      "version": "11",
+      "release": "22.el10",
+      "arch": "noarch",
+      "evr": "11-22.el10"
+    },
+    {
+      "name": "bash",
+      "epoch": "0",
+      "version": "5.2.26",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "5.2.26-6.el10"
+    },
+    {
+      "name": "bash-completion",
+      "epoch": "1",
+      "version": "2.11",
+      "release": "16.el10",
+      "arch": "noarch",
+      "evr": "1:2.11-16.el10"
+    },
+    {
+      "name": "bind-libs",
+      "epoch": "32",
+      "version": "9.18.33",
+      "release": "30.el10_3.1",
+      "arch": "x86_64",
+      "evr": "32:9.18.33-30.el10_3.1"
+    },
+    {
+      "name": "bind-license",
+      "epoch": "32",
+      "version": "9.18.33",
+      "release": "30.el10_3.1",
+      "arch": "noarch",
+      "evr": "32:9.18.33-30.el10_3.1"
+    },
+    {
+      "name": "bind-utils",
+      "epoch": "32",
+      "version": "9.18.33",
+      "release": "30.el10_3.1",
+      "arch": "x86_64",
+      "evr": "32:9.18.33-30.el10_3.1"
+    },
+    {
+      "name": "bluez",
+      "epoch": "0",
+      "version": "5.87+2.git8750129efca8",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "5.87+2.git8750129efca8-1.el10_3"
+    },
+    {
+      "name": "bluez-libs",
+      "epoch": "0",
+      "version": "5.87+2.git8750129efca8",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "5.87+2.git8750129efca8-1.el10_3"
+    },
+    {
+      "name": "bootc",
+      "epoch": "0",
+      "version": "1.17.1",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.17.1-1.el10_3"
+    },
+    {
+      "name": "bootupd",
+      "epoch": "0",
+      "version": "0.2.35",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "0.2.35-1.el10_2"
+    },
+    {
+      "name": "brcmfmac-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "bubblewrap",
+      "epoch": "0",
+      "version": "0.10.0",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "0.10.0-5.el10_2"
+    },
+    {
+      "name": "buildah",
+      "epoch": "2",
+      "version": "1.45.2",
+      "release": "2.el10_3",
+      "arch": "x86_64",
+      "evr": "2:1.45.2-2.el10_3"
+    },
+    {
+      "name": "bzip2",
+      "epoch": "0",
+      "version": "1.0.8",
+      "release": "25.el10",
+      "arch": "x86_64",
+      "evr": "1.0.8-25.el10"
+    },
+    {
+      "name": "bzip2-libs",
+      "epoch": "0",
+      "version": "1.0.8",
+      "release": "25.el10",
+      "arch": "x86_64",
+      "evr": "1.0.8-25.el10"
+    },
+    {
+      "name": "c-ares",
+      "epoch": "0",
+      "version": "1.34.6",
+      "release": "5.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.34.6-5.el10_3.2"
+    },
+    {
+      "name": "ca-certificates",
+      "epoch": "0",
+      "version": "2026.2.92_v9.0.319",
+      "release": "100.3.el10_2",
+      "arch": "noarch",
+      "evr": "2026.2.92_v9.0.319-100.3.el10_2"
+    },
+    {
+      "name": "cairo",
+      "epoch": "0",
+      "version": "1.18.2",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.18.2-3.el10"
+    },
+    {
+      "name": "cairo-gobject",
+      "epoch": "0",
+      "version": "1.18.2",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.18.2-3.el10"
+    },
+    {
+      "name": "catatonit",
+      "epoch": "5",
+      "version": "0.2.1",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "5:0.2.1-4.el10"
+    },
+    {
+      "name": "checkpolicy",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "3.11-2.el10"
+    },
+    {
+      "name": "chrony",
+      "epoch": "0",
+      "version": "4.8",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "4.8-2.el10"
+    },
+    {
+      "name": "cirrus-audio-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "clevis",
+      "epoch": "0",
+      "version": "23",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "23-2.el10"
+    },
+    {
+      "name": "clevis-dracut",
+      "epoch": "0",
+      "version": "23",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "23-2.el10"
+    },
+    {
+      "name": "clevis-luks",
+      "epoch": "0",
+      "version": "23",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "23-2.el10"
+    },
+    {
+      "name": "clevis-pin-tpm2",
+      "epoch": "0",
+      "version": "0.5.5",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.5.5-1.el10"
+    },
+    {
+      "name": "clevis-systemd",
+      "epoch": "0",
+      "version": "23",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "23-2.el10"
+    },
+    {
+      "name": "cloud-utils-growpart",
+      "epoch": "0",
+      "version": "0.33",
+      "release": "11.el10",
+      "arch": "noarch",
+      "evr": "0.33-11.el10"
+    },
+    {
+      "name": "color-filesystem",
+      "epoch": "0",
+      "version": "1",
+      "release": "35.el10",
+      "arch": "noarch",
+      "evr": "1-35.el10"
+    },
+    {
+      "name": "colord",
+      "epoch": "0",
+      "version": "1.4.7",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.4.7-6.el10"
+    },
+    {
+      "name": "colord-gtk4",
+      "epoch": "0",
+      "version": "0.3.1",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "0.3.1-4.el10"
+    },
+    {
+      "name": "colord-libs",
+      "epoch": "0",
+      "version": "1.4.7",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.4.7-6.el10"
+    },
+    {
+      "name": "composefs",
+      "epoch": "0",
+      "version": "1.0.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.0.8-1.el10"
+    },
+    {
+      "name": "composefs-libs",
+      "epoch": "0",
+      "version": "1.0.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.0.8-1.el10"
+    },
+    {
+      "name": "conmon",
+      "epoch": "3",
+      "version": "2.2.1",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "3:2.2.1-4.el10"
+    },
+    {
+      "name": "console-login-helper-messages",
+      "epoch": "0",
+      "version": "0.21.3",
+      "release": "10.el10",
+      "arch": "noarch",
+      "evr": "0.21.3-10.el10"
+    },
+    {
+      "name": "console-login-helper-messages-issuegen",
+      "epoch": "0",
+      "version": "0.21.3",
+      "release": "10.el10",
+      "arch": "noarch",
+      "evr": "0.21.3-10.el10"
+    },
+    {
+      "name": "console-login-helper-messages-profile",
+      "epoch": "0",
+      "version": "0.21.3",
+      "release": "10.el10",
+      "arch": "noarch",
+      "evr": "0.21.3-10.el10"
+    },
+    {
+      "name": "container-selinux",
+      "epoch": "4",
+      "version": "2.250.0",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "4:2.250.0-1.el10"
+    },
+    {
+      "name": "containers-common",
+      "epoch": "6",
+      "version": "6.1",
+      "release": "2.el10_3",
+      "arch": "noarch",
+      "evr": "6:6.1-2.el10_3"
+    },
+    {
+      "name": "containers-common-extra",
+      "epoch": "6",
+      "version": "6.1",
+      "release": "2.el10_3",
+      "arch": "noarch",
+      "evr": "6:6.1-2.el10_3"
+    },
+    {
+      "name": "coreutils",
+      "epoch": "0",
+      "version": "9.5",
+      "release": "14.el10_3",
+      "arch": "x86_64",
+      "evr": "9.5-14.el10_3"
+    },
+    {
+      "name": "coreutils-common",
+      "epoch": "0",
+      "version": "9.5",
+      "release": "14.el10_3",
+      "arch": "x86_64",
+      "evr": "9.5-14.el10_3"
+    },
+    {
+      "name": "cpio",
+      "epoch": "0",
+      "version": "2.15",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.15-3.el10"
+    },
+    {
+      "name": "cracklib",
+      "epoch": "0",
+      "version": "2.9.11",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "2.9.11-8.el10"
+    },
+    {
+      "name": "cracklib-dicts",
+      "epoch": "0",
+      "version": "2.9.11",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "2.9.11-8.el10"
+    },
+    {
+      "name": "criu",
+      "epoch": "0",
+      "version": "4.2",
+      "release": "10.el10_3",
+      "arch": "x86_64",
+      "evr": "4.2-10.el10_3"
+    },
+    {
+      "name": "criu-libs",
+      "epoch": "0",
+      "version": "4.2",
+      "release": "10.el10_3",
+      "arch": "x86_64",
+      "evr": "4.2-10.el10_3"
+    },
+    {
+      "name": "cronie",
+      "epoch": "0",
+      "version": "1.7.0",
+      "release": "15.el10",
+      "arch": "x86_64",
+      "evr": "1.7.0-15.el10"
+    },
+    {
+      "name": "cronie-anacron",
+      "epoch": "0",
+      "version": "1.7.0",
+      "release": "15.el10",
+      "arch": "x86_64",
+      "evr": "1.7.0-15.el10"
+    },
+    {
+      "name": "crontabs",
+      "epoch": "0",
+      "version": "1.11^20190603git9e74f2d",
+      "release": "6.el10",
+      "arch": "noarch",
+      "evr": "1.11^20190603git9e74f2d-6.el10"
+    },
+    {
+      "name": "crun",
+      "epoch": "0",
+      "version": "1.31",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.31-1.el10_3"
+    },
+    {
+      "name": "crypto-policies",
+      "epoch": "0",
+      "version": "20260811",
+      "release": "1.git4dcd294.el10",
+      "arch": "noarch",
+      "evr": "20260811-1.git4dcd294.el10"
+    },
+    {
+      "name": "crypto-policies-scripts",
+      "epoch": "0",
+      "version": "20260811",
+      "release": "1.git4dcd294.el10",
+      "arch": "noarch",
+      "evr": "20260811-1.git4dcd294.el10"
+    },
+    {
+      "name": "cryptsetup",
+      "epoch": "0",
+      "version": "2.8.6",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.8.6-2.el10"
+    },
+    {
+      "name": "cryptsetup-libs",
+      "epoch": "0",
+      "version": "2.8.6",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.8.6-2.el10"
+    },
+    {
+      "name": "cups-filesystem",
+      "epoch": "1",
+      "version": "2.4.10",
+      "release": "21.el10_3",
+      "arch": "noarch",
+      "evr": "1:2.4.10-21.el10_3"
+    },
+    {
+      "name": "cups-libs",
+      "epoch": "1",
+      "version": "2.4.10",
+      "release": "21.el10_3",
+      "arch": "x86_64",
+      "evr": "1:2.4.10-21.el10_3"
+    },
+    {
+      "name": "cups-pk-helper",
+      "epoch": "0",
+      "version": "0.2.7",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "0.2.7-9.el10"
+    },
+    {
+      "name": "curl",
+      "epoch": "0",
+      "version": "8.12.1",
+      "release": "9.el10_3",
+      "arch": "x86_64",
+      "evr": "8.12.1-9.el10_3"
+    },
+    {
+      "name": "cyrus-sasl-gssapi",
+      "epoch": "0",
+      "version": "2.1.28",
+      "release": "30.el10_2",
+      "arch": "x86_64",
+      "evr": "2.1.28-30.el10_2"
+    },
+    {
+      "name": "cyrus-sasl-lib",
+      "epoch": "0",
+      "version": "2.1.28",
+      "release": "30.el10_2",
+      "arch": "x86_64",
+      "evr": "2.1.28-30.el10_2"
+    },
+    {
+      "name": "dbus",
+      "epoch": "1",
+      "version": "1.14.10",
+      "release": "6.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1:1.14.10-6.el10_3.1"
+    },
+    {
+      "name": "dbus-broker",
+      "epoch": "0",
+      "version": "36",
+      "release": "5.el10_3",
+      "arch": "x86_64",
+      "evr": "36-5.el10_3"
+    },
+    {
+      "name": "dbus-common",
+      "epoch": "1",
+      "version": "1.14.10",
+      "release": "6.el10_3.1",
+      "arch": "noarch",
+      "evr": "1:1.14.10-6.el10_3.1"
+    },
+    {
+      "name": "dbus-daemon",
+      "epoch": "1",
+      "version": "1.14.10",
+      "release": "6.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1:1.14.10-6.el10_3.1"
+    },
+    {
+      "name": "dbus-libs",
+      "epoch": "1",
+      "version": "1.14.10",
+      "release": "6.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1:1.14.10-6.el10_3.1"
+    },
+    {
+      "name": "dbus-tools",
+      "epoch": "1",
+      "version": "1.14.10",
+      "release": "6.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1:1.14.10-6.el10_3.1"
+    },
+    {
+      "name": "dconf",
+      "epoch": "0",
+      "version": "0.40.0",
+      "release": "17.el10",
+      "arch": "x86_64",
+      "evr": "0.40.0-17.el10"
+    },
+    {
+      "name": "default-fonts-core-sans",
+      "epoch": "0",
+      "version": "4.1",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "4.1-3.el10"
+    },
+    {
+      "name": "dejavu-sans-fonts",
+      "epoch": "0",
+      "version": "2.37",
+      "release": "25.el10",
+      "arch": "noarch",
+      "evr": "2.37-25.el10"
+    },
+    {
+      "name": "desktop-file-utils",
+      "epoch": "0",
+      "version": "0.26",
+      "release": "15.el10_1",
+      "arch": "x86_64",
+      "evr": "0.26-15.el10_1"
+    },
+    {
+      "name": "device-mapper",
+      "epoch": "10",
+      "version": "1.02.215",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "10:1.02.215-3.el10"
+    },
+    {
+      "name": "device-mapper-event",
+      "epoch": "10",
+      "version": "1.02.215",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "10:1.02.215-3.el10"
+    },
+    {
+      "name": "device-mapper-event-libs",
+      "epoch": "10",
+      "version": "1.02.215",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "10:1.02.215-3.el10"
+    },
+    {
+      "name": "device-mapper-libs",
+      "epoch": "10",
+      "version": "1.02.215",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "10:1.02.215-3.el10"
+    },
+    {
+      "name": "device-mapper-persistent-data",
+      "epoch": "0",
+      "version": "1.3.2",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.3.2-1.el10"
+    },
+    {
+      "name": "diffutils",
+      "epoch": "0",
+      "version": "3.10",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "3.10-8.el10"
+    },
+    {
+      "name": "dmidecode",
+      "epoch": "1",
+      "version": "3.6",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1:3.6-5.el10"
+    },
+    {
+      "name": "dnf",
+      "epoch": "0",
+      "version": "4.20.0",
+      "release": "28.el10.rocky.0.1",
+      "arch": "noarch",
+      "evr": "4.20.0-28.el10.rocky.0.1"
+    },
+    {
+      "name": "dnf-bootc",
+      "epoch": "0",
+      "version": "4.20.0",
+      "release": "28.el10.rocky.0.1",
+      "arch": "noarch",
+      "evr": "4.20.0-28.el10.rocky.0.1"
+    },
+    {
+      "name": "dnf-data",
+      "epoch": "0",
+      "version": "4.20.0",
+      "release": "28.el10.rocky.0.1",
+      "arch": "noarch",
+      "evr": "4.20.0-28.el10.rocky.0.1"
+    },
+    {
+      "name": "dosfstools",
+      "epoch": "0",
+      "version": "4.2",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "4.2-12.el10"
+    },
+    {
+      "name": "dracut",
+      "epoch": "0",
+      "version": "107",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "107-11.el10"
+    },
+    {
+      "name": "dracut-network",
+      "epoch": "0",
+      "version": "107",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "107-11.el10"
+    },
+    {
+      "name": "dracut-squash",
+      "epoch": "0",
+      "version": "107",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "107-11.el10"
+    },
+    {
+      "name": "duktape",
+      "epoch": "0",
+      "version": "2.7.0",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "2.7.0-10.el10"
+    },
+    {
+      "name": "e2fsprogs",
+      "epoch": "0",
+      "version": "1.47.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.47.1-5.el10"
+    },
+    {
+      "name": "e2fsprogs-libs",
+      "epoch": "0",
+      "version": "1.47.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.47.1-5.el10"
+    },
+    {
+      "name": "efi-filesystem",
+      "epoch": "0",
+      "version": "6",
+      "release": "8.el10",
+      "arch": "noarch",
+      "evr": "6-8.el10"
+    },
+    {
+      "name": "efibootmgr",
+      "epoch": "0",
+      "version": "18",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "18-9.el10"
+    },
+    {
+      "name": "efivar-libs",
+      "epoch": "0",
+      "version": "39",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "39-3.el10"
+    },
+    {
+      "name": "elastic-agent-fips",
+      "epoch": "0",
+      "version": "9.6.0",
+      "release": "1.bootc",
+      "arch": "x86_64",
+      "evr": "9.6.0-1.bootc"
+    },
+    {
+      "name": "elfutils-debuginfod-client",
+      "epoch": "0",
+      "version": "0.195",
+      "release": "1.el10.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "0.195-1.el10.rocky.0.1"
+    },
+    {
+      "name": "elfutils-default-yama-scope",
+      "epoch": "0",
+      "version": "0.195",
+      "release": "1.el10.rocky.0.1",
+      "arch": "noarch",
+      "evr": "0.195-1.el10.rocky.0.1"
+    },
+    {
+      "name": "elfutils-libelf",
+      "epoch": "0",
+      "version": "0.195",
+      "release": "1.el10.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "0.195-1.el10.rocky.0.1"
+    },
+    {
+      "name": "elfutils-libs",
+      "epoch": "0",
+      "version": "0.195",
+      "release": "1.el10.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "0.195-1.el10.rocky.0.1"
+    },
+    {
+      "name": "emacs-filesystem",
+      "epoch": "1",
+      "version": "29.4",
+      "release": "19.el10_3",
+      "arch": "noarch",
+      "evr": "1:29.4-19.el10_3"
+    },
+    {
+      "name": "erofs-utils",
+      "epoch": "0",
+      "version": "1.8.10",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.8.10-1.el10"
+    },
+    {
+      "name": "ethtool",
+      "epoch": "2",
+      "version": "6.19",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2:6.19-1.el10"
+    },
+    {
+      "name": "evolution-data-server",
+      "epoch": "0",
+      "version": "3.52.4",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.52.4-3.el10"
+    },
+    {
+      "name": "evolution-data-server-langpacks",
+      "epoch": "0",
+      "version": "3.52.4",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "3.52.4-3.el10"
+    },
+    {
+      "name": "exfatprogs",
+      "epoch": "0",
+      "version": "1.2.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.2.8-1.el10"
+    },
+    {
+      "name": "expat",
+      "epoch": "0",
+      "version": "2.7.3",
+      "release": "2.el10_3.11",
+      "arch": "x86_64",
+      "evr": "2.7.3-2.el10_3.11"
+    },
+    {
+      "name": "fapolicyd",
+      "epoch": "0",
+      "version": "2.0.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.0.1-1.el10"
+    },
+    {
+      "name": "fapolicyd-selinux",
+      "epoch": "0",
+      "version": "2.0.1",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "2.0.1-1.el10"
+    },
+    {
+      "name": "fdk-aac-free",
+      "epoch": "0",
+      "version": "2.0.0",
+      "release": "15.el10",
+      "arch": "x86_64",
+      "evr": "2.0.0-15.el10"
+    },
+    {
+      "name": "fftw-libs-single",
+      "epoch": "0",
+      "version": "3.3.11",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.3.11-1.el10"
+    },
+    {
+      "name": "file",
+      "epoch": "0",
+      "version": "5.45",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "5.45-12.el10"
+    },
+    {
+      "name": "file-libs",
+      "epoch": "0",
+      "version": "5.45",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "5.45-12.el10"
+    },
+    {
+      "name": "filesystem",
+      "epoch": "0",
+      "version": "3.18",
+      "release": "17.el10",
+      "arch": "x86_64",
+      "evr": "3.18-17.el10"
+    },
+    {
+      "name": "findutils",
+      "epoch": "1",
+      "version": "4.10.0",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1:4.10.0-5.el10"
+    },
+    {
+      "name": "firefox",
+      "epoch": "0",
+      "version": "153.9.0",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "153.9.0-1.el10_3"
+    },
+    {
+      "name": "firewalld",
+      "epoch": "0",
+      "version": "2.4.3",
+      "release": "4.el10_2",
+      "arch": "noarch",
+      "evr": "2.4.3-4.el10_2"
+    },
+    {
+      "name": "firewalld-filesystem",
+      "epoch": "0",
+      "version": "2.4.3",
+      "release": "4.el10_2",
+      "arch": "noarch",
+      "evr": "2.4.3-4.el10_2"
+    },
+    {
+      "name": "flac-libs",
+      "epoch": "0",
+      "version": "1.4.3",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.4.3-6.el10"
+    },
+    {
+      "name": "flashrom",
+      "epoch": "0",
+      "version": "1.3.0",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.3.0-8.el10"
+    },
+    {
+      "name": "flatpak-session-helper",
+      "epoch": "0",
+      "version": "1.18.0",
+      "release": "2.el10_3.7",
+      "arch": "x86_64",
+      "evr": "1.18.0-2.el10_3.7"
+    },
+    {
+      "name": "fontconfig",
+      "epoch": "0",
+      "version": "2.15.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "2.15.0-7.el10"
+    },
+    {
+      "name": "fonts-filesystem",
+      "epoch": "1",
+      "version": "2.0.5",
+      "release": "18.el10",
+      "arch": "noarch",
+      "evr": "1:2.0.5-18.el10"
+    },
+    {
+      "name": "freetype",
+      "epoch": "0",
+      "version": "2.13.2",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "2.13.2-8.el10"
+    },
+    {
+      "name": "fribidi",
+      "epoch": "0",
+      "version": "1.0.14",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "1.0.14-4.el10"
+    },
+    {
+      "name": "fstrm",
+      "epoch": "0",
+      "version": "0.6.1",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "0.6.1-12.el10"
+    },
+    {
+      "name": "fuse-common",
+      "epoch": "0",
+      "version": "3.16.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.16.2-5.el10"
+    },
+    {
+      "name": "fuse-libs",
+      "epoch": "0",
+      "version": "2.9.9",
+      "release": "25.el10",
+      "arch": "x86_64",
+      "evr": "2.9.9-25.el10"
+    },
+    {
+      "name": "fuse3",
+      "epoch": "0",
+      "version": "3.16.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.16.2-5.el10"
+    },
+    {
+      "name": "fuse3-libs",
+      "epoch": "0",
+      "version": "3.16.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.16.2-5.el10"
+    },
+    {
+      "name": "fwupd",
+      "epoch": "0",
+      "version": "2.1.6",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.1.6-1.el10"
+    },
+    {
+      "name": "fwupd-efi",
+      "epoch": "0",
+      "version": "1.8",
+      "release": "1.el10_2.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "1.8-1.el10_2.rocky.0.1"
+    },
+    {
+      "name": "gawk",
+      "epoch": "0",
+      "version": "5.3.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "5.3.0-7.el10"
+    },
+    {
+      "name": "gawk-all-langpacks",
+      "epoch": "0",
+      "version": "5.3.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "5.3.0-7.el10"
+    },
+    {
+      "name": "gcr",
+      "epoch": "0",
+      "version": "4.3.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "4.3.0-1.el10"
+    },
+    {
+      "name": "gcr-libs",
+      "epoch": "0",
+      "version": "4.3.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "4.3.0-1.el10"
+    },
+    {
+      "name": "gcr3",
+      "epoch": "0",
+      "version": "3.41.1",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "3.41.1-10.el10"
+    },
+    {
+      "name": "gcr3-base",
+      "epoch": "0",
+      "version": "3.41.1",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "3.41.1-10.el10"
+    },
+    {
+      "name": "gdbm",
+      "epoch": "1",
+      "version": "1.23",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "1:1.23-14.el10"
+    },
+    {
+      "name": "gdbm-libs",
+      "epoch": "1",
+      "version": "1.23",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "1:1.23-14.el10"
+    },
+    {
+      "name": "gdk-pixbuf2",
+      "epoch": "0",
+      "version": "2.42.12",
+      "release": "4.el10_1.5",
+      "arch": "x86_64",
+      "evr": "2.42.12-4.el10_1.5"
+    },
+    {
+      "name": "gdk-pixbuf2-modules",
+      "epoch": "0",
+      "version": "2.42.12",
+      "release": "4.el10_1.5",
+      "arch": "x86_64",
+      "evr": "2.42.12-4.el10_1.5"
+    },
+    {
+      "name": "gdm",
+      "epoch": "1",
+      "version": "47.0",
+      "release": "38.el10_3",
+      "arch": "x86_64",
+      "evr": "1:47.0-38.el10_3"
+    },
+    {
+      "name": "geoclue2",
+      "epoch": "0",
+      "version": "2.7.2",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.7.2-1.el10"
+    },
+    {
+      "name": "geoclue2-libs",
+      "epoch": "0",
+      "version": "2.7.2",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.7.2-1.el10"
+    },
+    {
+      "name": "geocode-glib",
+      "epoch": "0",
+      "version": "3.26.4",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "3.26.4-14.el10"
+    },
+    {
+      "name": "gettext",
+      "epoch": "0",
+      "version": "0.22.5",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.22.5-6.el10"
+    },
+    {
+      "name": "gettext-envsubst",
+      "epoch": "0",
+      "version": "0.22.5",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.22.5-6.el10"
+    },
+    {
+      "name": "gettext-libs",
+      "epoch": "0",
+      "version": "0.22.5",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.22.5-6.el10"
+    },
+    {
+      "name": "gettext-runtime",
+      "epoch": "0",
+      "version": "0.22.5",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.22.5-6.el10"
+    },
+    {
+      "name": "git",
+      "epoch": "0",
+      "version": "2.52.1",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "2.52.1-1.el10_3"
+    },
+    {
+      "name": "git-core",
+      "epoch": "0",
+      "version": "2.52.1",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "2.52.1-1.el10_3"
+    },
+    {
+      "name": "git-core-doc",
+      "epoch": "0",
+      "version": "2.52.1",
+      "release": "1.el10_3",
+      "arch": "noarch",
+      "evr": "2.52.1-1.el10_3"
+    },
+    {
+      "name": "gjs",
+      "epoch": "0",
+      "version": "1.80.2",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "1.80.2-11.el10"
+    },
+    {
+      "name": "glib2",
+      "epoch": "0",
+      "version": "2.80.4",
+      "release": "22.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.80.4-22.el10_3.24"
+    },
+    {
+      "name": "glibc",
+      "epoch": "0",
+      "version": "2.39",
+      "release": "147.el10_3.3",
+      "arch": "x86_64",
+      "evr": "2.39-147.el10_3.3"
+    },
+    {
+      "name": "glibc-common",
+      "epoch": "0",
+      "version": "2.39",
+      "release": "147.el10_3.3",
+      "arch": "x86_64",
+      "evr": "2.39-147.el10_3.3"
+    },
+    {
+      "name": "glibc-gconv-extra",
+      "epoch": "0",
+      "version": "2.39",
+      "release": "147.el10_3.3",
+      "arch": "x86_64",
+      "evr": "2.39-147.el10_3.3"
+    },
+    {
+      "name": "glibc-minimal-langpack",
+      "epoch": "0",
+      "version": "2.39",
+      "release": "147.el10_3.3",
+      "arch": "x86_64",
+      "evr": "2.39-147.el10_3.3"
+    },
+    {
+      "name": "gmp",
+      "epoch": "1",
+      "version": "6.2.1",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "1:6.2.1-12.el10"
+    },
+    {
+      "name": "gnome-autoar",
+      "epoch": "0",
+      "version": "0.4.5",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.4.5-2.el10"
+    },
+    {
+      "name": "gnome-bluetooth-libs",
+      "epoch": "1",
+      "version": "47.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1:47.1-1.el10"
+    },
+    {
+      "name": "gnome-control-center",
+      "epoch": "0",
+      "version": "47.7",
+      "release": "15.el10_3",
+      "arch": "x86_64",
+      "evr": "47.7-15.el10_3"
+    },
+    {
+      "name": "gnome-control-center-filesystem",
+      "epoch": "0",
+      "version": "47.7",
+      "release": "15.el10_3",
+      "arch": "noarch",
+      "evr": "47.7-15.el10_3"
+    },
+    {
+      "name": "gnome-desktop3",
+      "epoch": "0",
+      "version": "44.1",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "44.1-5.el10_2"
+    },
+    {
+      "name": "gnome-desktop4",
+      "epoch": "0",
+      "version": "44.1",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "44.1-5.el10_2"
+    },
+    {
+      "name": "gnome-keyring",
+      "epoch": "0",
+      "version": "42.1",
+      "release": "20.el10",
+      "arch": "x86_64",
+      "evr": "42.1-20.el10"
+    },
+    {
+      "name": "gnome-keyring-pam",
+      "epoch": "0",
+      "version": "42.1",
+      "release": "20.el10",
+      "arch": "x86_64",
+      "evr": "42.1-20.el10"
+    },
+    {
+      "name": "gnome-kiosk",
+      "epoch": "0",
+      "version": "49.0",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "49.0-14.el10"
+    },
+    {
+      "name": "gnome-online-accounts",
+      "epoch": "0",
+      "version": "3.52.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.52.8-1.el10"
+    },
+    {
+      "name": "gnome-session",
+      "epoch": "0",
+      "version": "46.0",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "46.0-11.el10"
+    },
+    {
+      "name": "gnome-session-wayland-session",
+      "epoch": "0",
+      "version": "46.0",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "46.0-11.el10"
+    },
+    {
+      "name": "gnome-settings-daemon",
+      "epoch": "0",
+      "version": "47.2",
+      "release": "10.el10_2.rocky.0.2",
+      "arch": "x86_64",
+      "evr": "47.2-10.el10_2.rocky.0.2"
+    },
+    {
+      "name": "gnome-shell",
+      "epoch": "0",
+      "version": "49.5",
+      "release": "14.el10_3.rocky.0.2",
+      "arch": "x86_64",
+      "evr": "49.5-14.el10_3.rocky.0.2"
+    },
+    {
+      "name": "gnupg2",
+      "epoch": "0",
+      "version": "2.4.5",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "2.4.5-5.el10"
+    },
+    {
+      "name": "gnutls",
+      "epoch": "0",
+      "version": "3.8.10",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "3.8.10-5.el10_2"
+    },
+    {
+      "name": "gnutls-dane",
+      "epoch": "0",
+      "version": "3.8.10",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "3.8.10-5.el10_2"
+    },
+    {
+      "name": "gnutls-utils",
+      "epoch": "0",
+      "version": "3.8.10",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "3.8.10-5.el10_2"
+    },
+    {
+      "name": "gobject-introspection",
+      "epoch": "0",
+      "version": "1.79.1",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.79.1-7.el10"
+    },
+    {
+      "name": "google-noto-fonts-common",
+      "epoch": "0",
+      "version": "20240401",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "20240401-5.el10"
+    },
+    {
+      "name": "google-noto-sans-fonts",
+      "epoch": "0",
+      "version": "20240401",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "20240401-5.el10"
+    },
+    {
+      "name": "google-noto-sans-mono-fonts",
+      "epoch": "0",
+      "version": "20240401",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "20240401-5.el10"
+    },
+    {
+      "name": "google-noto-sans-vf-fonts",
+      "epoch": "0",
+      "version": "20240401",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "20240401-5.el10"
+    },
+    {
+      "name": "gpg-pubkey",
+      "epoch": "0",
+      "version": "2ebba43f",
+      "release": "6a7b0932",
+      "arch": "",
+      "evr": "2ebba43f-6a7b0932"
+    },
+    {
+      "name": "gpg-pubkey",
+      "epoch": "0",
+      "version": "6fedfc85",
+      "release": "682ae1a9",
+      "arch": "",
+      "evr": "6fedfc85-682ae1a9"
+    },
+    {
+      "name": "gpg-pubkey",
+      "epoch": "0",
+      "version": "9a296436",
+      "release": "6307a177",
+      "arch": "",
+      "evr": "9a296436-6307a177"
+    },
+    {
+      "name": "gpg-pubkey",
+      "epoch": "0",
+      "version": "e37ed158",
+      "release": "65785fa9",
+      "arch": "",
+      "evr": "e37ed158-65785fa9"
+    },
+    {
+      "name": "gpgme",
+      "epoch": "0",
+      "version": "1.23.2",
+      "release": "6.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.23.2-6.el10_3.1"
+    },
+    {
+      "name": "graphene",
+      "epoch": "0",
+      "version": "1.10.6",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.10.6-10.el10"
+    },
+    {
+      "name": "graphite2",
+      "epoch": "0",
+      "version": "1.3.14",
+      "release": "17.el10",
+      "arch": "x86_64",
+      "evr": "1.3.14-17.el10"
+    },
+    {
+      "name": "grep",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "3.11-10.el10"
+    },
+    {
+      "name": "groff-base",
+      "epoch": "0",
+      "version": "1.23.0",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.23.0-10.el10"
+    },
+    {
+      "name": "grub2-common",
+      "epoch": "1",
+      "version": "2.12",
+      "release": "56.el10_3.1.rocky.0.1",
+      "arch": "noarch",
+      "evr": "1:2.12-56.el10_3.1.rocky.0.1"
+    },
+    {
+      "name": "grub2-efi-x64",
+      "epoch": "1",
+      "version": "2.12",
+      "release": "56.el10_3.1.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "1:2.12-56.el10_3.1.rocky.0.1"
+    },
+    {
+      "name": "grub2-pc",
+      "epoch": "1",
+      "version": "2.12",
+      "release": "56.el10_3.1.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "1:2.12-56.el10_3.1.rocky.0.1"
+    },
+    {
+      "name": "grub2-pc-modules",
+      "epoch": "1",
+      "version": "2.12",
+      "release": "56.el10_3.1.rocky.0.1",
+      "arch": "noarch",
+      "evr": "1:2.12-56.el10_3.1.rocky.0.1"
+    },
+    {
+      "name": "grub2-tools",
+      "epoch": "1",
+      "version": "2.12",
+      "release": "56.el10_3.1.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "1:2.12-56.el10_3.1.rocky.0.1"
+    },
+    {
+      "name": "grub2-tools-minimal",
+      "epoch": "1",
+      "version": "2.12",
+      "release": "56.el10_3.1.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "1:2.12-56.el10_3.1.rocky.0.1"
+    },
+    {
+      "name": "gsettings-desktop-schemas",
+      "epoch": "0",
+      "version": "47.1",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "47.1-4.el10"
+    },
+    {
+      "name": "gsm",
+      "epoch": "0",
+      "version": "1.0.22",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.0.22-8.el10"
+    },
+    {
+      "name": "gsound",
+      "epoch": "0",
+      "version": "1.0.3",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.0.3-10.el10"
+    },
+    {
+      "name": "gstreamer1",
+      "epoch": "0",
+      "version": "1.26.7",
+      "release": "5.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.26.7-5.el10_3.2"
+    },
+    {
+      "name": "gstreamer1-plugins-bad-free-libs",
+      "epoch": "0",
+      "version": "1.26.7",
+      "release": "9.el10_3.3",
+      "arch": "x86_64",
+      "evr": "1.26.7-9.el10_3.3"
+    },
+    {
+      "name": "gstreamer1-plugins-base",
+      "epoch": "0",
+      "version": "1.26.7",
+      "release": "4.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.26.7-4.el10_3.2"
+    },
+    {
+      "name": "gstreamer1-plugins-good",
+      "epoch": "0",
+      "version": "1.26.7",
+      "release": "10.el10_3.3",
+      "arch": "x86_64",
+      "evr": "1.26.7-10.el10_3.3"
+    },
+    {
+      "name": "gtk-update-icon-cache",
+      "epoch": "0",
+      "version": "3.24.43",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.24.43-5.el10"
+    },
+    {
+      "name": "gtk3",
+      "epoch": "0",
+      "version": "3.24.43",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.24.43-5.el10"
+    },
+    {
+      "name": "gtk4",
+      "epoch": "0",
+      "version": "4.16.7",
+      "release": "6.el10_3",
+      "arch": "x86_64",
+      "evr": "4.16.7-6.el10_3"
+    },
+    {
+      "name": "gvfs",
+      "epoch": "0",
+      "version": "1.54.4",
+      "release": "5.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.54.4-5.el10_3.1"
+    },
+    {
+      "name": "gvfs-client",
+      "epoch": "0",
+      "version": "1.54.4",
+      "release": "5.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.54.4-5.el10_3.1"
+    },
+    {
+      "name": "gvfs-goa",
+      "epoch": "0",
+      "version": "1.54.4",
+      "release": "5.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.54.4-5.el10_3.1"
+    },
+    {
+      "name": "gzip",
+      "epoch": "0",
+      "version": "1.13",
+      "release": "4.el10_2",
+      "arch": "x86_64",
+      "evr": "1.13-4.el10_2"
+    },
+    {
+      "name": "harfbuzz",
+      "epoch": "0",
+      "version": "8.4.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "8.4.0-6.el10"
+    },
+    {
+      "name": "hicolor-icon-theme",
+      "epoch": "0",
+      "version": "0.17",
+      "release": "20.el10",
+      "arch": "noarch",
+      "evr": "0.17-20.el10"
+    },
+    {
+      "name": "hostname",
+      "epoch": "0",
+      "version": "3.23",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "3.23-14.el10"
+    },
+    {
+      "name": "hwdata",
+      "epoch": "0",
+      "version": "0.379",
+      "release": "10.10.el10",
+      "arch": "noarch",
+      "evr": "0.379-10.10.el10"
+    },
+    {
+      "name": "ibus-libs",
+      "epoch": "0",
+      "version": "1.5.32",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.5.32-1.el10"
+    },
+    {
+      "name": "iio-sensor-proxy",
+      "epoch": "0",
+      "version": "3.5",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.5-5.el10"
+    },
+    {
+      "name": "ima-evm-utils",
+      "epoch": "0",
+      "version": "1.6.2",
+      "release": "6.el10.rocky.0.2",
+      "arch": "x86_64",
+      "evr": "1.6.2-6.el10.rocky.0.2"
+    },
+    {
+      "name": "inih",
+      "epoch": "0",
+      "version": "58",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "58-3.el10"
+    },
+    {
+      "name": "initscripts-service",
+      "epoch": "0",
+      "version": "10.26",
+      "release": "2.el10",
+      "arch": "noarch",
+      "evr": "10.26-2.el10"
+    },
+    {
+      "name": "intel-audio-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "intel-gpu-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "iproute",
+      "epoch": "0",
+      "version": "7.0.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "7.0.0-2.el10"
+    },
+    {
+      "name": "iproute-tc",
+      "epoch": "0",
+      "version": "7.0.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "7.0.0-2.el10"
+    },
+    {
+      "name": "ipset",
+      "epoch": "0",
+      "version": "7.22",
+      "release": "13.el10_2",
+      "arch": "x86_64",
+      "evr": "7.22-13.el10_2"
+    },
+    {
+      "name": "ipset-libs",
+      "epoch": "0",
+      "version": "7.22",
+      "release": "13.el10_2",
+      "arch": "x86_64",
+      "evr": "7.22-13.el10_2"
+    },
+    {
+      "name": "iptables-libs",
+      "epoch": "0",
+      "version": "1.8.11",
+      "release": "16.el10_2",
+      "arch": "x86_64",
+      "evr": "1.8.11-16.el10_2"
+    },
+    {
+      "name": "iptables-nft",
+      "epoch": "0",
+      "version": "1.8.11",
+      "release": "16.el10_2",
+      "arch": "x86_64",
+      "evr": "1.8.11-16.el10_2"
+    },
+    {
+      "name": "iptables-nft-services",
+      "epoch": "0",
+      "version": "1.8.11",
+      "release": "16.el10_2",
+      "arch": "noarch",
+      "evr": "1.8.11-16.el10_2"
+    },
+    {
+      "name": "iputils",
+      "epoch": "0",
+      "version": "20240905",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "20240905-5.el10"
+    },
+    {
+      "name": "irqbalance",
+      "epoch": "2",
+      "version": "1.9.4",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "2:1.9.4-6.el10"
+    },
+    {
+      "name": "iso-codes",
+      "epoch": "0",
+      "version": "4.16.0",
+      "release": "6.el10",
+      "arch": "noarch",
+      "evr": "4.16.0-6.el10"
+    },
+    {
+      "name": "iw",
+      "epoch": "0",
+      "version": "6.17",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "6.17-1.el10"
+    },
+    {
+      "name": "jansson",
+      "epoch": "0",
+      "version": "2.14",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.14-3.el10"
+    },
+    {
+      "name": "jbigkit-libs",
+      "epoch": "0",
+      "version": "2.1",
+      "release": "31.el10",
+      "arch": "x86_64",
+      "evr": "2.1-31.el10"
+    },
+    {
+      "name": "jose",
+      "epoch": "0",
+      "version": "14",
+      "release": "102.el10",
+      "arch": "x86_64",
+      "evr": "14-102.el10"
+    },
+    {
+      "name": "jq",
+      "epoch": "0",
+      "version": "1.7.1",
+      "release": "13.el10_3",
+      "arch": "x86_64",
+      "evr": "1.7.1-13.el10_3"
+    },
+    {
+      "name": "json-c",
+      "epoch": "0",
+      "version": "0.18",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.18-3.el10"
+    },
+    {
+      "name": "json-glib",
+      "epoch": "0",
+      "version": "1.8.0",
+      "release": "6.el10_3",
+      "arch": "x86_64",
+      "evr": "1.8.0-6.el10_3"
+    },
+    {
+      "name": "kbd",
+      "epoch": "0",
+      "version": "2.6.4",
+      "release": "8.el10_2",
+      "arch": "x86_64",
+      "evr": "2.6.4-8.el10_2"
+    },
+    {
+      "name": "kbd-legacy",
+      "epoch": "0",
+      "version": "2.6.4",
+      "release": "8.el10_2",
+      "arch": "noarch",
+      "evr": "2.6.4-8.el10_2"
+    },
+    {
+      "name": "kbd-misc",
+      "epoch": "0",
+      "version": "2.6.4",
+      "release": "8.el10_2",
+      "arch": "noarch",
+      "evr": "2.6.4-8.el10_2"
+    },
+    {
+      "name": "kdump-utils",
+      "epoch": "0",
+      "version": "1.0.61",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.0.61-1.el10"
+    },
+    {
+      "name": "kernel",
+      "epoch": "0",
+      "version": "6.12.0",
+      "release": "264.29.1.el10_3",
+      "arch": "x86_64",
+      "evr": "6.12.0-264.29.1.el10_3"
+    },
+    {
+      "name": "kernel-core",
+      "epoch": "0",
+      "version": "6.12.0",
+      "release": "264.29.1.el10_3",
+      "arch": "x86_64",
+      "evr": "6.12.0-264.29.1.el10_3"
+    },
+    {
+      "name": "kernel-modules",
+      "epoch": "0",
+      "version": "6.12.0",
+      "release": "264.29.1.el10_3",
+      "arch": "x86_64",
+      "evr": "6.12.0-264.29.1.el10_3"
+    },
+    {
+      "name": "kernel-modules-core",
+      "epoch": "0",
+      "version": "6.12.0",
+      "release": "264.29.1.el10_3",
+      "arch": "x86_64",
+      "evr": "6.12.0-264.29.1.el10_3"
+    },
+    {
+      "name": "kernel-modules-extra",
+      "epoch": "0",
+      "version": "6.12.0",
+      "release": "264.29.1.el10_3",
+      "arch": "x86_64",
+      "evr": "6.12.0-264.29.1.el10_3"
+    },
+    {
+      "name": "kexec-tools",
+      "epoch": "0",
+      "version": "2.0.32",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.0.32-3.el10"
+    },
+    {
+      "name": "keyutils",
+      "epoch": "0",
+      "version": "1.6.3",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.6.3-5.el10"
+    },
+    {
+      "name": "keyutils-libs",
+      "epoch": "0",
+      "version": "1.6.3",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.6.3-5.el10"
+    },
+    {
+      "name": "kmod",
+      "epoch": "0",
+      "version": "31",
+      "release": "13.el10",
+      "arch": "x86_64",
+      "evr": "31-13.el10"
+    },
+    {
+      "name": "kmod-libs",
+      "epoch": "0",
+      "version": "31",
+      "release": "13.el10",
+      "arch": "x86_64",
+      "evr": "31-13.el10"
+    },
+    {
+      "name": "kpartx",
+      "epoch": "0",
+      "version": "0.9.9",
+      "release": "19.el10",
+      "arch": "x86_64",
+      "evr": "0.9.9-19.el10"
+    },
+    {
+      "name": "krb5-libs",
+      "epoch": "0",
+      "version": "1.21.3",
+      "release": "11.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.21.3-11.el10_3.2"
+    },
+    {
+      "name": "krb5-pkinit",
+      "epoch": "0",
+      "version": "1.21.3",
+      "release": "11.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.21.3-11.el10_3.2"
+    },
+    {
+      "name": "krb5-workstation",
+      "epoch": "0",
+      "version": "1.21.3",
+      "release": "11.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.21.3-11.el10_3.2"
+    },
+    {
+      "name": "kubectl",
+      "epoch": "0",
+      "version": "1.38.0",
+      "release": "150500.1.1",
+      "arch": "x86_64",
+      "evr": "1.38.0-150500.1.1"
+    },
+    {
+      "name": "lame-libs",
+      "epoch": "0",
+      "version": "3.100",
+      "release": "19.el10",
+      "arch": "x86_64",
+      "evr": "3.100-19.el10"
+    },
+    {
+      "name": "lcms2",
+      "epoch": "0",
+      "version": "2.16",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "2.16-6.el10"
+    },
+    {
+      "name": "ldns",
+      "epoch": "0",
+      "version": "1.8.3",
+      "release": "19.el10",
+      "arch": "x86_64",
+      "evr": "1.8.3-19.el10"
+    },
+    {
+      "name": "less",
+      "epoch": "0",
+      "version": "661",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "661-3.el10"
+    },
+    {
+      "name": "libICE",
+      "epoch": "0",
+      "version": "1.1.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.1.1-5.el10"
+    },
+    {
+      "name": "libSM",
+      "epoch": "0",
+      "version": "1.2.4",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.2.4-5.el10"
+    },
+    {
+      "name": "libX11",
+      "epoch": "0",
+      "version": "1.8.13",
+      "release": "1.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.8.13-1.el10_3.1"
+    },
+    {
+      "name": "libX11-common",
+      "epoch": "0",
+      "version": "1.8.13",
+      "release": "1.el10_3.1",
+      "arch": "noarch",
+      "evr": "1.8.13-1.el10_3.1"
+    },
+    {
+      "name": "libX11-xcb",
+      "epoch": "0",
+      "version": "1.8.13",
+      "release": "1.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.8.13-1.el10_3.1"
+    },
+    {
+      "name": "libXau",
+      "epoch": "0",
+      "version": "1.0.11",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.0.11-8.el10"
+    },
+    {
+      "name": "libXcomposite",
+      "epoch": "0",
+      "version": "0.4.6",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "0.4.6-5.el10"
+    },
+    {
+      "name": "libXcursor",
+      "epoch": "0",
+      "version": "1.2.1",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "1.2.1-9.el10"
+    },
+    {
+      "name": "libXdamage",
+      "epoch": "0",
+      "version": "1.1.6",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.1.6-5.el10"
+    },
+    {
+      "name": "libXdmcp",
+      "epoch": "0",
+      "version": "1.1.4",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.1.4-5.el10"
+    },
+    {
+      "name": "libXext",
+      "epoch": "0",
+      "version": "1.3.6",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.3.6-3.el10"
+    },
+    {
+      "name": "libXfixes",
+      "epoch": "0",
+      "version": "6.0.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "6.0.1-5.el10"
+    },
+    {
+      "name": "libXfont2",
+      "epoch": "0",
+      "version": "2.0.6",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "2.0.6-7.el10"
+    },
+    {
+      "name": "libXft",
+      "epoch": "0",
+      "version": "2.3.8",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "2.3.8-8.el10"
+    },
+    {
+      "name": "libXi",
+      "epoch": "0",
+      "version": "1.8.1",
+      "release": "7.el10_2.3",
+      "arch": "x86_64",
+      "evr": "1.8.1-7.el10_2.3"
+    },
+    {
+      "name": "libXinerama",
+      "epoch": "0",
+      "version": "1.1.5",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.1.5-8.el10"
+    },
+    {
+      "name": "libXrandr",
+      "epoch": "0",
+      "version": "1.5.4",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.5.4-5.el10"
+    },
+    {
+      "name": "libXrender",
+      "epoch": "0",
+      "version": "0.9.11",
+      "release": "8.el10_2.1",
+      "arch": "x86_64",
+      "evr": "0.9.11-8.el10_2.1"
+    },
+    {
+      "name": "libXtst",
+      "epoch": "0",
+      "version": "1.2.4",
+      "release": "8.el10_2.1",
+      "arch": "x86_64",
+      "evr": "1.2.4-8.el10_2.1"
+    },
+    {
+      "name": "libXv",
+      "epoch": "0",
+      "version": "1.0.12",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.0.12-5.el10"
+    },
+    {
+      "name": "libXxf86vm",
+      "epoch": "0",
+      "version": "1.1.5",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.1.5-8.el10"
+    },
+    {
+      "name": "libacl",
+      "epoch": "0",
+      "version": "2.4.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.4.0-2.el10"
+    },
+    {
+      "name": "libadwaita",
+      "epoch": "0",
+      "version": "1.6.10",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.6.10-1.el10"
+    },
+    {
+      "name": "libaio",
+      "epoch": "0",
+      "version": "0.3.112",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.3.112-1.el10"
+    },
+    {
+      "name": "libarchive",
+      "epoch": "0",
+      "version": "3.7.7",
+      "release": "11.el10_2",
+      "arch": "x86_64",
+      "evr": "3.7.7-11.el10_2"
+    },
+    {
+      "name": "libassuan",
+      "epoch": "0",
+      "version": "2.5.6",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "2.5.6-6.el10"
+    },
+    {
+      "name": "libasyncns",
+      "epoch": "0",
+      "version": "0.8",
+      "release": "30.el10",
+      "arch": "x86_64",
+      "evr": "0.8-30.el10"
+    },
+    {
+      "name": "libatasmart",
+      "epoch": "0",
+      "version": "0.19",
+      "release": "30.el10",
+      "arch": "x86_64",
+      "evr": "0.19-30.el10"
+    },
+    {
+      "name": "libatomic",
+      "epoch": "0",
+      "version": "14.4.1",
+      "release": "5.el10_3",
+      "arch": "x86_64",
+      "evr": "14.4.1-5.el10_3"
+    },
+    {
+      "name": "libattr",
+      "epoch": "0",
+      "version": "2.6.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.6.0-2.el10"
+    },
+    {
+      "name": "libbasicobjects",
+      "epoch": "0",
+      "version": "0.1.1",
+      "release": "58.el10",
+      "arch": "x86_64",
+      "evr": "0.1.1-58.el10"
+    },
+    {
+      "name": "libblkid",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "libblockdev",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-crypto",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-fs",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-loop",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-mdraid",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-nvme",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-part",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-smart",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-swap",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libblockdev-utils",
+      "epoch": "0",
+      "version": "3.4.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.4.0-3.el10"
+    },
+    {
+      "name": "libbpf",
+      "epoch": "2",
+      "version": "1.7.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2:1.7.0-2.el10"
+    },
+    {
+      "name": "libbrotli",
+      "epoch": "0",
+      "version": "1.1.0",
+      "release": "8.el10_2.1",
+      "arch": "x86_64",
+      "evr": "1.1.0-8.el10_2.1"
+    },
+    {
+      "name": "libbytesize",
+      "epoch": "0",
+      "version": "2.10",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "2.10-5.el10"
+    },
+    {
+      "name": "libcanberra",
+      "epoch": "0",
+      "version": "0.30",
+      "release": "37.el10",
+      "arch": "x86_64",
+      "evr": "0.30-37.el10"
+    },
+    {
+      "name": "libcanberra-gtk3",
+      "epoch": "0",
+      "version": "0.30",
+      "release": "37.el10",
+      "arch": "x86_64",
+      "evr": "0.30-37.el10"
+    },
+    {
+      "name": "libcap",
+      "epoch": "0",
+      "version": "2.69",
+      "release": "7.el10_1.1",
+      "arch": "x86_64",
+      "evr": "2.69-7.el10_1.1"
+    },
+    {
+      "name": "libcap-ng",
+      "epoch": "0",
+      "version": "0.9.3",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.9.3-2.el10"
+    },
+    {
+      "name": "libcap-ng-python3",
+      "epoch": "0",
+      "version": "0.9.3",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.9.3-2.el10"
+    },
+    {
+      "name": "libcbor",
+      "epoch": "0",
+      "version": "0.11.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.11.0-3.el10"
+    },
+    {
+      "name": "libcollection",
+      "epoch": "0",
+      "version": "0.7.0",
+      "release": "58.el10",
+      "arch": "x86_64",
+      "evr": "0.7.0-58.el10"
+    },
+    {
+      "name": "libcom_err",
+      "epoch": "0",
+      "version": "1.47.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.47.1-5.el10"
+    },
+    {
+      "name": "libcomps",
+      "epoch": "0",
+      "version": "0.1.21",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.1.21-3.el10"
+    },
+    {
+      "name": "libcurl",
+      "epoch": "0",
+      "version": "8.12.1",
+      "release": "9.el10_3",
+      "arch": "x86_64",
+      "evr": "8.12.1-9.el10_3"
+    },
+    {
+      "name": "libdatrie",
+      "epoch": "0",
+      "version": "0.2.13",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "0.2.13-11.el10"
+    },
+    {
+      "name": "libdecor",
+      "epoch": "0",
+      "version": "0.2.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "0.2.2-5.el10"
+    },
+    {
+      "name": "libdex",
+      "epoch": "0",
+      "version": "0.8.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.8.1-1.el10"
+    },
+    {
+      "name": "libdhash",
+      "epoch": "0",
+      "version": "0.5.0",
+      "release": "58.el10",
+      "arch": "x86_64",
+      "evr": "0.5.0-58.el10"
+    },
+    {
+      "name": "libdisplay-info",
+      "epoch": "0",
+      "version": "0.2.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.2.0-2.el10"
+    },
+    {
+      "name": "libdnf",
+      "epoch": "0",
+      "version": "0.73.1",
+      "release": "17.el10.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "0.73.1-17.el10.rocky.0.1"
+    },
+    {
+      "name": "libdrm",
+      "epoch": "0",
+      "version": "2.4.128",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.4.128-1.el10"
+    },
+    {
+      "name": "libeconf",
+      "epoch": "0",
+      "version": "0.6.2",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "0.6.2-4.el10"
+    },
+    {
+      "name": "libedit",
+      "epoch": "0",
+      "version": "3.1",
+      "release": "52.20230828cvs.el10",
+      "arch": "x86_64",
+      "evr": "3.1-52.20230828cvs.el10"
+    },
+    {
+      "name": "libei",
+      "epoch": "0",
+      "version": "1.5.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.5.0-1.el10"
+    },
+    {
+      "name": "libeis",
+      "epoch": "0",
+      "version": "1.5.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.5.0-1.el10"
+    },
+    {
+      "name": "libepoxy",
+      "epoch": "0",
+      "version": "1.5.10",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.5.10-10.el10"
+    },
+    {
+      "name": "libestr",
+      "epoch": "0",
+      "version": "0.1.11",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "0.1.11-11.el10"
+    },
+    {
+      "name": "libev",
+      "epoch": "0",
+      "version": "4.33",
+      "release": "15.el10",
+      "arch": "x86_64",
+      "evr": "4.33-15.el10"
+    },
+    {
+      "name": "libevdev",
+      "epoch": "0",
+      "version": "1.13.1",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.13.1-6.el10"
+    },
+    {
+      "name": "libevent",
+      "epoch": "0",
+      "version": "2.1.13",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "2.1.13-1.el10_2"
+    },
+    {
+      "name": "libfastjson",
+      "epoch": "0",
+      "version": "1.2304.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.2304.0-6.el10"
+    },
+    {
+      "name": "libfdisk",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "libffi",
+      "epoch": "0",
+      "version": "3.4.4",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "3.4.4-10.el10"
+    },
+    {
+      "name": "libfido2",
+      "epoch": "0",
+      "version": "1.14.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.14.0-7.el10"
+    },
+    {
+      "name": "libfontenc",
+      "epoch": "0",
+      "version": "1.1.7",
+      "release": "5.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.1.7-5.el10_3.1"
+    },
+    {
+      "name": "libgcc",
+      "epoch": "0",
+      "version": "14.4.1",
+      "release": "5.el10_3",
+      "arch": "x86_64",
+      "evr": "14.4.1-5.el10_3"
+    },
+    {
+      "name": "libgcrypt",
+      "epoch": "0",
+      "version": "1.11.0",
+      "release": "7.el10_2",
+      "arch": "x86_64",
+      "evr": "1.11.0-7.el10_2"
+    },
+    {
+      "name": "libglvnd",
+      "epoch": "1",
+      "version": "1.7.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1:1.7.0-7.el10"
+    },
+    {
+      "name": "libglvnd-egl",
+      "epoch": "1",
+      "version": "1.7.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1:1.7.0-7.el10"
+    },
+    {
+      "name": "libglvnd-gles",
+      "epoch": "1",
+      "version": "1.7.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1:1.7.0-7.el10"
+    },
+    {
+      "name": "libglvnd-glx",
+      "epoch": "1",
+      "version": "1.7.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1:1.7.0-7.el10"
+    },
+    {
+      "name": "libgomp",
+      "epoch": "0",
+      "version": "14.4.1",
+      "release": "5.el10_3",
+      "arch": "x86_64",
+      "evr": "14.4.1-5.el10_3"
+    },
+    {
+      "name": "libgpg-error",
+      "epoch": "0",
+      "version": "1.50",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.50-2.el10"
+    },
+    {
+      "name": "libgtop2",
+      "epoch": "0",
+      "version": "2.41.2",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "2.41.2-7.el10"
+    },
+    {
+      "name": "libgudev",
+      "epoch": "0",
+      "version": "238",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "238-7.el10"
+    },
+    {
+      "name": "libgusb",
+      "epoch": "0",
+      "version": "0.4.9",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "0.4.9-4.el10"
+    },
+    {
+      "name": "libgweather",
+      "epoch": "1",
+      "version": "4.4.4",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1:4.4.4-3.el10"
+    },
+    {
+      "name": "libical",
+      "epoch": "0",
+      "version": "3.0.18",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.0.18-3.el10"
+    },
+    {
+      "name": "libical-glib",
+      "epoch": "0",
+      "version": "3.0.18",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "3.0.18-3.el10"
+    },
+    {
+      "name": "libicu",
+      "epoch": "0",
+      "version": "74.2",
+      "release": "5.el10_0",
+      "arch": "x86_64",
+      "evr": "74.2-5.el10_0"
+    },
+    {
+      "name": "libidn2",
+      "epoch": "0",
+      "version": "2.3.7",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.3.7-3.el10"
+    },
+    {
+      "name": "libini_config",
+      "epoch": "0",
+      "version": "1.3.1",
+      "release": "58.el10",
+      "arch": "x86_64",
+      "evr": "1.3.1-58.el10"
+    },
+    {
+      "name": "libinput",
+      "epoch": "0",
+      "version": "1.30.1",
+      "release": "2.el10_2",
+      "arch": "x86_64",
+      "evr": "1.30.1-2.el10_2"
+    },
+    {
+      "name": "libipa_hbac",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "libjcat",
+      "epoch": "0",
+      "version": "0.2.5",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.2.5-1.el10"
+    },
+    {
+      "name": "libjose",
+      "epoch": "0",
+      "version": "14",
+      "release": "102.el10",
+      "arch": "x86_64",
+      "evr": "14-102.el10"
+    },
+    {
+      "name": "libjpeg-turbo",
+      "epoch": "0",
+      "version": "3.0.2",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "3.0.2-4.el10"
+    },
+    {
+      "name": "libkadm5",
+      "epoch": "0",
+      "version": "1.21.3",
+      "release": "11.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.21.3-11.el10_3.2"
+    },
+    {
+      "name": "libkcapi",
+      "epoch": "0",
+      "version": "1.5.1",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "1.5.1-1.el10_2"
+    },
+    {
+      "name": "libkcapi-hasher",
+      "epoch": "0",
+      "version": "1.5.1",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "1.5.1-1.el10_2"
+    },
+    {
+      "name": "libkcapi-hmaccalc",
+      "epoch": "0",
+      "version": "1.5.1",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "1.5.1-1.el10_2"
+    },
+    {
+      "name": "libksba",
+      "epoch": "0",
+      "version": "1.6.7",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.6.7-2.el10"
+    },
+    {
+      "name": "liblc3",
+      "epoch": "0",
+      "version": "1.1.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.1.3-1.el10"
+    },
+    {
+      "name": "libldac",
+      "epoch": "0",
+      "version": "2.0.2.3",
+      "release": "17.el10",
+      "arch": "x86_64",
+      "evr": "2.0.2.3-17.el10"
+    },
+    {
+      "name": "libldb",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "x86_64",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "liblerc",
+      "epoch": "0",
+      "version": "4.3.0",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "4.3.0-1.el10_3"
+    },
+    {
+      "name": "libluksmeta",
+      "epoch": "0",
+      "version": "11",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "11-1.el10_3"
+    },
+    {
+      "name": "libmaxminddb",
+      "epoch": "0",
+      "version": "1.9.1",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "1.9.1-4.el10"
+    },
+    {
+      "name": "libmnl",
+      "epoch": "0",
+      "version": "1.0.5",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.0.5-7.el10"
+    },
+    {
+      "name": "libmodulemd",
+      "epoch": "0",
+      "version": "2.15.0",
+      "release": "13.el10_3",
+      "arch": "x86_64",
+      "evr": "2.15.0-13.el10_3"
+    },
+    {
+      "name": "libmount",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "libndp",
+      "epoch": "0",
+      "version": "1.9",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.9-2.el10"
+    },
+    {
+      "name": "libnet",
+      "epoch": "0",
+      "version": "1.3",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.3-7.el10"
+    },
+    {
+      "name": "libnetfilter_conntrack",
+      "epoch": "0",
+      "version": "1.0.9",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "1.0.9-12.el10"
+    },
+    {
+      "name": "libnfnetlink",
+      "epoch": "0",
+      "version": "1.0.2",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.0.2-3.el10"
+    },
+    {
+      "name": "libnfsidmap",
+      "epoch": "1",
+      "version": "2.8.3",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "1:2.8.3-9.el10"
+    },
+    {
+      "name": "libnftnl",
+      "epoch": "0",
+      "version": "1.3.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.3.0-3.el10"
+    },
+    {
+      "name": "libnghttp2",
+      "epoch": "0",
+      "version": "1.68.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.68.0-6.el10"
+    },
+    {
+      "name": "libnl3",
+      "epoch": "0",
+      "version": "3.11.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.11.0-1.el10"
+    },
+    {
+      "name": "libnma-gtk4",
+      "epoch": "0",
+      "version": "1.10.6",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "1.10.6-9.el10"
+    },
+    {
+      "name": "libnotify",
+      "epoch": "0",
+      "version": "0.8.6",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.8.6-1.el10"
+    },
+    {
+      "name": "libnvme",
+      "epoch": "0",
+      "version": "1.16.2",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.16.2-1.el10"
+    },
+    {
+      "name": "liboeffis",
+      "epoch": "0",
+      "version": "1.5.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.5.0-1.el10"
+    },
+    {
+      "name": "libogg",
+      "epoch": "2",
+      "version": "1.3.5",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "2:1.3.5-10.el10"
+    },
+    {
+      "name": "libpath_utils",
+      "epoch": "0",
+      "version": "0.2.1",
+      "release": "58.el10",
+      "arch": "x86_64",
+      "evr": "0.2.1-58.el10"
+    },
+    {
+      "name": "libpciaccess",
+      "epoch": "0",
+      "version": "0.16",
+      "release": "16.el10",
+      "arch": "x86_64",
+      "evr": "0.16-16.el10"
+    },
+    {
+      "name": "libpipeline",
+      "epoch": "0",
+      "version": "1.5.7",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.5.7-7.el10"
+    },
+    {
+      "name": "libpkgconf",
+      "epoch": "0",
+      "version": "2.1.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.1.0-3.el10"
+    },
+    {
+      "name": "libpng",
+      "epoch": "2",
+      "version": "1.6.40",
+      "release": "11.el10_2.1",
+      "arch": "x86_64",
+      "evr": "2:1.6.40-11.el10_2.1"
+    },
+    {
+      "name": "libportal",
+      "epoch": "0",
+      "version": "0.9.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.9.0-3.el10"
+    },
+    {
+      "name": "libpsl",
+      "epoch": "0",
+      "version": "0.21.5",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.21.5-6.el10"
+    },
+    {
+      "name": "libpwquality",
+      "epoch": "0",
+      "version": "1.4.5",
+      "release": "13.el10",
+      "arch": "x86_64",
+      "evr": "1.4.5-13.el10"
+    },
+    {
+      "name": "libqb",
+      "epoch": "0",
+      "version": "2.0.8",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "2.0.8-6.el10"
+    },
+    {
+      "name": "libref_array",
+      "epoch": "0",
+      "version": "0.1.5",
+      "release": "58.el10",
+      "arch": "x86_64",
+      "evr": "0.1.5-58.el10"
+    },
+    {
+      "name": "librepo",
+      "epoch": "0",
+      "version": "1.19.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.19.0-1.el10"
+    },
+    {
+      "name": "libreswan",
+      "epoch": "0",
+      "version": "5.4.2",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "5.4.2-1.el10_3"
+    },
+    {
+      "name": "libreswan-minimal",
+      "epoch": "0",
+      "version": "5.4.2",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "5.4.2-1.el10_3"
+    },
+    {
+      "name": "librsvg2",
+      "epoch": "0",
+      "version": "2.57.1",
+      "release": "9.el10_3.10",
+      "arch": "x86_64",
+      "evr": "2.57.1-9.el10_3.10"
+    },
+    {
+      "name": "libsbc",
+      "epoch": "0",
+      "version": "2.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "2.0-7.el10"
+    },
+    {
+      "name": "libseccomp",
+      "epoch": "0",
+      "version": "2.5.6",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.5.6-1.el10"
+    },
+    {
+      "name": "libsecret",
+      "epoch": "0",
+      "version": "0.21.2",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "0.21.2-8.el10"
+    },
+    {
+      "name": "libselinux",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "3.11-2.el10"
+    },
+    {
+      "name": "libselinux-utils",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "3.11-2.el10"
+    },
+    {
+      "name": "libsemanage",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.11-1.el10"
+    },
+    {
+      "name": "libsepol",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "3.11-2.el10"
+    },
+    {
+      "name": "libshout",
+      "epoch": "0",
+      "version": "2.4.6",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "2.4.6-9.el10"
+    },
+    {
+      "name": "libsmartcols",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "libsmbclient",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "x86_64",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "libsndfile",
+      "epoch": "0",
+      "version": "1.2.2",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.2.2-7.el10"
+    },
+    {
+      "name": "libsolv",
+      "epoch": "0",
+      "version": "0.7.33",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "0.7.33-5.el10_2"
+    },
+    {
+      "name": "libsoup3",
+      "epoch": "0",
+      "version": "3.6.6",
+      "release": "1.el10_3.9",
+      "arch": "x86_64",
+      "evr": "3.6.6-1.el10_3.9"
+    },
+    {
+      "name": "libss",
+      "epoch": "0",
+      "version": "1.47.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.47.1-5.el10"
+    },
+    {
+      "name": "libssh",
+      "epoch": "0",
+      "version": "0.12.2",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.12.2-2.el10"
+    },
+    {
+      "name": "libssh-config",
+      "epoch": "0",
+      "version": "0.12.2",
+      "release": "2.el10",
+      "arch": "noarch",
+      "evr": "0.12.2-2.el10"
+    },
+    {
+      "name": "libsss_certmap",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "libsss_idmap",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "libsss_nss_idmap",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "libsss_sudo",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "libstdc++",
+      "epoch": "0",
+      "version": "14.4.1",
+      "release": "5.el10_3",
+      "arch": "x86_64",
+      "evr": "14.4.1-5.el10_3"
+    },
+    {
+      "name": "libtalloc",
+      "epoch": "0",
+      "version": "2.4.4",
+      "release": "100.el10",
+      "arch": "x86_64",
+      "evr": "2.4.4-100.el10"
+    },
+    {
+      "name": "libtasn1",
+      "epoch": "0",
+      "version": "4.20.0",
+      "release": "5.el10_2",
+      "arch": "x86_64",
+      "evr": "4.20.0-5.el10_2"
+    },
+    {
+      "name": "libtdb",
+      "epoch": "0",
+      "version": "1.4.15",
+      "release": "100.el10",
+      "arch": "x86_64",
+      "evr": "1.4.15-100.el10"
+    },
+    {
+      "name": "libtevent",
+      "epoch": "0",
+      "version": "0.17.1",
+      "release": "100.el10",
+      "arch": "x86_64",
+      "evr": "0.17.1-100.el10"
+    },
+    {
+      "name": "libthai",
+      "epoch": "0",
+      "version": "0.1.29",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "0.1.29-10.el10"
+    },
+    {
+      "name": "libtheora",
+      "epoch": "1",
+      "version": "1.1.1",
+      "release": "39.el10",
+      "arch": "x86_64",
+      "evr": "1:1.1.1-39.el10"
+    },
+    {
+      "name": "libtiff",
+      "epoch": "0",
+      "version": "4.6.0",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "4.6.0-11.el10"
+    },
+    {
+      "name": "libtirpc",
+      "epoch": "0",
+      "version": "1.3.5",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.3.5-1.el10"
+    },
+    {
+      "name": "libtool-ltdl",
+      "epoch": "0",
+      "version": "2.4.7",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "2.4.7-14.el10"
+    },
+    {
+      "name": "libtracker-sparql",
+      "epoch": "0",
+      "version": "3.7.3",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "3.7.3-4.el10"
+    },
+    {
+      "name": "libudisks2",
+      "epoch": "0",
+      "version": "2.11.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.11.1-2.el10"
+    },
+    {
+      "name": "libunistring",
+      "epoch": "0",
+      "version": "1.1",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.1-10.el10"
+    },
+    {
+      "name": "liburing",
+      "epoch": "0",
+      "version": "2.12",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.12-1.el10"
+    },
+    {
+      "name": "libusb1",
+      "epoch": "0",
+      "version": "1.0.30",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "1.0.30-1.el10_2"
+    },
+    {
+      "name": "libutempter",
+      "epoch": "0",
+      "version": "1.2.1",
+      "release": "15.el10",
+      "arch": "x86_64",
+      "evr": "1.2.1-15.el10"
+    },
+    {
+      "name": "libuuid",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "libuv",
+      "epoch": "1",
+      "version": "1.52.1",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "1:1.52.1-1.el10_2"
+    },
+    {
+      "name": "libv4l",
+      "epoch": "0",
+      "version": "1.26.1",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.26.1-5.el10"
+    },
+    {
+      "name": "libva",
+      "epoch": "0",
+      "version": "2.22.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.22.0-2.el10"
+    },
+    {
+      "name": "libverto",
+      "epoch": "0",
+      "version": "0.3.2",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "0.3.2-10.el10"
+    },
+    {
+      "name": "libverto-libev",
+      "epoch": "0",
+      "version": "0.3.2",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "0.3.2-10.el10"
+    },
+    {
+      "name": "libvorbis",
+      "epoch": "1",
+      "version": "1.3.7",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "1:1.3.7-12.el10"
+    },
+    {
+      "name": "libvpx",
+      "epoch": "0",
+      "version": "1.14.1",
+      "release": "6.el10_2",
+      "arch": "x86_64",
+      "evr": "1.14.1-6.el10_2"
+    },
+    {
+      "name": "libwacom",
+      "epoch": "0",
+      "version": "2.14.0",
+      "release": "4.el10_1",
+      "arch": "x86_64",
+      "evr": "2.14.0-4.el10_1"
+    },
+    {
+      "name": "libwacom-data",
+      "epoch": "0",
+      "version": "2.14.0",
+      "release": "4.el10_1",
+      "arch": "noarch",
+      "evr": "2.14.0-4.el10_1"
+    },
+    {
+      "name": "libwayland-client",
+      "epoch": "0",
+      "version": "1.25.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.25.0-1.el10"
+    },
+    {
+      "name": "libwayland-cursor",
+      "epoch": "0",
+      "version": "1.25.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.25.0-1.el10"
+    },
+    {
+      "name": "libwayland-egl",
+      "epoch": "0",
+      "version": "1.25.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.25.0-1.el10"
+    },
+    {
+      "name": "libwayland-server",
+      "epoch": "0",
+      "version": "1.25.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.25.0-1.el10"
+    },
+    {
+      "name": "libwbclient",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "x86_64",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "libwebp",
+      "epoch": "0",
+      "version": "1.3.2",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.3.2-10.el10"
+    },
+    {
+      "name": "libxcb",
+      "epoch": "0",
+      "version": "1.17.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.17.0-3.el10"
+    },
+    {
+      "name": "libxcrypt",
+      "epoch": "0",
+      "version": "4.4.36",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "4.4.36-10.el10"
+    },
+    {
+      "name": "libxcvt",
+      "epoch": "0",
+      "version": "0.1.2",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "0.1.2-9.el10"
+    },
+    {
+      "name": "libxkbcommon",
+      "epoch": "0",
+      "version": "1.7.0",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "1.7.0-4.el10"
+    },
+    {
+      "name": "libxkbcommon-x11",
+      "epoch": "0",
+      "version": "1.7.0",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "1.7.0-4.el10"
+    },
+    {
+      "name": "libxkbfile",
+      "epoch": "0",
+      "version": "1.1.3",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.1.3-3.el10"
+    },
+    {
+      "name": "libxml2",
+      "epoch": "0",
+      "version": "2.12.5",
+      "release": "15.el10_3.3",
+      "arch": "x86_64",
+      "evr": "2.12.5-15.el10_3.3"
+    },
+    {
+      "name": "libxmlb",
+      "epoch": "0",
+      "version": "0.3.28",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.3.28-1.el10"
+    },
+    {
+      "name": "libxshmfence",
+      "epoch": "0",
+      "version": "1.3.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.3.2-5.el10"
+    },
+    {
+      "name": "libyaml",
+      "epoch": "0",
+      "version": "0.2.5",
+      "release": "16.el10",
+      "arch": "x86_64",
+      "evr": "0.2.5-16.el10"
+    },
+    {
+      "name": "libzstd",
+      "epoch": "0",
+      "version": "1.5.5",
+      "release": "9.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.5.5-9.el10_3.1"
+    },
+    {
+      "name": "linux-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "linux-firmware-whence",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "llvm-filesystem",
+      "epoch": "0",
+      "version": "22.1.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "22.1.8-1.el10"
+    },
+    {
+      "name": "llvm-libs",
+      "epoch": "0",
+      "version": "22.1.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "22.1.8-1.el10"
+    },
+    {
+      "name": "lmdb-libs",
+      "epoch": "0",
+      "version": "0.9.32",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "0.9.32-4.el10"
+    },
+    {
+      "name": "logrotate",
+      "epoch": "0",
+      "version": "3.22.0",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "3.22.0-5.el10"
+    },
+    {
+      "name": "lsof",
+      "epoch": "0",
+      "version": "4.98.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "4.98.0-7.el10"
+    },
+    {
+      "name": "lua",
+      "epoch": "0",
+      "version": "5.4.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "5.4.8-1.el10"
+    },
+    {
+      "name": "lua-filesystem",
+      "epoch": "0",
+      "version": "1.8.0",
+      "release": "14.el10_0",
+      "arch": "x86_64",
+      "evr": "1.8.0-14.el10_0"
+    },
+    {
+      "name": "lua-json",
+      "epoch": "0",
+      "version": "1.3.4",
+      "release": "8.el10_0",
+      "arch": "noarch",
+      "evr": "1.3.4-8.el10_0"
+    },
+    {
+      "name": "lua-libs",
+      "epoch": "0",
+      "version": "5.4.8",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "5.4.8-1.el10"
+    },
+    {
+      "name": "lua-lpeg",
+      "epoch": "0",
+      "version": "1.1.0",
+      "release": "4.el10_0",
+      "arch": "x86_64",
+      "evr": "1.1.0-4.el10_0"
+    },
+    {
+      "name": "lua-posix",
+      "epoch": "0",
+      "version": "36.2.1",
+      "release": "9.el10_1",
+      "arch": "x86_64",
+      "evr": "36.2.1-9.el10_1"
+    },
+    {
+      "name": "lua-term",
+      "epoch": "0",
+      "version": "0.08",
+      "release": "4.el10_0",
+      "arch": "x86_64",
+      "evr": "0.08-4.el10_0"
+    },
+    {
+      "name": "luksmeta",
+      "epoch": "0",
+      "version": "11",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "11-1.el10_3"
+    },
+    {
+      "name": "lvm2",
+      "epoch": "10",
+      "version": "2.03.41",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "10:2.03.41-3.el10"
+    },
+    {
+      "name": "lvm2-libs",
+      "epoch": "10",
+      "version": "2.03.41",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "10:2.03.41-3.el10"
+    },
+    {
+      "name": "lz4-libs",
+      "epoch": "0",
+      "version": "1.9.4",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.9.4-8.el10"
+    },
+    {
+      "name": "lzo",
+      "epoch": "0",
+      "version": "2.10",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "2.10-14.el10"
+    },
+    {
+      "name": "makedumpfile",
+      "epoch": "0",
+      "version": "1.7.8",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.7.8-2.el10"
+    },
+    {
+      "name": "man-db",
+      "epoch": "0",
+      "version": "2.12.0",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "2.12.0-10.el10"
+    },
+    {
+      "name": "mdadm",
+      "epoch": "0",
+      "version": "4.4",
+      "release": "4.el10_3.2",
+      "arch": "x86_64",
+      "evr": "4.4-4.el10_3.2"
+    },
+    {
+      "name": "memstrack",
+      "epoch": "0",
+      "version": "0.2.5",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.2.5-6.el10"
+    },
+    {
+      "name": "mesa-dri-drivers",
+      "epoch": "0",
+      "version": "26.1.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "26.1.1-2.el10"
+    },
+    {
+      "name": "mesa-filesystem",
+      "epoch": "0",
+      "version": "26.1.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "26.1.1-2.el10"
+    },
+    {
+      "name": "mesa-libEGL",
+      "epoch": "0",
+      "version": "26.1.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "26.1.1-2.el10"
+    },
+    {
+      "name": "mesa-libGL",
+      "epoch": "0",
+      "version": "26.1.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "26.1.1-2.el10"
+    },
+    {
+      "name": "mesa-libgbm",
+      "epoch": "0",
+      "version": "26.1.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "26.1.1-2.el10"
+    },
+    {
+      "name": "microcode_ctl",
+      "epoch": "4",
+      "version": "20260812",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "4:20260812-1.el10"
+    },
+    {
+      "name": "mobile-broadband-provider-info",
+      "epoch": "0",
+      "version": "20230416",
+      "release": "7.el10",
+      "arch": "noarch",
+      "evr": "20230416-7.el10"
+    },
+    {
+      "name": "mokutil",
+      "epoch": "2",
+      "version": "0.7.2",
+      "release": "7.el10_3",
+      "arch": "x86_64",
+      "evr": "2:0.7.2-7.el10_3"
+    },
+    {
+      "name": "mozilla-filesystem",
+      "epoch": "0",
+      "version": "1.9",
+      "release": "35.el10",
+      "arch": "x86_64",
+      "evr": "1.9-35.el10"
+    },
+    {
+      "name": "mpdecimal",
+      "epoch": "0",
+      "version": "2.5.1",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "2.5.1-12.el10"
+    },
+    {
+      "name": "mpfr",
+      "epoch": "0",
+      "version": "4.2.1",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "4.2.1-8.el10"
+    },
+    {
+      "name": "mpg123-libs",
+      "epoch": "0",
+      "version": "1.32.9",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.32.9-1.el10"
+    },
+    {
+      "name": "mt7xxx-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "mtdev",
+      "epoch": "0",
+      "version": "1.1.6",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1.1.6-10.el10"
+    },
+    {
+      "name": "mutter",
+      "epoch": "0",
+      "version": "49.4",
+      "release": "6.el10_3.1",
+      "arch": "x86_64",
+      "evr": "49.4-6.el10_3.1"
+    },
+    {
+      "name": "mutter-common",
+      "epoch": "0",
+      "version": "49.4",
+      "release": "6.el10_3.1",
+      "arch": "noarch",
+      "evr": "49.4-6.el10_3.1"
+    },
+    {
+      "name": "nano",
+      "epoch": "0",
+      "version": "8.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "8.1-3.el10"
+    },
+    {
+      "name": "ncurses",
+      "epoch": "0",
+      "version": "6.4",
+      "release": "15.20240127.el10_1",
+      "arch": "x86_64",
+      "evr": "6.4-15.20240127.el10_1"
+    },
+    {
+      "name": "ncurses-base",
+      "epoch": "0",
+      "version": "6.4",
+      "release": "15.20240127.el10_1",
+      "arch": "noarch",
+      "evr": "6.4-15.20240127.el10_1"
+    },
+    {
+      "name": "ncurses-libs",
+      "epoch": "0",
+      "version": "6.4",
+      "release": "15.20240127.el10_1",
+      "arch": "x86_64",
+      "evr": "6.4-15.20240127.el10_1"
+    },
+    {
+      "name": "net-tools",
+      "epoch": "0",
+      "version": "2.0",
+      "release": "0.73.20160912git.el10",
+      "arch": "x86_64",
+      "evr": "2.0-0.73.20160912git.el10"
+    },
+    {
+      "name": "netavark",
+      "epoch": "4",
+      "version": "2.1.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "4:2.1.0-1.el10"
+    },
+    {
+      "name": "nettle",
+      "epoch": "0",
+      "version": "3.10.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.10.1-1.el10"
+    },
+    {
+      "name": "newt",
+      "epoch": "0",
+      "version": "0.52.24",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "0.52.24-5.el10"
+    },
+    {
+      "name": "nftables",
+      "epoch": "1",
+      "version": "1.1.5",
+      "release": "6.el10_2",
+      "arch": "x86_64",
+      "evr": "1:1.1.5-6.el10_2"
+    },
+    {
+      "name": "npth",
+      "epoch": "0",
+      "version": "1.6",
+      "release": "21.el10",
+      "arch": "x86_64",
+      "evr": "1.6-21.el10"
+    },
+    {
+      "name": "nspr",
+      "epoch": "0",
+      "version": "4.39.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "4.39.0-8.el10_3"
+    },
+    {
+      "name": "nss",
+      "epoch": "0",
+      "version": "3.124.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.124.0-8.el10_3"
+    },
+    {
+      "name": "nss-altfiles",
+      "epoch": "0",
+      "version": "2.23.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "2.23.0-6.el10"
+    },
+    {
+      "name": "nss-softokn",
+      "epoch": "0",
+      "version": "3.124.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.124.0-8.el10_3"
+    },
+    {
+      "name": "nss-softokn-freebl",
+      "epoch": "0",
+      "version": "3.124.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.124.0-8.el10_3"
+    },
+    {
+      "name": "nss-sysinit",
+      "epoch": "0",
+      "version": "3.124.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.124.0-8.el10_3"
+    },
+    {
+      "name": "nss-tools",
+      "epoch": "0",
+      "version": "3.124.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.124.0-8.el10_3"
+    },
+    {
+      "name": "nss-util",
+      "epoch": "0",
+      "version": "3.124.0",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.124.0-8.el10_3"
+    },
+    {
+      "name": "numactl-libs",
+      "epoch": "0",
+      "version": "2.0.19",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.0.19-3.el10"
+    },
+    {
+      "name": "nvidia-gpu-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "nvme-cli",
+      "epoch": "0",
+      "version": "2.16",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.16-2.el10"
+    },
+    {
+      "name": "nxpwireless-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "oddjob",
+      "epoch": "0",
+      "version": "0.34.7",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "0.34.7-14.el10"
+    },
+    {
+      "name": "oddjob-mkhomedir",
+      "epoch": "0",
+      "version": "0.34.7",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "0.34.7-14.el10"
+    },
+    {
+      "name": "oniguruma",
+      "epoch": "0",
+      "version": "6.9.9",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "6.9.9-7.el10"
+    },
+    {
+      "name": "openldap",
+      "epoch": "0",
+      "version": "2.6.13",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2.6.13-1.el10"
+    },
+    {
+      "name": "opensc",
+      "epoch": "0",
+      "version": "0.27.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.27.1-1.el10"
+    },
+    {
+      "name": "opensc-libs",
+      "epoch": "0",
+      "version": "0.27.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.27.1-1.el10"
+    },
+    {
+      "name": "openssh",
+      "epoch": "0",
+      "version": "9.9p1",
+      "release": "34.el10_3.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "9.9p1-34.el10_3.rocky.0.1"
+    },
+    {
+      "name": "openssh-clients",
+      "epoch": "0",
+      "version": "9.9p1",
+      "release": "34.el10_3.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "9.9p1-34.el10_3.rocky.0.1"
+    },
+    {
+      "name": "openssh-server",
+      "epoch": "0",
+      "version": "9.9p1",
+      "release": "34.el10_3.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "9.9p1-34.el10_3.rocky.0.1"
+    },
+    {
+      "name": "openssl",
+      "epoch": "1",
+      "version": "3.5.10",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1:3.5.10-1.el10_3"
+    },
+    {
+      "name": "openssl-fips-provider",
+      "epoch": "1",
+      "version": "3.5.10",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1:3.5.10-1.el10_3"
+    },
+    {
+      "name": "openssl-libs",
+      "epoch": "1",
+      "version": "3.5.10",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1:3.5.10-1.el10_3"
+    },
+    {
+      "name": "opus",
+      "epoch": "0",
+      "version": "1.4",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.4-6.el10"
+    },
+    {
+      "name": "orc",
+      "epoch": "0",
+      "version": "0.4.39",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.4.39-2.el10"
+    },
+    {
+      "name": "os-prober",
+      "epoch": "0",
+      "version": "1.81",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "1.81-9.el10"
+    },
+    {
+      "name": "ostree",
+      "epoch": "0",
+      "version": "2026.4",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2026.4-1.el10"
+    },
+    {
+      "name": "ostree-libs",
+      "epoch": "0",
+      "version": "2026.4",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2026.4-1.el10"
+    },
+    {
+      "name": "p11-kit",
+      "epoch": "0",
+      "version": "0.26.4",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "0.26.4-1.el10_2"
+    },
+    {
+      "name": "p11-kit-client",
+      "epoch": "0",
+      "version": "0.26.4",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "0.26.4-1.el10_2"
+    },
+    {
+      "name": "p11-kit-server",
+      "epoch": "0",
+      "version": "0.26.4",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "0.26.4-1.el10_2"
+    },
+    {
+      "name": "p11-kit-trust",
+      "epoch": "0",
+      "version": "0.26.4",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "0.26.4-1.el10_2"
+    },
+    {
+      "name": "pam",
+      "epoch": "0",
+      "version": "1.6.1",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "1.6.1-11.el10"
+    },
+    {
+      "name": "pam-libs",
+      "epoch": "0",
+      "version": "1.6.1",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "1.6.1-11.el10"
+    },
+    {
+      "name": "pango",
+      "epoch": "0",
+      "version": "1.54.0",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "1.54.0-4.el10"
+    },
+    {
+      "name": "passt",
+      "epoch": "0",
+      "version": "0^20260728.gf8df3f1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0^20260728.gf8df3f1-1.el10"
+    },
+    {
+      "name": "passt-selinux",
+      "epoch": "0",
+      "version": "0^20260728.gf8df3f1",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "0^20260728.gf8df3f1-1.el10"
+    },
+    {
+      "name": "pciutils-libs",
+      "epoch": "0",
+      "version": "3.13.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "3.13.0-6.el10"
+    },
+    {
+      "name": "pcre2",
+      "epoch": "0",
+      "version": "10.44",
+      "release": "1.5.el10_2",
+      "arch": "x86_64",
+      "evr": "10.44-1.5.el10_2"
+    },
+    {
+      "name": "pcre2-syntax",
+      "epoch": "0",
+      "version": "10.44",
+      "release": "1.5.el10_2",
+      "arch": "noarch",
+      "evr": "10.44-1.5.el10_2"
+    },
+    {
+      "name": "pcsc-lite",
+      "epoch": "0",
+      "version": "2.2.3",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.2.3-2.el10"
+    },
+    {
+      "name": "pcsc-lite-ccid",
+      "epoch": "0",
+      "version": "1.6.0",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.6.0-2.el10"
+    },
+    {
+      "name": "pcsc-lite-libs",
+      "epoch": "0",
+      "version": "2.2.3",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.2.3-2.el10"
+    },
+    {
+      "name": "perl-AutoLoader",
+      "epoch": "0",
+      "version": "5.74",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "5.74-515.el10_2"
+    },
+    {
+      "name": "perl-B",
+      "epoch": "0",
+      "version": "1.89",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "1.89-515.el10_2"
+    },
+    {
+      "name": "perl-Carp",
+      "epoch": "0",
+      "version": "1.54",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "1.54-511.el10"
+    },
+    {
+      "name": "perl-Class-Struct",
+      "epoch": "0",
+      "version": "0.68",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "0.68-515.el10_2"
+    },
+    {
+      "name": "perl-Data-Dumper",
+      "epoch": "0",
+      "version": "2.189",
+      "release": "512.el10",
+      "arch": "x86_64",
+      "evr": "2.189-512.el10"
+    },
+    {
+      "name": "perl-Digest",
+      "epoch": "0",
+      "version": "1.20",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "1.20-511.el10"
+    },
+    {
+      "name": "perl-Digest-MD5",
+      "epoch": "0",
+      "version": "2.59",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "2.59-6.el10"
+    },
+    {
+      "name": "perl-DynaLoader",
+      "epoch": "0",
+      "version": "1.56",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "1.56-515.el10_2"
+    },
+    {
+      "name": "perl-Encode",
+      "epoch": "4",
+      "version": "3.21",
+      "release": "511.el10",
+      "arch": "x86_64",
+      "evr": "4:3.21-511.el10"
+    },
+    {
+      "name": "perl-Errno",
+      "epoch": "0",
+      "version": "1.38",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "1.38-515.el10_2"
+    },
+    {
+      "name": "perl-Error",
+      "epoch": "1",
+      "version": "0.17029",
+      "release": "18.el10",
+      "arch": "noarch",
+      "evr": "1:0.17029-18.el10"
+    },
+    {
+      "name": "perl-Exporter",
+      "epoch": "0",
+      "version": "5.78",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "5.78-511.el10"
+    },
+    {
+      "name": "perl-Fcntl",
+      "epoch": "0",
+      "version": "1.18",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "1.18-515.el10_2"
+    },
+    {
+      "name": "perl-File-Basename",
+      "epoch": "0",
+      "version": "2.86",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "2.86-515.el10_2"
+    },
+    {
+      "name": "perl-File-Path",
+      "epoch": "0",
+      "version": "2.18",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "2.18-512.el10"
+    },
+    {
+      "name": "perl-File-Temp",
+      "epoch": "1",
+      "version": "0.231.100",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "1:0.231.100-512.el10"
+    },
+    {
+      "name": "perl-File-stat",
+      "epoch": "0",
+      "version": "1.14",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.14-515.el10_2"
+    },
+    {
+      "name": "perl-FileHandle",
+      "epoch": "0",
+      "version": "2.05",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "2.05-515.el10_2"
+    },
+    {
+      "name": "perl-Getopt-Long",
+      "epoch": "1",
+      "version": "2.58",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "1:2.58-3.el10"
+    },
+    {
+      "name": "perl-Getopt-Std",
+      "epoch": "0",
+      "version": "1.14",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.14-515.el10_2"
+    },
+    {
+      "name": "perl-Git",
+      "epoch": "0",
+      "version": "2.52.1",
+      "release": "1.el10_3",
+      "arch": "noarch",
+      "evr": "2.52.1-1.el10_3"
+    },
+    {
+      "name": "perl-HTTP-Tiny",
+      "epoch": "0",
+      "version": "0.088",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "0.088-512.el10"
+    },
+    {
+      "name": "perl-IO",
+      "epoch": "0",
+      "version": "1.55",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "1.55-515.el10_2"
+    },
+    {
+      "name": "perl-IO-Socket-IP",
+      "epoch": "0",
+      "version": "0.42",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "0.42-512.el10"
+    },
+    {
+      "name": "perl-IO-Socket-SSL",
+      "epoch": "0",
+      "version": "2.085",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "2.085-3.el10"
+    },
+    {
+      "name": "perl-IPC-Open3",
+      "epoch": "0",
+      "version": "1.22",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.22-515.el10_2"
+    },
+    {
+      "name": "perl-MIME-Base64",
+      "epoch": "0",
+      "version": "3.16",
+      "release": "511.el10",
+      "arch": "x86_64",
+      "evr": "3.16-511.el10"
+    },
+    {
+      "name": "perl-Mozilla-CA",
+      "epoch": "0",
+      "version": "20231213",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "20231213-5.el10"
+    },
+    {
+      "name": "perl-Net-SSLeay",
+      "epoch": "0",
+      "version": "1.94",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "1.94-9.el10"
+    },
+    {
+      "name": "perl-POSIX",
+      "epoch": "0",
+      "version": "2.20",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "2.20-515.el10_2"
+    },
+    {
+      "name": "perl-PathTools",
+      "epoch": "0",
+      "version": "3.91",
+      "release": "512.el10",
+      "arch": "x86_64",
+      "evr": "3.91-512.el10"
+    },
+    {
+      "name": "perl-Pod-Escapes",
+      "epoch": "1",
+      "version": "1.07",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "1:1.07-511.el10"
+    },
+    {
+      "name": "perl-Pod-Perldoc",
+      "epoch": "0",
+      "version": "3.28.01",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "3.28.01-512.el10"
+    },
+    {
+      "name": "perl-Pod-Simple",
+      "epoch": "1",
+      "version": "3.45",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "1:3.45-511.el10"
+    },
+    {
+      "name": "perl-Pod-Usage",
+      "epoch": "4",
+      "version": "2.03",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "4:2.03-511.el10"
+    },
+    {
+      "name": "perl-Scalar-List-Utils",
+      "epoch": "5",
+      "version": "1.63",
+      "release": "511.el10",
+      "arch": "x86_64",
+      "evr": "5:1.63-511.el10"
+    },
+    {
+      "name": "perl-SelectSaver",
+      "epoch": "0",
+      "version": "1.02",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.02-515.el10_2"
+    },
+    {
+      "name": "perl-Socket",
+      "epoch": "4",
+      "version": "2.038",
+      "release": "511.el10",
+      "arch": "x86_64",
+      "evr": "4:2.038-511.el10"
+    },
+    {
+      "name": "perl-Storable",
+      "epoch": "1",
+      "version": "3.32",
+      "release": "511.el10",
+      "arch": "x86_64",
+      "evr": "1:3.32-511.el10"
+    },
+    {
+      "name": "perl-Symbol",
+      "epoch": "0",
+      "version": "1.09",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.09-515.el10_2"
+    },
+    {
+      "name": "perl-Term-ANSIColor",
+      "epoch": "0",
+      "version": "5.01",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "5.01-512.el10"
+    },
+    {
+      "name": "perl-Term-Cap",
+      "epoch": "0",
+      "version": "1.18",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "1.18-511.el10"
+    },
+    {
+      "name": "perl-TermReadKey",
+      "epoch": "0",
+      "version": "2.38",
+      "release": "24.el10",
+      "arch": "x86_64",
+      "evr": "2.38-24.el10"
+    },
+    {
+      "name": "perl-Text-ParseWords",
+      "epoch": "0",
+      "version": "3.31",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "3.31-511.el10"
+    },
+    {
+      "name": "perl-Text-Tabs+Wrap",
+      "epoch": "0",
+      "version": "2024.001",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "2024.001-511.el10"
+    },
+    {
+      "name": "perl-Time-Local",
+      "epoch": "2",
+      "version": "1.350",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "2:1.350-511.el10"
+    },
+    {
+      "name": "perl-URI",
+      "epoch": "0",
+      "version": "5.27",
+      "release": "4.el10_3",
+      "arch": "noarch",
+      "evr": "5.27-4.el10_3"
+    },
+    {
+      "name": "perl-Unicode-Normalize",
+      "epoch": "0",
+      "version": "1.32",
+      "release": "511.el10",
+      "arch": "x86_64",
+      "evr": "1.32-511.el10"
+    },
+    {
+      "name": "perl-base",
+      "epoch": "0",
+      "version": "2.27",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "2.27-515.el10_2"
+    },
+    {
+      "name": "perl-constant",
+      "epoch": "0",
+      "version": "1.33",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "1.33-512.el10"
+    },
+    {
+      "name": "perl-if",
+      "epoch": "0",
+      "version": "0.61.000",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "0.61.000-515.el10_2"
+    },
+    {
+      "name": "perl-interpreter",
+      "epoch": "4",
+      "version": "5.40.2",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "4:5.40.2-515.el10_2"
+    },
+    {
+      "name": "perl-lib",
+      "epoch": "0",
+      "version": "0.65",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "0.65-515.el10_2"
+    },
+    {
+      "name": "perl-libnet",
+      "epoch": "0",
+      "version": "3.15",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "3.15-512.el10"
+    },
+    {
+      "name": "perl-libs",
+      "epoch": "4",
+      "version": "5.40.2",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "4:5.40.2-515.el10_2"
+    },
+    {
+      "name": "perl-locale",
+      "epoch": "0",
+      "version": "1.12",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.12-515.el10_2"
+    },
+    {
+      "name": "perl-mro",
+      "epoch": "0",
+      "version": "1.29",
+      "release": "515.el10_2",
+      "arch": "x86_64",
+      "evr": "1.29-515.el10_2"
+    },
+    {
+      "name": "perl-overload",
+      "epoch": "0",
+      "version": "1.37",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.37-515.el10_2"
+    },
+    {
+      "name": "perl-overloading",
+      "epoch": "0",
+      "version": "0.02",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "0.02-515.el10_2"
+    },
+    {
+      "name": "perl-parent",
+      "epoch": "1",
+      "version": "0.241",
+      "release": "512.el10",
+      "arch": "noarch",
+      "evr": "1:0.241-512.el10"
+    },
+    {
+      "name": "perl-podlators",
+      "epoch": "1",
+      "version": "5.01",
+      "release": "511.el10",
+      "arch": "noarch",
+      "evr": "1:5.01-511.el10"
+    },
+    {
+      "name": "perl-vars",
+      "epoch": "0",
+      "version": "1.05",
+      "release": "515.el10_2",
+      "arch": "noarch",
+      "evr": "1.05-515.el10_2"
+    },
+    {
+      "name": "pigz",
+      "epoch": "0",
+      "version": "2.8",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "2.8-7.el10"
+    },
+    {
+      "name": "pipewire",
+      "epoch": "0",
+      "version": "1.4.11",
+      "release": "1.1.1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.4.11-1.1.1.el10_3"
+    },
+    {
+      "name": "pipewire-gstreamer",
+      "epoch": "0",
+      "version": "1.4.11",
+      "release": "1.1.1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.4.11-1.1.1.el10_3"
+    },
+    {
+      "name": "pipewire-libs",
+      "epoch": "0",
+      "version": "1.4.11",
+      "release": "1.1.1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.4.11-1.1.1.el10_3"
+    },
+    {
+      "name": "pipewire-pulseaudio",
+      "epoch": "0",
+      "version": "1.4.11",
+      "release": "1.1.1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.4.11-1.1.1.el10_3"
+    },
+    {
+      "name": "pixman",
+      "epoch": "0",
+      "version": "0.43.4",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "0.43.4-2.el10"
+    },
+    {
+      "name": "pkcs11-provider",
+      "epoch": "0",
+      "version": "1.0",
+      "release": "3.el10_0",
+      "arch": "x86_64",
+      "evr": "1.0-3.el10_0"
+    },
+    {
+      "name": "pkgconf",
+      "epoch": "0",
+      "version": "2.1.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.1.0-3.el10"
+    },
+    {
+      "name": "pkgconf-m4",
+      "epoch": "0",
+      "version": "2.1.0",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "2.1.0-3.el10"
+    },
+    {
+      "name": "pkgconf-pkg-config",
+      "epoch": "0",
+      "version": "2.1.0",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "2.1.0-3.el10"
+    },
+    {
+      "name": "podman",
+      "epoch": "7",
+      "version": "6.1.4",
+      "release": "5.el10_3",
+      "arch": "x86_64",
+      "evr": "7:6.1.4-5.el10_3"
+    },
+    {
+      "name": "podman-sequoia",
+      "epoch": "0",
+      "version": "0.4.0~pqc.3",
+      "release": "1.el10_2",
+      "arch": "x86_64",
+      "evr": "0.4.0~pqc.3-1.el10_2"
+    },
+    {
+      "name": "policycoreutils",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.11-1.el10"
+    },
+    {
+      "name": "policycoreutils-python-utils",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "3.11-1.el10"
+    },
+    {
+      "name": "polkit",
+      "epoch": "0",
+      "version": "125",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "125-6.el10"
+    },
+    {
+      "name": "polkit-libs",
+      "epoch": "0",
+      "version": "125",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "125-6.el10"
+    },
+    {
+      "name": "polkit-pkla-compat",
+      "epoch": "0",
+      "version": "0.1",
+      "release": "30.el10",
+      "arch": "x86_64",
+      "evr": "0.1-30.el10"
+    },
+    {
+      "name": "popt",
+      "epoch": "0",
+      "version": "1.19",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.19-8.el10"
+    },
+    {
+      "name": "postfix",
+      "epoch": "2",
+      "version": "3.8.5",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "2:3.8.5-11.el10"
+    },
+    {
+      "name": "postfix-lmdb",
+      "epoch": "2",
+      "version": "3.8.5",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "2:3.8.5-11.el10"
+    },
+    {
+      "name": "procps-ng",
+      "epoch": "0",
+      "version": "4.0.4",
+      "release": "13.el10",
+      "arch": "x86_64",
+      "evr": "4.0.4-13.el10"
+    },
+    {
+      "name": "protobuf",
+      "epoch": "0",
+      "version": "3.19.6",
+      "release": "15.el10_1",
+      "arch": "x86_64",
+      "evr": "3.19.6-15.el10_1"
+    },
+    {
+      "name": "protobuf-c",
+      "epoch": "0",
+      "version": "1.5.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "1.5.0-6.el10"
+    },
+    {
+      "name": "psmisc",
+      "epoch": "0",
+      "version": "23.6",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "23.6-8.el10"
+    },
+    {
+      "name": "publicsuffix-list-dafsa",
+      "epoch": "0",
+      "version": "20240107",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "20240107-5.el10"
+    },
+    {
+      "name": "pulseaudio-libs",
+      "epoch": "0",
+      "version": "17.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "17.0-6.el10"
+    },
+    {
+      "name": "pulseaudio-libs-glib2",
+      "epoch": "0",
+      "version": "17.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "17.0-6.el10"
+    },
+    {
+      "name": "python-unversioned-command",
+      "epoch": "0",
+      "version": "3.12.16",
+      "release": "3.el10_3",
+      "arch": "noarch",
+      "evr": "3.12.16-3.el10_3"
+    },
+    {
+      "name": "python3",
+      "epoch": "0",
+      "version": "3.12.16",
+      "release": "3.el10_3",
+      "arch": "x86_64",
+      "evr": "3.12.16-3.el10_3"
+    },
+    {
+      "name": "python3-argcomplete",
+      "epoch": "0",
+      "version": "3.2.2",
+      "release": "4.el10",
+      "arch": "noarch",
+      "evr": "3.2.2-4.el10"
+    },
+    {
+      "name": "python3-audit",
+      "epoch": "0",
+      "version": "4.2.1",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "4.2.1-3.el10"
+    },
+    {
+      "name": "python3-charset-normalizer",
+      "epoch": "0",
+      "version": "3.4.2",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "3.4.2-1.el10"
+    },
+    {
+      "name": "python3-dbus",
+      "epoch": "0",
+      "version": "1.3.2",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "1.3.2-8.el10"
+    },
+    {
+      "name": "python3-distro",
+      "epoch": "0",
+      "version": "1.9.0",
+      "release": "5.el10",
+      "arch": "noarch",
+      "evr": "1.9.0-5.el10"
+    },
+    {
+      "name": "python3-dnf",
+      "epoch": "0",
+      "version": "4.20.0",
+      "release": "28.el10.rocky.0.1",
+      "arch": "noarch",
+      "evr": "4.20.0-28.el10.rocky.0.1"
+    },
+    {
+      "name": "python3-file-magic",
+      "epoch": "0",
+      "version": "5.45",
+      "release": "12.el10",
+      "arch": "noarch",
+      "evr": "5.45-12.el10"
+    },
+    {
+      "name": "python3-firewall",
+      "epoch": "0",
+      "version": "2.4.3",
+      "release": "4.el10_2",
+      "arch": "noarch",
+      "evr": "2.4.3-4.el10_2"
+    },
+    {
+      "name": "python3-gobject-base",
+      "epoch": "0",
+      "version": "3.46.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "3.46.0-7.el10"
+    },
+    {
+      "name": "python3-gobject-base-noarch",
+      "epoch": "0",
+      "version": "3.46.0",
+      "release": "7.el10",
+      "arch": "noarch",
+      "evr": "3.46.0-7.el10"
+    },
+    {
+      "name": "python3-hawkey",
+      "epoch": "0",
+      "version": "0.73.1",
+      "release": "17.el10.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "0.73.1-17.el10.rocky.0.1"
+    },
+    {
+      "name": "python3-idna",
+      "epoch": "0",
+      "version": "3.7",
+      "release": "6.el10_2",
+      "arch": "noarch",
+      "evr": "3.7-6.el10_2"
+    },
+    {
+      "name": "python3-libcomps",
+      "epoch": "0",
+      "version": "0.1.21",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.1.21-3.el10"
+    },
+    {
+      "name": "python3-libdnf",
+      "epoch": "0",
+      "version": "0.73.1",
+      "release": "17.el10.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "0.73.1-17.el10.rocky.0.1"
+    },
+    {
+      "name": "python3-libs",
+      "epoch": "0",
+      "version": "3.12.16",
+      "release": "3.el10_3",
+      "arch": "x86_64",
+      "evr": "3.12.16-3.el10_3"
+    },
+    {
+      "name": "python3-libselinux",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "3.11-2.el10"
+    },
+    {
+      "name": "python3-libsemanage",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "3.11-1.el10"
+    },
+    {
+      "name": "python3-nftables",
+      "epoch": "1",
+      "version": "1.1.5",
+      "release": "6.el10_2",
+      "arch": "x86_64",
+      "evr": "1:1.1.5-6.el10_2"
+    },
+    {
+      "name": "python3-packaging",
+      "epoch": "0",
+      "version": "24.2",
+      "release": "2.el10",
+      "arch": "noarch",
+      "evr": "24.2-2.el10"
+    },
+    {
+      "name": "python3-pam",
+      "epoch": "0",
+      "version": "2.0.2",
+      "release": "10.el10",
+      "arch": "noarch",
+      "evr": "2.0.2-10.el10"
+    },
+    {
+      "name": "python3-pexpect",
+      "epoch": "0",
+      "version": "4.9.0",
+      "release": "6.el10",
+      "arch": "noarch",
+      "evr": "4.9.0-6.el10"
+    },
+    {
+      "name": "python3-pip-wheel",
+      "epoch": "0",
+      "version": "23.3.2",
+      "release": "11.el10_2",
+      "arch": "noarch",
+      "evr": "23.3.2-11.el10_2"
+    },
+    {
+      "name": "python3-policycoreutils",
+      "epoch": "0",
+      "version": "3.11",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "3.11-1.el10"
+    },
+    {
+      "name": "python3-ptyprocess",
+      "epoch": "0",
+      "version": "0.7.0",
+      "release": "9.el10",
+      "arch": "noarch",
+      "evr": "0.7.0-9.el10"
+    },
+    {
+      "name": "python3-pyyaml",
+      "epoch": "0",
+      "version": "6.0.1",
+      "release": "19.el10",
+      "arch": "x86_64",
+      "evr": "6.0.1-19.el10"
+    },
+    {
+      "name": "python3-requests",
+      "epoch": "0",
+      "version": "2.32.4",
+      "release": "1.el10_0",
+      "arch": "noarch",
+      "evr": "2.32.4-1.el10_0"
+    },
+    {
+      "name": "python3-rpm",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "python3-setools",
+      "epoch": "0",
+      "version": "4.7.1",
+      "release": "1.1.el10_3",
+      "arch": "x86_64",
+      "evr": "4.7.1-1.1.el10_3"
+    },
+    {
+      "name": "python3-setuptools",
+      "epoch": "0",
+      "version": "69.0.3",
+      "release": "12.el10_0",
+      "arch": "noarch",
+      "evr": "69.0.3-12.el10_0"
+    },
+    {
+      "name": "python3-sss",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "python3-sssdconfig",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "noarch",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "python3-systemd",
+      "epoch": "0",
+      "version": "235",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "235-11.el10"
+    },
+    {
+      "name": "python3-urllib3",
+      "epoch": "0",
+      "version": "1.26.19",
+      "release": "7.el10_3",
+      "arch": "noarch",
+      "evr": "1.26.19-7.el10_3"
+    },
+    {
+      "name": "quota",
+      "epoch": "1",
+      "version": "4.09",
+      "release": "10.el10",
+      "arch": "x86_64",
+      "evr": "1:4.09-10.el10"
+    },
+    {
+      "name": "quota-nls",
+      "epoch": "1",
+      "version": "4.09",
+      "release": "10.el10",
+      "arch": "noarch",
+      "evr": "1:4.09-10.el10"
+    },
+    {
+      "name": "readline",
+      "epoch": "0",
+      "version": "8.2",
+      "release": "11.el10",
+      "arch": "x86_64",
+      "evr": "8.2-11.el10"
+    },
+    {
+      "name": "realmd",
+      "epoch": "0",
+      "version": "0.17.1",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "0.17.1-14.el10"
+    },
+    {
+      "name": "realtek-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "redhat-text-vf-fonts",
+      "epoch": "0",
+      "version": "4.1.0",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "4.1.0-1.el10"
+    },
+    {
+      "name": "rest",
+      "epoch": "0",
+      "version": "0.9.1",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "0.9.1-12.el10"
+    },
+    {
+      "name": "rocky-gpg-keys",
+      "epoch": "0",
+      "version": "10.3",
+      "release": "1.1.el10",
+      "arch": "noarch",
+      "evr": "10.3-1.1.el10"
+    },
+    {
+      "name": "rocky-indexhtml",
+      "epoch": "0",
+      "version": "10.0",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "10.0-1.el10"
+    },
+    {
+      "name": "rocky-logos",
+      "epoch": "0",
+      "version": "100.5",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "100.5-3.el10"
+    },
+    {
+      "name": "rocky-release",
+      "epoch": "0",
+      "version": "10.3",
+      "release": "1.1.el10",
+      "arch": "noarch",
+      "evr": "10.3-1.1.el10"
+    },
+    {
+      "name": "rocky-repos",
+      "epoch": "0",
+      "version": "10.3",
+      "release": "1.1.el10",
+      "arch": "noarch",
+      "evr": "10.3-1.1.el10"
+    },
+    {
+      "name": "rpcbind",
+      "epoch": "0",
+      "version": "1.2.9",
+      "release": "0.el10_3.2",
+      "arch": "x86_64",
+      "evr": "1.2.9-0.el10_3.2"
+    },
+    {
+      "name": "rpm",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-build-libs",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-libs",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-ostree",
+      "epoch": "0",
+      "version": "2026.3",
+      "release": "2.el10_2",
+      "arch": "x86_64",
+      "evr": "2026.3-2.el10_2"
+    },
+    {
+      "name": "rpm-ostree-libs",
+      "epoch": "0",
+      "version": "2026.3",
+      "release": "2.el10_2",
+      "arch": "x86_64",
+      "evr": "2026.3-2.el10_2"
+    },
+    {
+      "name": "rpm-plugin-audit",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-plugin-fapolicyd",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-plugin-selinux",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-plugin-syslog",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-plugin-systemd-inhibit",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rpm-sequoia",
+      "epoch": "0",
+      "version": "1.10.2.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.10.2.3-1.el10"
+    },
+    {
+      "name": "rpm-sign-libs",
+      "epoch": "0",
+      "version": "4.19.1.1",
+      "release": "31.el10_3",
+      "arch": "x86_64",
+      "evr": "4.19.1.1-31.el10_3"
+    },
+    {
+      "name": "rsvg-pixbuf-loader",
+      "epoch": "0",
+      "version": "2.57.1",
+      "release": "9.el10_3.10",
+      "arch": "x86_64",
+      "evr": "2.57.1-9.el10_3.10"
+    },
+    {
+      "name": "rsyslog",
+      "epoch": "0",
+      "version": "8.2604.0",
+      "release": "5.el10_3.4",
+      "arch": "x86_64",
+      "evr": "8.2604.0-5.el10_3.4"
+    },
+    {
+      "name": "rsyslog-gnutls",
+      "epoch": "0",
+      "version": "8.2604.0",
+      "release": "5.el10_3.4",
+      "arch": "x86_64",
+      "evr": "8.2604.0-5.el10_3.4"
+    },
+    {
+      "name": "rtkit",
+      "epoch": "0",
+      "version": "0.11",
+      "release": "68.el10",
+      "arch": "x86_64",
+      "evr": "0.11-68.el10"
+    },
+    {
+      "name": "s-nail",
+      "epoch": "0",
+      "version": "14.9.24",
+      "release": "12.el10",
+      "arch": "x86_64",
+      "evr": "14.9.24-12.el10"
+    },
+    {
+      "name": "samba-client-libs",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "x86_64",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "samba-common",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "noarch",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "samba-core-libs",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "x86_64",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "samba-ndr-libs",
+      "epoch": "0",
+      "version": "4.24.5",
+      "release": "102.el10_3",
+      "arch": "x86_64",
+      "evr": "4.24.5-102.el10_3"
+    },
+    {
+      "name": "sed",
+      "epoch": "0",
+      "version": "4.9",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "4.9-5.el10"
+    },
+    {
+      "name": "selinux-policy",
+      "epoch": "0",
+      "version": "42.1.27",
+      "release": "2.el10_3.2",
+      "arch": "noarch",
+      "evr": "42.1.27-2.el10_3.2"
+    },
+    {
+      "name": "selinux-policy-targeted",
+      "epoch": "0",
+      "version": "42.1.27",
+      "release": "2.el10_3.2",
+      "arch": "noarch",
+      "evr": "42.1.27-2.el10_3.2"
+    },
+    {
+      "name": "sequoia-sq",
+      "epoch": "0",
+      "version": "1.4.0.2",
+      "release": "3.el10_3",
+      "arch": "x86_64",
+      "evr": "1.4.0.2-3.el10_3"
+    },
+    {
+      "name": "setup",
+      "epoch": "0",
+      "version": "2.14.5",
+      "release": "7.el10",
+      "arch": "noarch",
+      "evr": "2.14.5-7.el10"
+    },
+    {
+      "name": "sg3_utils",
+      "epoch": "0",
+      "version": "1.48",
+      "release": "10.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.48-10.el10_3.1"
+    },
+    {
+      "name": "sg3_utils-libs",
+      "epoch": "0",
+      "version": "1.48",
+      "release": "10.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.48-10.el10_3.1"
+    },
+    {
+      "name": "shadow-utils",
+      "epoch": "2",
+      "version": "4.15.0",
+      "release": "13.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2:4.15.0-13.el10_3.1"
+    },
+    {
+      "name": "shadow-utils-subid",
+      "epoch": "2",
+      "version": "4.15.0",
+      "release": "13.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2:4.15.0-13.el10_3.1"
+    },
+    {
+      "name": "shared-mime-info",
+      "epoch": "0",
+      "version": "2.3",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "2.3-8.el10"
+    },
+    {
+      "name": "shim-x64",
+      "epoch": "0",
+      "version": "16.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "16.1-2.el10"
+    },
+    {
+      "name": "skopeo",
+      "epoch": "3",
+      "version": "1.24.1",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "3:1.24.1-1.el10_3"
+    },
+    {
+      "name": "slang",
+      "epoch": "0",
+      "version": "2.3.3",
+      "release": "8.el10",
+      "arch": "x86_64",
+      "evr": "2.3.3-8.el10"
+    },
+    {
+      "name": "snappy",
+      "epoch": "0",
+      "version": "1.1.10",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "1.1.10-7.el10"
+    },
+    {
+      "name": "socat",
+      "epoch": "0",
+      "version": "1.7.4.4",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "1.7.4.4-9.el10"
+    },
+    {
+      "name": "sos",
+      "epoch": "0",
+      "version": "4.11.2",
+      "release": "7.el10_3",
+      "arch": "noarch",
+      "evr": "4.11.2-7.el10_3"
+    },
+    {
+      "name": "sound-theme-freedesktop",
+      "epoch": "0",
+      "version": "0.8",
+      "release": "23.el10",
+      "arch": "noarch",
+      "evr": "0.8-23.el10"
+    },
+    {
+      "name": "speex",
+      "epoch": "0",
+      "version": "1.2.0",
+      "release": "19.el10",
+      "arch": "x86_64",
+      "evr": "1.2.0-19.el10"
+    },
+    {
+      "name": "spirv-tools-libs",
+      "epoch": "0",
+      "version": "2026.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "2026.1-1.el10"
+    },
+    {
+      "name": "sqlite-libs",
+      "epoch": "0",
+      "version": "3.46.1",
+      "release": "8.el10_3",
+      "arch": "x86_64",
+      "evr": "3.46.1-8.el10_3"
+    },
+    {
+      "name": "sssd",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-ad",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-client",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-common",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-common-pac",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-dbus",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-ipa",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-krb5",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-krb5-common",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-ldap",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-nfs-idmap",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-proxy",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "sssd-tools",
+      "epoch": "0",
+      "version": "2.13.1",
+      "release": "3.el10_3.1",
+      "arch": "x86_64",
+      "evr": "2.13.1-3.el10_3.1"
+    },
+    {
+      "name": "stalld",
+      "epoch": "0",
+      "version": "1.26.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.26.3-1.el10"
+    },
+    {
+      "name": "startup-notification",
+      "epoch": "0",
+      "version": "0.12",
+      "release": "31.el10",
+      "arch": "x86_64",
+      "evr": "0.12-31.el10"
+    },
+    {
+      "name": "step-agent",
+      "epoch": "0",
+      "version": "0.73.1",
+      "release": "1",
+      "arch": "x86_64",
+      "evr": "0.73.1-1"
+    },
+    {
+      "name": "stigctl",
+      "epoch": "0",
+      "version": "0.2.0",
+      "release": "1.bootc",
+      "arch": "x86_64",
+      "evr": "0.2.0-1.bootc"
+    },
+    {
+      "name": "sudo",
+      "epoch": "0",
+      "version": "1.9.17",
+      "release": "10.p2.el10_3.13",
+      "arch": "x86_64",
+      "evr": "1.9.17-10.p2.el10_3.13"
+    },
+    {
+      "name": "sudo-python-plugin",
+      "epoch": "0",
+      "version": "1.9.17",
+      "release": "10.p2.el10_3.13",
+      "arch": "x86_64",
+      "evr": "1.9.17-10.p2.el10_3.13"
+    },
+    {
+      "name": "switcheroo-control",
+      "epoch": "0",
+      "version": "2.6",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "2.6-7.el10"
+    },
+    {
+      "name": "systemd",
+      "epoch": "0",
+      "version": "257",
+      "release": "33.el10_3.4.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "257-33.el10_3.4.rocky.0.1"
+    },
+    {
+      "name": "systemd-libs",
+      "epoch": "0",
+      "version": "257",
+      "release": "33.el10_3.4.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "257-33.el10_3.4.rocky.0.1"
+    },
+    {
+      "name": "systemd-pam",
+      "epoch": "0",
+      "version": "257",
+      "release": "33.el10_3.4.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "257-33.el10_3.4.rocky.0.1"
+    },
+    {
+      "name": "systemd-udev",
+      "epoch": "0",
+      "version": "257",
+      "release": "33.el10_3.4.rocky.0.1",
+      "arch": "x86_64",
+      "evr": "257-33.el10_3.4.rocky.0.1"
+    },
+    {
+      "name": "taglib",
+      "epoch": "0",
+      "version": "1.13.1",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.13.1-1.el10"
+    },
+    {
+      "name": "tar",
+      "epoch": "2",
+      "version": "1.35",
+      "release": "13.el10_2",
+      "arch": "x86_64",
+      "evr": "2:1.35-13.el10_2"
+    },
+    {
+      "name": "tcl",
+      "epoch": "1",
+      "version": "8.6.13",
+      "release": "4.el10",
+      "arch": "x86_64",
+      "evr": "1:8.6.13-4.el10"
+    },
+    {
+      "name": "tcsh",
+      "epoch": "0",
+      "version": "6.24.10",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "6.24.10-5.el10"
+    },
+    {
+      "name": "tecla",
+      "epoch": "0",
+      "version": "45.0",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "45.0-5.el10"
+    },
+    {
+      "name": "tiwilink-firmware",
+      "epoch": "0",
+      "version": "20261111",
+      "release": "26.1.el10_3",
+      "arch": "noarch",
+      "evr": "20261111-26.1.el10_3"
+    },
+    {
+      "name": "tmux",
+      "epoch": "0",
+      "version": "3.3a",
+      "release": "14.20240224gitb202a2f.el10",
+      "arch": "x86_64",
+      "evr": "3.3a-14.20240224gitb202a2f.el10"
+    },
+    {
+      "name": "toolbox",
+      "epoch": "0",
+      "version": "0.3",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "0.3-3.el10"
+    },
+    {
+      "name": "tpm2-tools",
+      "epoch": "0",
+      "version": "5.7",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "5.7-6.el10"
+    },
+    {
+      "name": "tpm2-tss",
+      "epoch": "0",
+      "version": "4.1.3",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "4.1.3-6.el10"
+    },
+    {
+      "name": "tpm2-tss-fapi",
+      "epoch": "0",
+      "version": "4.1.3",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "4.1.3-6.el10"
+    },
+    {
+      "name": "twolame-libs",
+      "epoch": "0",
+      "version": "0.4.0",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.4.0-6.el10"
+    },
+    {
+      "name": "tzdata",
+      "epoch": "0",
+      "version": "2026f",
+      "release": "1.el10_2",
+      "arch": "noarch",
+      "evr": "2026f-1.el10_2"
+    },
+    {
+      "name": "udisks2",
+      "epoch": "0",
+      "version": "2.11.1",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "2.11.1-2.el10"
+    },
+    {
+      "name": "unbound-anchor",
+      "epoch": "0",
+      "version": "1.26.3",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.26.3-1.el10_3"
+    },
+    {
+      "name": "unbound-libs",
+      "epoch": "0",
+      "version": "1.26.3",
+      "release": "1.el10_3",
+      "arch": "x86_64",
+      "evr": "1.26.3-1.el10_3"
+    },
+    {
+      "name": "upower",
+      "epoch": "0",
+      "version": "1.90.10",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.90.10-2.el10"
+    },
+    {
+      "name": "upower-libs",
+      "epoch": "0",
+      "version": "1.90.10",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.90.10-2.el10"
+    },
+    {
+      "name": "usbguard",
+      "epoch": "0",
+      "version": "1.1.4",
+      "release": "2.el10",
+      "arch": "x86_64",
+      "evr": "1.1.4-2.el10"
+    },
+    {
+      "name": "usbguard-selinux",
+      "epoch": "0",
+      "version": "1.1.4",
+      "release": "2.el10",
+      "arch": "noarch",
+      "evr": "1.1.4-2.el10"
+    },
+    {
+      "name": "userspace-rcu",
+      "epoch": "0",
+      "version": "0.14.0",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "0.14.0-7.el10"
+    },
+    {
+      "name": "util-linux",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "util-linux-core",
+      "epoch": "0",
+      "version": "2.40.2",
+      "release": "24.el10_3.24",
+      "arch": "x86_64",
+      "evr": "2.40.2-24.el10_3.24"
+    },
+    {
+      "name": "vim-data",
+      "epoch": "2",
+      "version": "9.1.083",
+      "release": "26.el10_3",
+      "arch": "noarch",
+      "evr": "2:9.1.083-26.el10_3"
+    },
+    {
+      "name": "vim-minimal",
+      "epoch": "2",
+      "version": "9.1.083",
+      "release": "26.el10_3",
+      "arch": "x86_64",
+      "evr": "2:9.1.083-26.el10_3"
+    },
+    {
+      "name": "volume_key-libs",
+      "epoch": "0",
+      "version": "0.3.12",
+      "release": "27.el10",
+      "arch": "x86_64",
+      "evr": "0.3.12-27.el10"
+    },
+    {
+      "name": "vulkan-loader",
+      "epoch": "0",
+      "version": "1.4.341.0",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.4.341.0-1.el10"
+    },
+    {
+      "name": "wavpack",
+      "epoch": "0",
+      "version": "5.6.0",
+      "release": "9.el10",
+      "arch": "x86_64",
+      "evr": "5.6.0-9.el10"
+    },
+    {
+      "name": "webrtc-audio-processing",
+      "epoch": "0",
+      "version": "1.3",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1.3-5.el10"
+    },
+    {
+      "name": "which",
+      "epoch": "0",
+      "version": "2.21",
+      "release": "44.el10_0",
+      "arch": "x86_64",
+      "evr": "2.21-44.el10_0"
+    },
+    {
+      "name": "wireless-regdb",
+      "epoch": "0",
+      "version": "2025.10.07",
+      "release": "1.el10",
+      "arch": "noarch",
+      "evr": "2025.10.07-1.el10"
+    },
+    {
+      "name": "wireplumber",
+      "epoch": "0",
+      "version": "0.5.10",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.5.10-1.el10"
+    },
+    {
+      "name": "wireplumber-libs",
+      "epoch": "0",
+      "version": "0.5.10",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "0.5.10-1.el10"
+    },
+    {
+      "name": "wpa_supplicant",
+      "epoch": "1",
+      "version": "2.11",
+      "release": "5.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1:2.11-5.el10_3.1"
+    },
+    {
+      "name": "wsdd",
+      "epoch": "0",
+      "version": "0.8",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "0.8-3.el10"
+    },
+    {
+      "name": "xcb-util",
+      "epoch": "0",
+      "version": "0.4.1",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "0.4.1-7.el10"
+    },
+    {
+      "name": "xdg-desktop-portal",
+      "epoch": "0",
+      "version": "1.20.0",
+      "release": "2.el10_3.3",
+      "arch": "x86_64",
+      "evr": "1.20.0-2.el10_3.3"
+    },
+    {
+      "name": "xdg-desktop-portal-gnome",
+      "epoch": "0",
+      "version": "47.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "47.3-1.el10"
+    },
+    {
+      "name": "xdg-desktop-portal-gtk",
+      "epoch": "0",
+      "version": "1.15.3",
+      "release": "1.el10",
+      "arch": "x86_64",
+      "evr": "1.15.3-1.el10"
+    },
+    {
+      "name": "xdg-user-dirs",
+      "epoch": "0",
+      "version": "0.18",
+      "release": "7.el10",
+      "arch": "x86_64",
+      "evr": "0.18-7.el10"
+    },
+    {
+      "name": "xdg-user-dirs-gtk",
+      "epoch": "0",
+      "version": "0.11",
+      "release": "6.el10",
+      "arch": "x86_64",
+      "evr": "0.11-6.el10"
+    },
+    {
+      "name": "xfsprogs",
+      "epoch": "0",
+      "version": "6.16.0",
+      "release": "2.el10_3",
+      "arch": "x86_64",
+      "evr": "6.16.0-2.el10_3"
+    },
+    {
+      "name": "xkbcomp",
+      "epoch": "0",
+      "version": "1.4.7",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.4.7-3.el10"
+    },
+    {
+      "name": "xkeyboard-config",
+      "epoch": "0",
+      "version": "2.41",
+      "release": "3.el10",
+      "arch": "noarch",
+      "evr": "2.41-3.el10"
+    },
+    {
+      "name": "xml-common",
+      "epoch": "0",
+      "version": "0.6.3",
+      "release": "65.el10",
+      "arch": "noarch",
+      "evr": "0.6.3-65.el10"
+    },
+    {
+      "name": "xorg-x11-server-Xwayland",
+      "epoch": "0",
+      "version": "24.1.9",
+      "release": "7.el10_3.8",
+      "arch": "x86_64",
+      "evr": "24.1.9-7.el10_3.8"
+    },
+    {
+      "name": "xprop",
+      "epoch": "0",
+      "version": "1.2.7",
+      "release": "3.el10",
+      "arch": "x86_64",
+      "evr": "1.2.7-3.el10"
+    },
+    {
+      "name": "xz",
+      "epoch": "1",
+      "version": "5.6.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1:5.6.2-5.el10"
+    },
+    {
+      "name": "xz-libs",
+      "epoch": "1",
+      "version": "5.6.2",
+      "release": "5.el10",
+      "arch": "x86_64",
+      "evr": "1:5.6.2-5.el10"
+    },
+    {
+      "name": "yum",
+      "epoch": "0",
+      "version": "4.20.0",
+      "release": "28.el10.rocky.0.1",
+      "arch": "noarch",
+      "evr": "4.20.0-28.el10.rocky.0.1"
+    },
+    {
+      "name": "zlib-ng-compat",
+      "epoch": "0",
+      "version": "2.2.3",
+      "release": "3.el10_1",
+      "arch": "x86_64",
+      "evr": "2.2.3-3.el10_1"
+    },
+    {
+      "name": "zram-generator",
+      "epoch": "0",
+      "version": "1.1.2",
+      "release": "14.el10",
+      "arch": "x86_64",
+      "evr": "1.1.2-14.el10"
+    },
+    {
+      "name": "zstd",
+      "epoch": "0",
+      "version": "1.5.5",
+      "release": "9.el10_3.1",
+      "arch": "x86_64",
+      "evr": "1.5.5-9.el10_3.1"
+    }
+  ]
+}

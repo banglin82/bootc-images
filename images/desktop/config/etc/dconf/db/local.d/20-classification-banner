@@ -1,0 +1,12 @@
+# GNOME Shell Classification Banner (active in user session, lock screen, and GDM).
+[org/gnome/shell]
+enabled-extensions=['classification-banner@gnome-shell-extensions.gcampax.github.com']
+disable-user-extensions=false
+
+[org/gnome/shell/extensions/classification-banner]
+top-banner=true
+bottom-banner=true
+message='UNCLASSIFIED'
+color='#ffffff'
+background-color='rgba(0,122,51,0.75)'
+system-info=true

@@ -1,0 +1,50 @@
+# Copy to .gitlab-ci.yml
+stages: [build, test, sign]
+
+variables:
+  REGISTRY: $CI_REGISTRY_IMAGE
+  IMAGE_PREFIX: rocky10-bootc
+  TAG: $CI_COMMIT_SHORT_SHA
+
+default:
+  image: quay.io/podman/stable:latest
+  before_script:
+    - dnf -y install make jq skopeo >/dev/null
+    - podman login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" "$CI_REGISTRY"
+
+build:
+  stage: build
+  script:
+    - make all
+    - for f in base server kiosk desktop desktop-nvidia engineering engineering-nvidia; do podman push "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"; done
+
+lint:
+  stage: test
+  script:
+    - for f in base server kiosk desktop desktop-nvidia engineering engineering-nvidia; do podman pull "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"; done
+    - make lint
+    - make scan
+    - python3 scripts/compare-stig.py --baseline-dir common/stig/baselines --current-dir reports --json-out reports/stig-diff.json --md-out reports/stig-diff.md --env-out reports/stig-diff.env --no-fail
+    - python3 scripts/compare-packages.py --baseline-dir common/packages/baselines --current-dir reports --json-out reports/pkg-diff.json --md-out reports/pkg-diff.md --env-out reports/pkg-diff.env --no-fail
+  artifacts:
+    when: always
+    paths: [reports/]
+    reports:
+      junit: reports/*-junit.xml
+    expire_in: 90 days
+
+sign:
+  stage: sign
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  id_tokens:
+    SIGSTORE_ID_TOKEN:          # keyless signing; use COSIGN_KEY (KMS URI) instead for key-based
+      aud: sigstore
+  variables:
+    COSIGN_CERT_OIDC_ISSUER: $CI_SERVER_URL
+    COSIGN_CERT_IDENTITY_REGEXP: ^$CI_SERVER_URL/$CI_PROJECT_PATH//
+  script:
+    - |
+      curl -fsSL -o /usr/local/bin/cosign https://github.com/sigstore/cosign/releases/latest/download/cosign-linux-amd64
+      chmod +x /usr/local/bin/cosign
+    - for f in base server kiosk desktop desktop-nvidia engineering engineering-nvidia; do ci/sign-image.sh "${REGISTRY}/${IMAGE_PREFIX}-${f}:${TAG}"; done

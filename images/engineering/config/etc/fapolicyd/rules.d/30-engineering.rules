@@ -1,0 +1,10 @@
+# Scoped developer allowances. Everything else keeps the default-deny policy.
+# Python 3.12 (system interpreter and venvs created from it) may load scripts,
+# bytecode and extension modules from home directories.
+%py_ftypes=application/x-bytecode.python,text/x-python,text/x-script.python
+allow perm=open exe=/usr/bin/python3.12 : dir=/var/home/ ftype=%py_ftypes
+allow perm=open exe=/usr/bin/python3.12 : dir=/var/home/ ftype=application/x-sharedlib
+
+# Visual Studio Code (Electron) and its extension host may use extensions and
+# helper binaries installed under home directories.
+allow perm=any exe=/usr/share/code/code : dir=/var/home/

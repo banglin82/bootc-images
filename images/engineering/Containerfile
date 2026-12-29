@@ -1,0 +1,19 @@
+# syntax=docker/dockerfile:1
+# rocky10-bootc-engineering: developer workstation (VS Code, Python 3.12,
+# toolchain) on top of the hardened desktop.
+ARG BASE_IMAGE=localhost/rocky10-bootc-desktop:latest
+FROM ${BASE_IMAGE}
+
+LABEL org.opencontainers.image.title="rocky10-bootc-engineering" \
+      org.opencontainers.image.description="Rocky Linux 10 bootc engineering workstation (VS Code, Python 3.12, dev toolchain)" \
+      org.opencontainers.image.base.name="localhost/rocky10-bootc-desktop:latest" \
+      containers.bootc="1"
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    --mount=type=bind,source=images/engineering/config/etc/yum.repos.d,target=/run/build-repos,ro \
+    --mount=type=bind,source=images/engineering/config/etc/fapolicyd,target=/run/build-config/etc/fapolicyd,ro \
+    /run/build-scripts/install-engineering.sh
+
+RUN --mount=type=bind,source=common/scripts,target=/run/build-scripts,ro \
+    /run/build-scripts/finalize-image.sh engineering
+RUN bootc container lint --fatal-warnings

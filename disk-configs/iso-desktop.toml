@@ -1,0 +1,88 @@
+# bootc-image-builder blueprint for a bare-metal desktop installer ISO (--type anaconda-iso).
+# Usage: make iso-desktop   (see scripts/build-disk.sh)
+#
+# STIG layout: LVM on LUKS2, separate partitions with nodev/nosuid/noexec mount options, FIPS mode.
+# bootc-image-builder injects the ostreecontainer command itself, so none is declared here, and
+# customizations.filesystem / customizations.user must not be combined with a custom kickstart.
+#
+# LUKS2: uses FIPS-compliant pbkdf2 and ships a default INITIAL bootstrap passphrase (ChangeMe-Initial-LUKS!) so installs are unattended.
+#   When /dev/tpmrm0 exists, %post enrols TPM 2.0 auto-unlock (systemd-cryptenroll --tpm2-device=auto --tpm2-pcrs=0+7) and the
+#   passphrase stays as a recovery fallback. Admins MUST rotate it after first boot (sudo cryptsetup luksChangeKey /dev/<luks-partition>)
+#   or replace it with a recovery key (systemd-cryptenroll --recovery-key).
+#   Override at ISO build time with LUKS_PASSPHRASE=<value> or LUKS_PASSPHRASE_FILE=<file>;
+#   LUKS_PASSPHRASE=prompt makes Anaconda ask interactively (and skips the unattended TPM2 enrolment). See scripts/build-disk.sh.
+
+[customizations.kernel]
+append = "fips=1"
+
+[customizations.installer.modules]
+enable = ["org.fedoraproject.Anaconda.Modules.Localization"]
+
+[customizations.installer.kickstart]
+contents = """
+lang en_US.UTF-8
+keyboard us
+timezone UTC
+network --bootproto=dhcp --device=link --activate --onboot=on
+rootpw --lock
+
+zerombr
+clearpart --all --initlabel --disklabel=gpt
+reqpart
+part /boot --fstype="xfs" --size=2048 --fsoptions="defaults,nodev,nosuid"
+part pv.01 --size=1 --grow --encrypted --luks-version=luks2 --pbkdf=pbkdf2 --passphrase="ChangeMe-Initial-LUKS!"
+volgroup vg_sys pv.01
+logvol / --vgname=vg_sys --name=root --fstype="xfs" --size=30720 --fsoptions="defaults"
+logvol /var --vgname=vg_sys --name=var --fstype="xfs" --size=15360 --fsoptions="defaults,nodev"
+logvol /var/log --vgname=vg_sys --name=var_log --fstype="xfs" --size=10240 --fsoptions="defaults,nodev,nosuid,noexec"
+logvol /var/log/audit --vgname=vg_sys --name=var_log_audit --fstype="xfs" --size=5120 --fsoptions="defaults,nodev,nosuid,noexec"
+logvol /var/tmp --vgname=vg_sys --name=var_tmp --fstype="xfs" --size=5120 --fsoptions="defaults,nodev,nosuid,noexec"
+logvol /var/home --vgname=vg_sys --name=var_home --fstype="xfs" --size=20480 --grow --fsoptions="defaults,nodev,nosuid,noexec"
+
+%post --erroronfail
+if grep -qE '[[:space:]]/boot/efi[[:space:]]' /etc/fstab; then
+    awk '$2 == "/boot/efi" { n = split($4, o, ","); have_nosuid = have_nodev = 0
+        for (i = 1; i <= n; i++) { if (o[i] == "nosuid") have_nosuid = 1; if (o[i] == "nodev") have_nodev = 1 }
+        if (!have_nosuid) $4 = $4 ",nosuid"
+        if (!have_nodev) $4 = $4 ",nodev" } { print }' /etc/fstab > /etc/fstab.new
+    cat /etc/fstab.new > /etc/fstab
+    rm -f /etc/fstab.new
+fi
+BOOT_UUID=$(findmnt -n -o UUID /boot || awk '$2 == "/boot" { sub(/^UUID=/, "", $1); print $1; exit }' /etc/fstab)
+test -n "$BOOT_UUID"
+bls_updated=0
+for entry in /boot/loader/entries/*.conf; do
+    [ -f "$entry" ] || continue
+    if ! grep -qE '(^|[[:space:]])boot=' "$entry"; then
+        sed -i "s|^options |options boot=UUID=${BOOT_UUID} |" "$entry"
+    fi
+    bls_updated=1
+done
+test "$bls_updated" -eq 1
+LUKS_PASS='ChangeMe-Initial-LUKS!'
+if [ -c /dev/tpmrm0 ] && [ -n "$LUKS_PASS" ]; then
+    LUKS_DEV=$(blkid -t TYPE=crypto_LUKS -o device | head -n 1)
+    LUKS_UUID=$(blkid -s UUID -o value "$LUKS_DEV")
+    if [ -n "$LUKS_DEV" ] && [ -n "$LUKS_UUID" ]; then
+        keyfile=$(mktemp)
+        chmod 0600 "$keyfile"
+        printf '%s' "$LUKS_PASS" > "$keyfile"
+        systemd-cryptenroll --unlock-key-file="$keyfile" --tpm2-device=auto --tpm2-pcrs=0+7 "$LUKS_DEV"
+        rm -f "$keyfile"
+        if [ -f /etc/crypttab ]; then
+            awk -v u="$LUKS_UUID" '$2 ~ u { if ($4 == "" || $4 == "-" || $4 == "none") $4 = "tpm2-device=auto"; else if ($4 !~ /tpm2-device=/) $4 = $4 ",tpm2-device=auto" } { print }' /etc/crypttab > /etc/crypttab.new
+            cat /etc/crypttab.new > /etc/crypttab
+            rm -f /etc/crypttab.new
+        fi
+        for entry in /boot/loader/entries/*.conf; do
+            [ -f "$entry" ] || continue
+            if ! grep -qE '(^|[[:space:]])rd\\.luks\\.options=' "$entry"; then
+                sed -i "s|^options |options rd.luks.options=${LUKS_UUID}=tpm2-device=auto |" "$entry"
+            fi
+        done
+    fi
+fi
+%end
+
+reboot --eject
+"""

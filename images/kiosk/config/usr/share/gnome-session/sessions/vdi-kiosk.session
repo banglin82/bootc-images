@@ -1,0 +1,3 @@
+[GNOME Session]
+Name=VDI Kiosk
+RequiredComponents=org.gnome.Kiosk;org.vdi.KioskBrowser;

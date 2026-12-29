@@ -1,0 +1,4 @@
+schema_version: 1
+profile:
+  id: bootc-host-kiosk
+  name: "Rocky Linux 10 bootc GNOME Kiosk thin-client host (booted system)"
